@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:33:16.476376+00:00",
+  "generated_at": "2026-11-29T22:44:12.762486+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -164,15 +164,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 22,
-      "eligible_releases": 22,
+      "releases_scanned": 23,
+      "eligible_releases": 23,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "1.4.1"
+          "version": "1.5.0"
         }
       ],
       "retained_apps": 0
@@ -286,15 +286,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 69,
-      "eligible_releases": 45,
+      "releases_scanned": 72,
+      "eligible_releases": 48,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "2.9.4"
+          "version": "2.9.7"
         },
         {
           "name": "APP",
@@ -601,8 +601,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 8,
-      "eligible_releases": 8,
+      "releases_scanned": 9,
+      "eligible_releases": 9,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -761,8 +761,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 52,
-      "eligible_releases": 40,
+      "releases_scanned": 53,
+      "eligible_releases": 41,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1001,7 +1001,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 301,
+      "releases_scanned": 302,
       "eligible_releases": 148,
       "status": "no_ipa",
       "attempts": 1,
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 4,
-    "last_complete_scan_at": "2026-11-29T13:33:16.476376+00:00",
+    "last_complete_scan_at": "2026-11-29T22:44:12.762486+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46268012338"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46319382337"
 }

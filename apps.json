@@ -5,18 +5,44 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **右侧栏信息页重做。** 打开对话时，右侧栏「信息」最上面是能看、能改的基本信息：标题（点它重命名）、用时、步骤、改动文件、`tokens/秒` 和上下文占用，每个数字点进对话详情对应的页签；接着是工作区、模型、思考深度、权限、计划模式、Agent 预设、主机和 DSH 版本，模型、思考深度、权限和计划模式可以直接改。下面按需出现进度、后台任务和子代理。对话详情有后台任务时多一个「后台」页签，顶栏状态行也会写出还在跑的后台任务数。\n- **追踪工作区的 PR。** 工作区是 GitHub 仓库、当前分支有 PR 时，信息页多一行 PR：编号、CI 通过几项和评审结论，圆点标出 CI 状态；点开能在 GitHub 打开；开着的 PR 还列出每项检查（最多 100 项）、评审和能否合并。侧栏开着时自动刷新，每轮结束后马上再查。公开仓库不用登录；私有仓库可以在这一行登录 GitHub（需要 repo 权限，令牌只存在这台设备上，只发给 GitHub）。\n- **小屋里看聊天记录。** 记录可以半屏或全屏展开，她不离场（全屏时缩进左上角的圆窗）。完整模式下她的回复按聊天页的样式显示 Markdown、图片和交互组件，回合留下的文件在小屋里直接打开；可以按图片和文件、看屏吐槽筛选，也能搜索。\n- **看屏吐槽说完整。** App 外看屏陪伴时，悬浮气泡显示完整的吐槽，点开就是她说这句的那段对话，能接着回她。\n- **插件市场风险提示。** 第一次进插件市场时先说明第三方插件的风险，确认后再进入。\n\n#### 改进\n\n- **跨屏选字。** 长按选中文字后可以上下滚动，把手柄拖到屏幕边缘会继续滚动，长段落能一次选完；选区和手柄换成玻璃质感。\n- **内存和存储。** 内存紧张时释放机器人头像的静帧缓存，离开图片预览后放掉整图解码；首次安装和更新引擎时，运行时里整页的零不再占磁盘空间；朗读少一份整句拷贝。\n\n#### 修复\n\n- **立即发送。** 排队消息点「立即发送」会等主机真正空闲再发，不再出现旧任务停了、新消息却一直挂着。\n- **权限面板。** 本机非安全模式下，新对话的权限默认值显示正确，「设回工作区权限」的按钮也回来了。\n- **桌宠设置。** 冷启动后保留自定义的宠物大小和位置。\n- **看屏吐槽的记录。** 吐槽记在她说话时的那段对话里；悬浮聊天框的历史晚到时，不会冲掉你刚发的话。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查，尚未逐项在真机上验证。PR 状态的 GitHub 查询用真实接口核对过（检查、合并状态与 `gh` 一致）；在手机上从工作区读分支到侧栏显示这一段还没在真机上走过。\n\n### English\n\n#### New\n\n- **The side panel's Info, redone.** With a conversation open, Info leads with the basics you can see and change: the title (tap to rename), time, steps, changed files, `tokens/sec` and context use, each figure opening its tab of chat details; then workspace, model, thinking depth, permissions, plan mode, agent preset, host and DSH version, where model, thinking depth, permissions and plan mode can be changed right there. Progress, background jobs and subagents follow when there are any. Chat details gain a Background tab when jobs exist, and the header's status line counts the jobs still running.\n- **Pull requests of the workspace.** When the workspace is a GitHub repository and its branch has a pull request, Info shows a PR row: its number, how many checks passed and the review, with a dot for CI. Tap it for Open on GitHub; an open one also lists each check (up to 100), the review and whether it can merge. It refreshes while the panel is open and right after each turn. Public repositories need no sign-in; for a private one, sign in to GitHub from that row (it asks for the repo scope; the token stays on the device and only goes to GitHub).\n- **Chat history in the companion room.** The history opens half or full screen while she stays on stage (in a round window at the top left when full). In full mode her replies render Markdown, images and interactive components as in chats, files a turn left open right there, and the history can be filtered to images and files or her screen comments, and searched.\n- **Whole screen comments.** When she watches the screen outside the app, the floating bubble shows the whole comment, and tapping it opens the conversation she said it in, so you can answer.\n- **A risk notice before the plugin market.** The first visit explains the risks of third-party plugins and goes on once you confirm.\n\n#### Improvements\n\n- **Selecting across screens.** After a long press, the selection survives scrolling, and dragging a handle to the edge keeps scrolling, so long passages can be selected in one go; the selection and its handles n",
+      "iconURL": "https://github.com/ccch1mneyyy.png",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-11-29T19:30:15Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
+          "size": 134404222,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **右侧栏信息页重做。** 打开对话时，右侧栏「信息」最上面是能看、能改的基本信息：标题（点它重命名）、用时、步骤、改动文件、`tokens/秒` 和上下文占用，每个数字点进对话详情对应的页签；接着是工作区、模型、思考深度、权限、计划模式、Agent 预设、主机和 DSH 版本，模型、思考深度、权限和计划模式可以直接改。下面按需出现进度、后台任务和子代理。对话详情有后台任务时多一个「后台」页签，顶栏状态行也会写出还在跑的后台任务数。\n- **追踪工作区的 PR。** 工作区是 GitHub 仓库、当前分支有 PR 时，信息页多一行 PR：编号、CI 通过几项和评审结论，圆点标出 CI 状态；点开能在 GitHub 打开；开着的 PR 还列出每项检查（最多 100 项）、评审和能否合并。侧栏开着时自动刷新，每轮结束后马上再查。公开仓库不用登录；私有仓库可以在这一行登录 GitHub（需要 repo 权限，令牌只存在这台设备上，只发给 GitHub）。\n- **小屋里看聊天记录。** 记录可以半屏或全屏展开，她不离场（全屏时缩进左上角的圆窗）。完整模式下她的回复按聊天页的样式显示 Markdown、图片和交互组件，回合留下的文件在小屋里直接打开；可以按图片和文件、看屏吐槽筛选，也能搜索。\n- **看屏吐槽说完整。** App 外看屏陪伴时，悬浮气泡显示完整的吐槽，点开就是她说这句的那段对话，能接着回她。\n- **插件市场风险提示。** 第一次进插件市场时先说明第三方插件的风险，确认后再进入。\n\n#### 改进\n\n- **跨屏选字。** 长按选中文字后可以上下滚动，把手柄拖到屏幕边缘会继续滚动，长段落能一次选完；选区和手柄换成玻璃质感。\n- **内存和存储。** 内存紧张时释放机器人头像的静帧缓存，离开图片预览后放掉整图解码；首次安装和更新引擎时，运行时里整页的零不再占磁盘空间；朗读少一份整句拷贝。\n\n#### 修复\n\n- **立即发送。** 排队消息点「立即发送」会等主机真正空闲再发，不再出现旧任务停了、新消息却一直挂着。\n- **权限面板。** 本机非安全模式下，新对话的权限默认值显示正确，「设回工作区权限」的按钮也回来了。\n- **桌宠设置。** 冷启动后保留自定义的宠物大小和位置。\n- **看屏吐槽的记录。** 吐槽记在她说话时的那段对话里；悬浮聊天框的历史晚到时，不会冲掉你刚发的话。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查，尚未逐项在真机上验证。PR 状态的 GitHub 查询用真实接口核对过（检查、合并状态与 `gh` 一致）；在手机上从工作区读分支到侧栏显示这一段还没在真机上走过。\n\n### English\n\n#### New\n\n- **The side panel's Info, redone.** With a conversation open, Info leads with the basics you can see and change: the title (tap to rename), time, steps, changed files, `tokens/sec` and context use, each figure opening its tab of chat details; then workspace, model, thinking depth, permissions, plan mode, agent preset, host and DSH version, where model, thinking depth, permissions and plan mode can be changed right there. Progress, background jobs and subagents follow when there are any. Chat details gain a Background tab when jobs exist, and the header's status line counts the jobs still running.\n- **Pull requests of the workspace.** When the workspace is a GitHub repository and its branch has a pull request, Info shows a PR row: its number, how many checks passed and the review, with a dot for CI. Tap it for Open on GitHub; an open one also lists each check (up to 100), the review and whether it can merge. It refreshes while the panel is open and right after each turn. Public repositories need no sign-in; for a private one, sign in to GitHub from that row (it asks for the repo scope; the token stays on the device and only goes to GitHub).\n- **Chat history in the companion room.** The history opens half or full screen while she stays on stage (in a round window at the top left when full). In full mode her replies render Markdown, images and interactive components as in chats, files a turn left open right there, and the history can be filtered to images and files or her screen comments, and searched.\n- **Whole screen comments.** When she watches the screen outside the app, the floating bubble shows the whole comment, and tapping it opens the conversation she said it in, so you can answer.\n- **A risk notice before the plugin market.** The first visit explains the risks of third-party plugins and goes on once you confirm.\n\n#### Improvements\n\n- **Selecting across screens.** After a long press, the selection survives scrolling, and dragging a handle to the edge keeps scrolling, so long passages can be selected in one go; the selection and its handles n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "ccch1mneyyy/dsh-Go",
+      "githubAsset": [
+        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
+        134404222,
+        "sha256:78b8430be61cf838b82467ae180e27331f72e46ea134eef3b4f66419221112b2",
+        "2026-11-29T20:22:29Z"
+      ]
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：已知问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3e2d766a-d2ba-4303-b354-39f04f44568a\" />\r\n",
+      "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n新增：一些功能\r\n\r\n```",
       "iconURL": "https://github.com/pxx917144686.png",
       "versions": [
         {
-          "version": "2.9.4",
-          "date": "2026-11-29T10:55:15Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.4/APP_2.9.4.ipa",
-          "size": 54930936,
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：已知问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3e2d766a-d2ba-4303-b354-39f04f44568a\" />\r\n",
+          "version": "2.9.7",
+          "date": "2026-11-29T17:45:38Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.7/APP_2.9.7.ipa",
+          "size": 63789535,
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n新增：一些功能\r\n\r\n```",
           "isPrerelease": false,
           "buildVersion": "1",
           "minOSVersion": "17.4"
@@ -24,11 +50,90 @@
       ],
       "githubRepository": "pxx917144686/APP",
       "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/2.9.4/APP_2.9.4.ipa",
-        54930936,
-        "sha256:f0447c518d8fd7d04957cd5fddbb26c9466f270c210163841c03a0ceb37489ea",
-        "2026-11-29T10:54:50Z"
+        "https://github.com/pxx917144686/APP/releases/download/2.9.7/APP_2.9.7.ipa",
+        63789535,
+        "sha256:dd46aceede9369948b582cf32034be493621095671fa0aece2388e6740a93ef6",
+        "2026-11-29T17:44:11Z"
       ]
+    },
+    {
+      "name": "Mona - HRT journal",
+      "bundleIdentifier": "com.deliacheminot.mona",
+      "developerName": "Délia Cheminot",
+      "subtitle": "Your hormonal journal",
+      "localizedDescription": "Take control of your hormonal health with Mona, the fully local, open-source app designed to help you track, understand, and manage your hormone journey.\n\nWhy Mona is different:\n- Completely private: All your data stays on your device. Nothing is sent to servers.\n- Open source: The app is fully open source, allowing maximum transparency and contributions from the community.\n- Free for life: No subscriptions, no premium features. Mona is free for everyone.\n\nMedication reminders:\n- Add your medication regimens\n- Get detailed info for each upcoming dose (quantity, date, side, missed doses)\n- Receive notifications so you never miss a dose\n\nManage your medication stock efficiently:\n- Keep track of each medication in stock\n- Quantities are automatically updated with each intake\n\nHormone level graphs: \n- For users on estradiol monotherapy, visualize simulated hormone levels over time",
+      "iconURL": "https://i.imgur.com/Xb9A1Lh.png",
+      "tintColor": "#4d0473",
+      "category": "utilities",
+      "screenshots": [
+        "https://i.imgur.com/9lIZ9Ft.png",
+        "https://i.imgur.com/ZxD1twb.png",
+        "https://i.imgur.com/pGfNAcY.png"
+      ],
+      "screenshotURLs": [
+        "https://i.imgur.com/dSOQssK.png",
+        "https://i.imgur.com/vuSqW2l.png",
+        "https://i.imgur.com/5cjzlB0.png"
+      ],
+      "versionDescription": "New:\n\n- Calibration is coming to Mona! The estradiol simulator now uses blood tests to give you a more accurate estimation.\n- Daily and weekly schedules now don't send notifications when they're already taken.",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.26.0/mona-1.26.0.ipa",
+          "size": 11957537,
+          "version": "1.26.0",
+          "buildVersion": "37",
+          "date": "2026-11-29T15:47:48Z",
+          "localizedDescription": "New:\n\n- Calibration is coming to Mona! The estradiol simulator now uses blood tests to give you a more accurate estimation.\n- Daily and weekly schedules now don't send notifications when they're already taken.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.3/mona-1.25.3.ipa",
+          "size": 11956975,
+          "version": "1.25.3",
+          "buildVersion": "36",
+          "date": "2026-11-22T17:36:38Z",
+          "localizedDescription": "New:\n\n- New languages: Northern Kurdish, Pashto, Tajik, Turkish.\n\n\nFix:\n\n- The estradiol graph now shows all blood tests.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.2/mona-1.25.2.ipa",
+          "size": 11882599,
+          "version": "1.25.2",
+          "buildVersion": "35",
+          "date": "2026-11-08T18:20:12Z",
+          "localizedDescription": "Fix:\n\n- Corrected a performance drop in the simulator.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.1/mona-1.25.1.ipa",
+          "size": 11873556,
+          "version": "1.25.1",
+          "buildVersion": "34",
+          "date": "2026-11-07T19:05:25Z",
+          "localizedDescription": "Fix:\r\n\r\n- Reverted the time charts to left-to-right in all languages.\r\n- Minor UI improvements.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.0/mona-1.25.0.ipa",
+          "size": 11876148,
+          "version": "1.25.0",
+          "buildVersion": "33",
+          "date": "2026-11-03T12:53:20Z",
+          "localizedDescription": "New:\r\n\r\n- You can now record labs with data below or above a value.\r\n- New units: ng/L and µg/L.\r\n- New languages: Arabic, Kurdish, Persian, Hebrew, Luri and Dari.\r\n\r\nFix:\r\n\r\n- Corrected wrong time on daily / weekly notifications after DST.\r\n- The estradiol undecylate graph is not cut anymore after 100 days.",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.developer.usernotifications.time-sensitive"
+          },
+          {
+            "name": "get-task-allow"
+          }
+        ],
+        "privacy": {}
+      }
     },
     {
       "name": "iCube",
@@ -183,32 +288,6 @@
           "platform": "iOS",
           "isBeta": true
         }
-      ]
-    },
-    {
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.4.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.4.1/dsh-go-1.4.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.4.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.4.1/dsh-go-1.4.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 改进\n\n- **对话显示解码速度。** 每轮结束的脚注、用量弹层和对话详情新增 `tokens/秒`（输出 token ÷ 解码时长，与单步详情同一口径）；子代理数量按会话谱系统计。\n- **远程主机后台连接。** 连上远程主机后由独立的前台服务维持连接：切到后台或息屏不再受 App 自设时限，也不会顺带启动本机引擎。后台运行页新增「远程连接保活」，可选静音音频和保护性后台定位（默认关闭，定位只用大致位置，不保存也不发送坐标）。\n- **状态显示更清楚。** 远程主机时顶栏把「主机连接」和「会话同步」分开显示，中继连接直接显示实际线路。\n\n#### 修复\n\n- **DS Bot 走中继。** 中继上通过 `dsBot/call`、`dsBot/feed` 访问 DS Bot（需要远端 Host 插件包含 ds-harness-remote#605）；只对可以安全重放的读操作重试，操作不会被执行两次。\n- **更新检查。** 多个官方源并行比较，选出版本最新的一个，旧的内测源不会再挡住 GitHub 正式版；打开 App 和从后台返回都会检查（成功检查后 24 小时内不重复）；检查失败时，已下载的安装包仍可校验并安装。\n- **OpenAI 订阅渠道支持图片。** ChatGPT 订阅渠道按官方声明的模型能力接收图片，可以直接发图。\n- **创意工坊投稿。** 可以投稿主题包，也可以直接选择 ZIP；投稿完成后回到「我的投稿」并看到这一条。\n- **tawcroot 启动。** 显式的 `/dev/shm` 绑定优先，不再被进程内的共享内存模拟覆盖。\n- **鸿蒙。** 修复真机图像打包、Inspector 与生命周期同步。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查；1.4.1 的测试包在一台 vivo X200 Pro（Android 16）上装过并启动。远程主机后台保活、DS Bot 中继、OpenAI 订阅图片和更新检查需要相应的主机或账号，尚未逐项在真机上验证。\n\n### English\n\n#### Improvements\n\n- **Decoding speed in chats.** The end-of-turn footnote, the usage sheet and the conversation details now show `tokens/sec` (output tokens ÷ decoding time, the same measure as the step details), and the subagent count comes from the conversation lineage.\n- **Remote hosts in the background.** Once connected, a dedicated foreground service keeps the remote link alive: leaving the app or turning the screen off no longer runs into a self-imposed limit, and the local engine is not started. The background page gains remote connection protection — silent audio and protective background location, both off by default; location is coarse only and is never stored or sent.\n- **Clearer status.** With a remote host, the header shows the host link and the conversation sync state separately, and relay connections show the actual route.\n\n#### Fixes\n\n- **DS Bot over the relay.** DS Bot is reached through `dsBot/call` and `dsBot/feed` on relay hosts (the remote host plugin must include ds-harness-remote#605); only reads that are safe to replay are retried, so an action is never executed twice.\n- **Update checks.** Official sources are compared in parallel and the newest release wins, so a stale beta feed can no longer hide the GitHub release; checks run at launch and on returning to the app (at most once per 24 hours after a successful check); when a check fails, an already downloaded package can still be verified and installed.\n- **Images with an OpenAI subscription.** Models on the ChatGPT subscription channel now take images according to their declared capabilities.\n- **Workshop submissions.** Theme packs can be submitted, or a ZIP picked directly; a finished submission lands back in My uploads with the new entry.\n- **tawcroot launch.** Explicit `/dev/shm` binds take precedence instead of being shadowed by per-process shared-memory emulation.\n- **HarmonyOS.** Fixed on-device image packaging, the Inspector and lifecycle sync.\n\n#### Testing\n\nMost of this version has only been checked by automated tests and builds; the 1.4.1 test build was installed and started on a vivo X200 Pro (Android 16). Remote background protection, DS Bot over the relay, images on the OpenAI subscription and update checks need the matching host or account and have not each been verified on a real device.\n",
-      "iconURL": "https://github.com/ccch1mneyyy.png",
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2026-11-27T04:37:38Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.1/dsh-go-1.4.1-ios-unsigned.ipa",
-          "size": 129673089,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.4.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.4.1/dsh-go-1.4.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.4.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.4.1/dsh-go-1.4.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 改进\n\n- **对话显示解码速度。** 每轮结束的脚注、用量弹层和对话详情新增 `tokens/秒`（输出 token ÷ 解码时长，与单步详情同一口径）；子代理数量按会话谱系统计。\n- **远程主机后台连接。** 连上远程主机后由独立的前台服务维持连接：切到后台或息屏不再受 App 自设时限，也不会顺带启动本机引擎。后台运行页新增「远程连接保活」，可选静音音频和保护性后台定位（默认关闭，定位只用大致位置，不保存也不发送坐标）。\n- **状态显示更清楚。** 远程主机时顶栏把「主机连接」和「会话同步」分开显示，中继连接直接显示实际线路。\n\n#### 修复\n\n- **DS Bot 走中继。** 中继上通过 `dsBot/call`、`dsBot/feed` 访问 DS Bot（需要远端 Host 插件包含 ds-harness-remote#605）；只对可以安全重放的读操作重试，操作不会被执行两次。\n- **更新检查。** 多个官方源并行比较，选出版本最新的一个，旧的内测源不会再挡住 GitHub 正式版；打开 App 和从后台返回都会检查（成功检查后 24 小时内不重复）；检查失败时，已下载的安装包仍可校验并安装。\n- **OpenAI 订阅渠道支持图片。** ChatGPT 订阅渠道按官方声明的模型能力接收图片，可以直接发图。\n- **创意工坊投稿。** 可以投稿主题包，也可以直接选择 ZIP；投稿完成后回到「我的投稿」并看到这一条。\n- **tawcroot 启动。** 显式的 `/dev/shm` 绑定优先，不再被进程内的共享内存模拟覆盖。\n- **鸿蒙。** 修复真机图像打包、Inspector 与生命周期同步。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查；1.4.1 的测试包在一台 vivo X200 Pro（Android 16）上装过并启动。远程主机后台保活、DS Bot 中继、OpenAI 订阅图片和更新检查需要相应的主机或账号，尚未逐项在真机上验证。\n\n### English\n\n#### Improvements\n\n- **Decoding speed in chats.** The end-of-turn footnote, the usage sheet and the conversation details now show `tokens/sec` (output tokens ÷ decoding time, the same measure as the step details), and the subagent count comes from the conversation lineage.\n- **Remote hosts in the background.** Once connected, a dedicated foreground service keeps the remote link alive: leaving the app or turning the screen off no longer runs into a self-imposed limit, and the local engine is not started. The background page gains remote connection protection — silent audio and protective background location, both off by default; location is coarse only and is never stored or sent.\n- **Clearer status.** With a remote host, the header shows the host link and the conversation sync state separately, and relay connections show the actual route.\n\n#### Fixes\n\n- **DS Bot over the relay.** DS Bot is reached through `dsBot/call` and `dsBot/feed` on relay hosts (the remote host plugin must include ds-harness-remote#605); only reads that are safe to replay are retried, so an action is never executed twice.\n- **Update checks.** Official sources are compared in parallel and the newest release wins, so a stale beta feed can no longer hide the GitHub release; checks run at launch and on returning to the app (at most once per 24 hours after a successful check); when a check fails, an already downloaded package can still be verified and installed.\n- **Images with an OpenAI subscription.** Models on the ChatGPT subscription channel now take images according to their declared capabilities.\n- **Workshop submissions.** Theme packs can be submitted, or a ZIP picked directly; a finished submission lands back in My uploads with the new entry.\n- **tawcroot launch.** Explicit `/dev/shm` binds take precedence instead of being shadowed by per-process shared-memory emulation.\n- **HarmonyOS.** Fixed on-device image packaging, the Inspector and lifecycle sync.\n\n#### Testing\n\nMost of this version has only been checked by automated tests and builds; the 1.4.1 test build was installed and started on a vivo X200 Pro (Android 16). Remote background protection, DS Bot over the relay, images on the OpenAI subscription and update checks need the matching host or account and have not each been verified on a real device.\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "ccch1mneyyy/dsh-Go",
-      "githubAsset": [
-        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.1/dsh-go-1.4.1-ios-unsigned.ipa",
-        129673089,
-        "sha256:4ffe886d64735cdd940191c3a746e188d26ddbf83cc406497e7bcde0ef8ec162",
-        "2026-11-27T05:19:03Z"
       ]
     },
     {
@@ -374,85 +453,6 @@
         "sha256:da277dced66f2208299232172168f71add6de4252a2cbb3f63d450626bf20ac7",
         "2026-11-22T18:43:18Z"
       ]
-    },
-    {
-      "name": "Mona - HRT journal",
-      "bundleIdentifier": "com.deliacheminot.mona",
-      "developerName": "Délia Cheminot",
-      "subtitle": "Your hormonal journal",
-      "localizedDescription": "Take control of your hormonal health with Mona, the fully local, open-source app designed to help you track, understand, and manage your hormone journey.\n\nWhy Mona is different:\n- Completely private: All your data stays on your device. Nothing is sent to servers.\n- Open source: The app is fully open source, allowing maximum transparency and contributions from the community.\n- Free for life: No subscriptions, no premium features. Mona is free for everyone.\n\nMedication reminders:\n- Add your medication regimens\n- Get detailed info for each upcoming dose (quantity, date, side, missed doses)\n- Receive notifications so you never miss a dose\n\nManage your medication stock efficiently:\n- Keep track of each medication in stock\n- Quantities are automatically updated with each intake\n\nHormone level graphs: \n- For users on estradiol monotherapy, visualize simulated hormone levels over time",
-      "iconURL": "https://i.imgur.com/Xb9A1Lh.png",
-      "tintColor": "#4d0473",
-      "category": "utilities",
-      "screenshots": [
-        "https://i.imgur.com/9lIZ9Ft.png",
-        "https://i.imgur.com/ZxD1twb.png",
-        "https://i.imgur.com/pGfNAcY.png"
-      ],
-      "screenshotURLs": [
-        "https://i.imgur.com/dSOQssK.png",
-        "https://i.imgur.com/vuSqW2l.png",
-        "https://i.imgur.com/5cjzlB0.png"
-      ],
-      "versionDescription": "New:\n\n- New languages: Northern Kurdish, Pashto, Tajik, Turkish.\n\n\nFix:\n\n- The estradiol graph now shows all blood tests.",
-      "versions": [
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.3/mona-1.25.3.ipa",
-          "size": 11956975,
-          "version": "1.25.3",
-          "buildVersion": "36",
-          "date": "2026-11-22T17:36:38Z",
-          "localizedDescription": "New:\n\n- New languages: Northern Kurdish, Pashto, Tajik, Turkish.\n\n\nFix:\n\n- The estradiol graph now shows all blood tests.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.2/mona-1.25.2.ipa",
-          "size": 11882599,
-          "version": "1.25.2",
-          "buildVersion": "35",
-          "date": "2026-11-08T18:20:12Z",
-          "localizedDescription": "Fix:\n\n- Corrected a performance drop in the simulator.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.1/mona-1.25.1.ipa",
-          "size": 11873556,
-          "version": "1.25.1",
-          "buildVersion": "34",
-          "date": "2026-11-07T19:05:25Z",
-          "localizedDescription": "Fix:\r\n\r\n- Reverted the time charts to left-to-right in all languages.\r\n- Minor UI improvements.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.0/mona-1.25.0.ipa",
-          "size": 11876148,
-          "version": "1.25.0",
-          "buildVersion": "33",
-          "date": "2026-11-03T12:53:20Z",
-          "localizedDescription": "New:\r\n\r\n- You can now record labs with data below or above a value.\r\n- New units: ng/L and µg/L.\r\n- New languages: Arabic, Kurdish, Persian, Hebrew, Luri and Dari.\r\n\r\nFix:\r\n\r\n- Corrected wrong time on daily / weekly notifications after DST.\r\n- The estradiol undecylate graph is not cut anymore after 100 days.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.24.2/mona-1.24.2.ipa",
-          "size": 11848223,
-          "version": "1.24.2",
-          "buildVersion": "32",
-          "date": "2026-10-17T19:47:08Z",
-          "localizedDescription": "New:\r\n\r\n- New language: Basque\r\n\r\nFix:\r\n\r\n- Fixed a bug causing some characters to import badly and the graph to disappear with imported data",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "com.apple.developer.usernotifications.time-sensitive"
-          },
-          {
-            "name": "get-task-allow"
-          }
-        ],
-        "privacy": {}
-      }
     },
     {
       "name": "APP",
