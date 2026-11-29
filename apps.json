@@ -8,15 +8,15 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：参考 Google Chrome源代码，新增一些内容\r\n\r\n```",
+      "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：已知问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3e2d766a-d2ba-4303-b354-39f04f44568a\" />\r\n",
       "iconURL": "https://github.com/pxx917144686.png",
       "versions": [
         {
           "version": "2.9.4",
-          "date": "2026-11-28T18:01:10Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.3/APP_2.9.3.ipa",
-          "size": 54932311,
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：参考 Google Chrome源代码，新增一些内容\r\n\r\n```",
+          "date": "2026-11-29T10:55:15Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.4/APP_2.9.4.ipa",
+          "size": 54930936,
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：已知问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3e2d766a-d2ba-4303-b354-39f04f44568a\" />\r\n",
           "isPrerelease": false,
           "buildVersion": "1",
           "minOSVersion": "17.4"
@@ -24,10 +24,10 @@
       ],
       "githubRepository": "pxx917144686/APP",
       "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/2.9.3/APP_2.9.3.ipa",
-        54932311,
-        "sha256:121169db8c8b24f9cef95bd6c6160661d0f33176eafc5d5af186d08b2e21e3a0",
-        "2026-11-28T18:58:57Z"
+        "https://github.com/pxx917144686/APP/releases/download/2.9.4/APP_2.9.4.ipa",
+        54930936,
+        "sha256:f0447c518d8fd7d04957cd5fddbb26c9466f270c210163841c03a0ceb37489ea",
+        "2026-11-29T10:54:50Z"
       ]
     },
     {
