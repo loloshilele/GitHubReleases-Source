@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:44:12.762486+00:00",
+  "generated_at": "2026-11-30T08:42:51.803226+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -136,8 +136,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 15,
-      "eligible_releases": 15,
+      "releases_scanned": 16,
+      "eligible_releases": 16,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -150,8 +150,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 18,
-      "eligible_releases": 16,
+      "releases_scanned": 19,
+      "eligible_releases": 17,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -286,15 +286,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 72,
-      "eligible_releases": 48,
+      "releases_scanned": 73,
+      "eligible_releases": 49,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "2.9.7"
+          "version": "2.9.8"
         },
         {
           "name": "APP",
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 42,
-      "eligible_releases": 42,
+      "releases_scanned": 43,
+      "eligible_releases": 43,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -747,8 +747,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 106,
-      "eligible_releases": 90,
+      "releases_scanned": 108,
+      "eligible_releases": 92,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 4,
-    "last_complete_scan_at": "2026-11-29T22:44:12.762486+00:00",
+    "last_complete_scan_at": "2026-11-30T08:42:51.803226+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46319382337"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46383973549"
 }
