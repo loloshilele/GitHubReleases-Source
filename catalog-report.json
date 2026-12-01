@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:42:51.803226+00:00",
+  "generated_at": "2026-12-01T02:35:27.390836+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -150,8 +150,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 19,
-      "eligible_releases": 17,
+      "releases_scanned": 20,
+      "eligible_releases": 18,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -164,15 +164,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 23,
-      "eligible_releases": 23,
+      "releases_scanned": 25,
+      "eligible_releases": 25,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "1.5.0"
+          "version": "1.6.0"
         }
       ],
       "retained_apps": 0
@@ -218,15 +218,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 83,
-      "eligible_releases": 11,
+      "releases_scanned": 84,
+      "eligible_releases": 12,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "pikapika",
           "bundleIdentifier": "opensource.pikapika",
-          "version": "1.8.27"
+          "version": "1.8.28"
         }
       ],
       "retained_apps": 0
@@ -286,15 +286,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 73,
-      "eligible_releases": 49,
+      "releases_scanned": 76,
+      "eligible_releases": 52,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "2.9.8"
+          "version": "3.0.1"
         },
         {
           "name": "APP",
@@ -409,8 +409,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 267,
-      "eligible_releases": 265,
+      "releases_scanned": 268,
+      "eligible_releases": 266,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -677,8 +677,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 130,
-      "eligible_releases": 129,
+      "releases_scanned": 133,
+      "eligible_releases": 132,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -832,7 +832,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 144,
-      "eligible_releases": 39,
+      "eligible_releases": 38,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -887,15 +887,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 35,
-      "eligible_releases": 7,
+      "releases_scanned": 36,
+      "eligible_releases": 8,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Aidoku",
           "bundleIdentifier": "app.aidoku.Aidoku",
-          "version": "0.9"
+          "version": "0.9.1"
         }
       ],
       "retained_apps": 0
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 302,
-      "eligible_releases": 148,
+      "releases_scanned": 304,
+      "eligible_releases": 149,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 4,
-    "last_complete_scan_at": "2026-11-30T08:42:51.803226+00:00",
+    "last_complete_scan_at": "2026-12-01T02:35:27.390836+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46383973549"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46562133660"
 }
