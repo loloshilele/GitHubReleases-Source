@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:35:27.390836+00:00",
+  "generated_at": "2026-12-01T22:51:05.309151+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "url": "https://altstore.ignitedemulator.com/",
-      "accepted": 0
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "url": "https://alt.thatstel.la/",
@@ -93,7 +93,7 @@
     {
       "url": "https://github.com/loloshilele?tab=stars",
       "status": "complete",
-      "repositories": 61
+      "repositories": 60
     },
     {
       "url": "https://github.com/Predidit/Kazumi/releases",
@@ -184,15 +184,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 3,
-      "eligible_releases": 2,
+      "releases_scanned": 4,
+      "eligible_releases": 3,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Andarium",
           "bundleIdentifier": "com.imxieyi.andarium",
-          "version": "1.1"
+          "version": "1.2"
         }
       ],
       "retained_apps": 0
@@ -205,7 +205,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 110,
-      "eligible_releases": 28,
+      "eligible_releases": 27,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -272,8 +272,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 2,
-      "eligible_releases": 2,
+      "releases_scanned": 3,
+      "eligible_releases": 3,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -286,15 +286,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 76,
-      "eligible_releases": 52,
+      "releases_scanned": 79,
+      "eligible_releases": 55,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.0.1"
+          "version": "3.0.4"
         },
         {
           "name": "APP",
@@ -409,8 +409,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 268,
-      "eligible_releases": 266,
+      "releases_scanned": 269,
+      "eligible_releases": 267,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -677,8 +677,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 133,
-      "eligible_releases": 132,
+      "releases_scanned": 136,
+      "eligible_releases": 135,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -735,20 +735,6 @@
       "duplicates": [],
       "releases_scanned": 1,
       "eligible_releases": 1,
-      "status": "no_ipa",
-      "attempts": 1,
-      "published_apps": [],
-      "retained_apps": 0
-    },
-    {
-      "url": "https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases",
-      "repository": "waligoraamodio288-rgb/hongguo-desktop-releases",
-      "accepted": 0,
-      "ipa_assets": 0,
-      "failures": [],
-      "duplicates": [],
-      "releases_scanned": 108,
-      "eligible_releases": 92,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -922,7 +908,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 97,
-      "eligible_releases": 44,
+      "eligible_releases": 43,
       "status": "included",
       "attempts": 1,
       "published_apps": [
@@ -1052,14 +1038,14 @@
     }
   ],
   "app_count": 32,
-  "github_repositories": 61,
+  "github_repositories": 60,
   "health": {
-    "github_repositories": 61,
+    "github_repositories": 60,
     "github_failed": 0,
     "github_included": 14,
-    "official_source_failures": 4,
-    "last_complete_scan_at": "2026-12-01T02:35:27.390836+00:00",
+    "official_source_failures": 5,
+    "last_complete_scan_at": "2026-12-01T22:51:05.309151+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46562133660"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46763866508"
 }

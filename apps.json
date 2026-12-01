@@ -5,6 +5,91 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "976",
+          "date": "2026-12-01T18:01:19.462Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-976/Non-Jailbroken.ipa",
+          "size": 145232627,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        }
+      ]
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.解决：打开HDR，ipa预览图正常；关闭HDR，预览图图片倒了。\r\n2.新增：设置页-字体-系统字体\r\n\r\n```",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-01T16:22:11Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.4/APP_3.0.4.ipa",
+          "size": 73321393,
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.解决：打开HDR，ipa预览图正常；关闭HDR，预览图图片倒了。\r\n2.新增：设置页-字体-系统字体\r\n\r\n```",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.0.4/APP_3.0.4.ipa",
+        73321393,
+        "sha256:d0f679982447a06499b439d670df6641fa17f62dd71923732a62c441eeb73aa9",
+        "2026-12-01T16:21:10Z"
+      ]
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "localizedDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\r\n- **Picture in Picture**: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\r\n- **Send feedback**: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, with screenshots and a bug report if you like.\r\n- Fixes and improvements:\r\n  - Android starts and reopens apps about 10% faster than in 1.1 (without JIT)\r\n  - The side keys now fade when idle, and Settings sets how much\r\n  - When Android asks for the location while Location is off, a notice offers to turn it on\r\n  - Home now warns when Andarium was installed without the Increased Memory Limit capability\r\n  - With root on, Home can start Android in safe mode and reinstall the Magisk app\r\n  - A terminal app on the device can now connect to ADB over network\r\n  - Fixed Android failing to start on some devices with iOS 26\r\n  - Fixed some 32-bit apps closing as soon as they open\r\n  - Fixed Android losing the location while the device stays still\r\n\r\nThanks to the contributors of #30 (whole screen on a folding iPhone), #31 (side keys that fade) and #72 (starting on iOS 26).\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io). Add this source there to get updates:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nSee the [Sideloading](https://github.com/imxieyi/Kernarium/wiki/Sideloading) page for the steps, the requirements and the memory capabilities.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-order3-fix-d1.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-…-r33.tar.gz**: the accepted Android system release.\r\n- **lineage24-…-r33-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261201-los24-r33 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261201-los24-r33-aot`.\r\n",
+      "iconURL": "https://github.com/imxieyi.png",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-01T15:01:20Z",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
+          "localizedDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\r\n- **Picture in Picture**: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\r\n- **Send feedback**: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, with screenshots and a bug report if you like.\r\n- Fixes and improvements:\r\n  - Android starts and reopens apps about 10% faster than in 1.1 (without JIT)\r\n  - The side keys now fade when idle, and Settings sets how much\r\n  - When Android asks for the location while Location is off, a notice offers to turn it on\r\n  - Home now warns when Andarium was installed without the Increased Memory Limit capability\r\n  - With root on, Home can start Android in safe mode and reinstall the Magisk app\r\n  - A terminal app on the device can now connect to ADB over network\r\n  - Fixed Android failing to start on some devices with iOS 26\r\n  - Fixed some 32-bit apps closing as soon as they open\r\n  - Fixed Android losing the location while the device stays still\r\n\r\nThanks to the contributors of #30 (whole screen on a folding iPhone), #31 (side keys that fade) and #72 (starting on iOS 26).\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io). Add this source there to get updates:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nSee the [Sideloading](https://github.com/imxieyi/Kernarium/wiki/Sideloading) page for the steps, the requirements and the memory capabilities.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-order3-fix-d1.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-…-r33.tar.gz**: the accepted Android system release.\r\n- **lineage24-…-r33-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261201-los24-r33 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261201-los24-r33-aot`.\r\n",
+          "isPrerelease": false,
+          "buildVersion": "19",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "githubRepository": "imxieyi/Kernarium",
+      "githubAsset": [
+        "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+        1269242800,
+        "sha256:c15d8135aad2e93c397937fca03adb19c67a17e72ffbc9d1d44f7c1d3a0a43d7",
+        "2026-12-01T14:57:42Z"
+      ]
+    },
+    {
       "name": "pikapika",
       "bundleIdentifier": "opensource.pikapika",
       "developerName": "ComicSparks",
@@ -31,117 +116,6 @@
       ]
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "837",
-          "date": "2026-12-01T00:21:10.991Z",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-837/Non-Jailbroken.ipa",
-          "size": 142273049,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
-      ]
-    },
-    {
-      "name": "Aidoku",
-      "bundleIdentifier": "app.aidoku.Aidoku",
-      "developerName": "Aidoku",
-      "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
-      "iconURL": "https://github.com/Aidoku.png",
-      "versions": [
-        {
-          "version": "0.9.1",
-          "date": "2026-11-30T19:57:32Z",
-          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
-          "size": 15039389,
-          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
-          "isPrerelease": false,
-          "buildVersion": "2",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "Aidoku/Aidoku",
-      "githubAsset": [
-        "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
-        15039389,
-        "sha256:565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
-        "2026-11-30T19:53:45Z"
-      ]
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：HDR色彩\r\n\r\n```\r\n<img width=\"1320\" height=\"973\" alt=\"image\" src=\"https://github.com/user-attachments/assets/6beb3753-8f3a-468b-a21d-7408a4119def\" />\r\n<img width=\"1320\" height=\"1257\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0e4a9f4d-8b66-4cc5-9e6c-11c8ad052dcb\" />\r\n",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.0.1",
-          "date": "2026-11-30T17:23:42Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.1/APP_3.0.1.ipa",
-          "size": 73405377,
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：HDR色彩\r\n\r\n```\r\n<img width=\"1320\" height=\"973\" alt=\"image\" src=\"https://github.com/user-attachments/assets/6beb3753-8f3a-468b-a21d-7408a4119def\" />\r\n<img width=\"1320\" height=\"1257\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0e4a9f4d-8b66-4cc5-9e6c-11c8ad052dcb\" />\r\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.0.1/APP_3.0.1.ipa",
-        73405377,
-        "sha256:6185fd591b7fee04542fc9e5213cbae9f2af33622b5a48384a7654b580420d56",
-        "2026-11-30T17:23:03Z"
-      ]
-    },
-    {
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\nDSH Go 公测满一个月啦！这一个月发了 20 多个版本，谢谢每一位用它、给它提意见的朋友。这是满月纪念版。\n\n#### 新功能\n\n- **满月纪念。** 更新后会弹一次感谢和求 Star 的小卡片（只弹一次，12 月 14 日后不再出现）。如果 DSH Go 帮到了你，欢迎去 GitHub 点一颗 Star，让更多人发现它。\n- **声音与触感。** 震动和界面音效重新做了一遍：发送、回复完成、等你确认、提问、出错、开关、长按、删除各有自己的震动节奏和提示音，回复输出时有轻微的纹理震动。Android 线性马达和 iPhone 的 Taptic 都用上了，跟随系统的触摸反馈和静音设置。设置 → 界面 → 声音与触感 可以分别关掉。\n- **小鲸鱼启动动画。** 默认启动画面换成一段约 4 秒的小动画：鲸尾跳进水里，座头鲸跃出、喷出水珠，最后 DSH Go 从水面冒出来。轻点屏幕随时跳过；开了「减少动画」时只显示静止图标。\n- **视频壁纸，启动视频带声音。** 可以选 30 MB 以内的 MP4 当壁纸（鸿蒙暂不支持），循环播放、默认静音，App 在后台时暂停；开了减少动效、轻量模式或关掉「播放视频」时只显示第一帧。自定义启动视频有声音的话可以打开「播放声音」，手机静音或振动时不响。\n- **从本地导入插件。** Android 上可以直接选一个 `npm pack` 打出来的 `.tgz` 插件包安装。\n\n#### 修复\n\n- **侧栏 PR 行认对分支。** 查遍 upstream、origin 和推送远端，开着的 PR 优先；同名分支上的旧 PR 不再挂上来。状态换成小图标，检查默认只列没通过的。\n- **鸿蒙。** 修复图像编解码库的构建配方。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查，尚未逐项在真机上验证；震动和音效在不同手机上的手感、启动动画与各家系统启动画面的交接都还没在真机上逐一看过。\n\n### English\n\nDSH Go's public beta is one month old! Twenty-some releases in a month — thank you to everyone who used it and told us what to fix. This is the one-month release.\n\n#### New\n\n- **One month of DSH Go.** After updating, a small card says thanks and asks for a Star, once (it no longer comes after December 14). If DSH Go has helped you, a Star on GitHub helps more people find it.\n- **Sound and haptics.** Vibration and interface sounds, redone: sending, a finished reply, waiting for your approval, a question, an error, switches, long presses and deletes each have their own rhythm and sound, and replies get a light texture while they stream. Android linear motors and the iPhone's Taptic Engine are used, following the system's touch feedback and silent settings. Each can be turned off in Settings → Interface → Sound and haptics.\n- **A little whale at launch.** The default launch screen is now a short animation (about 4 seconds): the whale tail dives, a humpback leaps out and blows a droplet, and DSH Go rises from the water. Tap to skip; with reduced motion it is just the still icon.\n- **Video wallpapers, launch videos with sound.** An MP4 of up to 30 MB can be the wallpaper (not yet on HarmonyOS): it loops, starts muted and pauses while the app is in the background; with reduced motion, Lightweight mode or Play video off, only its first frame shows. A custom launch video with sound can play it with Play sound, never when the phone is silent or on vibrate.\n- **Plugins from local files.** On Android, a plugin packed with `npm pack` (`.tgz`) can be picked and installed directly.\n\n#### Fixes\n\n- **The side panel's PR row finds the right pull request.** It looks through upstream, origin and the push remote, prefers open ones, and no longer shows an old pull request of a reused branch name. Its states are small icons now, and checks list only the failing ones by default.\n- **HarmonyOS.** Fixed the build recipe of the image codec library.\n\n#### Testing\n\nMost of this version has only been checked by automated tests and builds and has not each been verified on a real device; how the haptics and sounds feel on different phones, and the hand-off from each system's launch screen to the animation, have not been looked at on real devices.\n",
-      "iconURL": "https://github.com/ccch1mneyyy.png",
-      "versions": [
-        {
-          "version": "1.6.0",
-          "date": "2026-11-30T17:00:12Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
-          "size": 136827035,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\nDSH Go 公测满一个月啦！这一个月发了 20 多个版本，谢谢每一位用它、给它提意见的朋友。这是满月纪念版。\n\n#### 新功能\n\n- **满月纪念。** 更新后会弹一次感谢和求 Star 的小卡片（只弹一次，12 月 14 日后不再出现）。如果 DSH Go 帮到了你，欢迎去 GitHub 点一颗 Star，让更多人发现它。\n- **声音与触感。** 震动和界面音效重新做了一遍：发送、回复完成、等你确认、提问、出错、开关、长按、删除各有自己的震动节奏和提示音，回复输出时有轻微的纹理震动。Android 线性马达和 iPhone 的 Taptic 都用上了，跟随系统的触摸反馈和静音设置。设置 → 界面 → 声音与触感 可以分别关掉。\n- **小鲸鱼启动动画。** 默认启动画面换成一段约 4 秒的小动画：鲸尾跳进水里，座头鲸跃出、喷出水珠，最后 DSH Go 从水面冒出来。轻点屏幕随时跳过；开了「减少动画」时只显示静止图标。\n- **视频壁纸，启动视频带声音。** 可以选 30 MB 以内的 MP4 当壁纸（鸿蒙暂不支持），循环播放、默认静音，App 在后台时暂停；开了减少动效、轻量模式或关掉「播放视频」时只显示第一帧。自定义启动视频有声音的话可以打开「播放声音」，手机静音或振动时不响。\n- **从本地导入插件。** Android 上可以直接选一个 `npm pack` 打出来的 `.tgz` 插件包安装。\n\n#### 修复\n\n- **侧栏 PR 行认对分支。** 查遍 upstream、origin 和推送远端，开着的 PR 优先；同名分支上的旧 PR 不再挂上来。状态换成小图标，检查默认只列没通过的。\n- **鸿蒙。** 修复图像编解码库的构建配方。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查，尚未逐项在真机上验证；震动和音效在不同手机上的手感、启动动画与各家系统启动画面的交接都还没在真机上逐一看过。\n\n### English\n\nDSH Go's public beta is one month old! Twenty-some releases in a month — thank you to everyone who used it and told us what to fix. This is the one-month release.\n\n#### New\n\n- **One month of DSH Go.** After updating, a small card says thanks and asks for a Star, once (it no longer comes after December 14). If DSH Go has helped you, a Star on GitHub helps more people find it.\n- **Sound and haptics.** Vibration and interface sounds, redone: sending, a finished reply, waiting for your approval, a question, an error, switches, long presses and deletes each have their own rhythm and sound, and replies get a light texture while they stream. Android linear motors and the iPhone's Taptic Engine are used, following the system's touch feedback and silent settings. Each can be turned off in Settings → Interface → Sound and haptics.\n- **A little whale at launch.** The default launch screen is now a short animation (about 4 seconds): the whale tail dives, a humpback leaps out and blows a droplet, and DSH Go rises from the water. Tap to skip; with reduced motion it is just the still icon.\n- **Video wallpapers, launch videos with sound.** An MP4 of up to 30 MB can be the wallpaper (not yet on HarmonyOS): it loops, starts muted and pauses while the app is in the background; with reduced motion, Lightweight mode or Play video off, only its first frame shows. A custom launch video with sound can play it with Play sound, never when the phone is silent or on vibrate.\n- **Plugins from local files.** On Android, a plugin packed with `npm pack` (`.tgz`) can be picked and installed directly.\n\n#### Fixes\n\n- **The side panel's PR row finds the right pull request.** It looks through upstream, origin and the push remote, prefers open ones, and no longer shows an old pull request of a reused branch name. Its states are small icons now, and checks list only the failing ones by default.\n- **HarmonyOS.** Fixed the build recipe of the image codec library.\n\n#### Testing\n\nMost of this version has only been checked by automated tests and builds and has not each been verified on a real device; how the haptics and sounds feel on different phones, and the hand-off from each system's launch screen to the animation, have not been looked at on real devices.\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "ccch1mneyyy/dsh-Go",
-      "githubAsset": [
-        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
-        136827035,
-        "sha256:2be9e42d8ffc799a2b743ef6d9f981ce67be23cd8dc0a32ba7b217d77efe894e",
-        "2026-11-30T18:18:19Z"
-      ]
-    },
-    {
       "name": "Provenance Alpha",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
       "developerName": "Provenance-EMU",
@@ -153,12 +127,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11372",
-          "marketingVersion": "3.4.0-alpha.20261130.9cd8b59",
-          "date": "2026-11-30",
-          "localizedDescription": "Alpha build 9cd8b59 · 2026-11-30\n\nChanges in this build:\n• feat: edit packaged skin controls and variants from the pause menu (#3890)\n• Use SkinKit controller clearance for clamshell layouts (#3889)\n• [Agent] fix: address cheat menu review findings (#3876)\n• chore: auto-update license manifest (#3888)\n• chore(changelog): absorb 2 pending fragment(s) (#3887)\n• chore: auto-update license manifest (#3886)\n• chore(changelog): absorb 1 pending fragment(s) (#3885)\n• Adopt PVWidgets 0.1.1 binary release (#3884)\n• [Agent] build(deps): update shared packages (#3878)\n• [Agent] build(deps): bump mGBA to upstream c4fe856f2 (#3883)\n• [Agent] build(deps): bump Mupen64Plus plugins to upstream (#3882)\n• [Agent] build(deps): bump FCEU to upstream 2.8.0 (f83a4f3f) (#3881)\n• [Agent] build(deps): bump Genesis-Plus-GX to upstream 2499cd3 (#3879)\n• [Agent] build(deps): bump Azahar to upstream 2127.1 (#3877)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11424",
+          "marketingVersion": "3.4.0-alpha.20261201.8007146",
+          "date": "2026-12-01",
+          "localizedDescription": "Alpha build 8007146 · 2026-12-01\n\nChanges in this build:\n• Keep existing package PR CI when its merge result matches the update\n• Keep existing package PR CI when its merge result matches the update\n• Keep package update CI running across unrelated develop changes\n• Limit shared dependency updates to files rewritten by the updater\n• [Agent] build: version the Xcode 27 PPSSPP engine as pv2 (#3921)\n• Link shared rcheevos C symbols in the PPSSPP app framework (#3920)\n• Run trusted simulator and PPSSPP builds on the configured Studio\n• [Agent] fix(atari800): pin the fully namespaced XCFramework (#3919)\n• Approve the two pinned build plugins for EmuSkins Xcode Cloud archives\n• [Agent] test: fix PVLibrary cheat lookup teardown compilation (#3918)\n• Fix embedded Mednafen server configuration in native archives (#3917)\n• bump dolphin\n• Pin published Xcode 27 binaries for the app and its shared packages (#3903)\n• Use Xcode 27 and publish platform minimums for the PPSSPP engine\n• [Agent] fix(stella): pin the namespaced XCFramework (#3916)\n• [Agent] fix(atari800): pin the namespaced binary module map (#3913)\n• Ship Virtual Jaguar 3.13.1 from the Provenance fork (#3914)\n• bump dolphin\n• [Agent] build(deps): update shared packages (#3912)\n• Honor ECS LAN read and PIN policy during server setup, browsing, and ROM recovery (#3892)\n• Preload verified binary archives into each PVUI simulator cache\n• chore: auto-update license manifest (#3911)\n• Keep healthy PR builds running when develop advances (#3908)\n• test: exercise EmuSkins catalog and skin preview (#3902)\n• [Agent] build(deps): update shared packages (#3905)\n• Open RetroArch skin export from a deep link (#3895)\n• chore: auto-update license manifest (#3906)\n• [Agent] build: track tagged native PPSSPP and package Apple engine releases (#3900)\n• [Agent] build(atari800): refresh upstream snapshot (#3896)\n• ci: pin public-target eligibility guards\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 787315614,
+          "size": 788145941,
           "minOSVersion": "17.0"
         }
       ],
@@ -207,60 +181,112 @@
       ],
       "versions": [
         {
-          "version": "1.0.0+1796028978",
-          "buildVersion": "1796028978",
-          "date": "2026-11-30",
-          "localizedDescription": "iFly 1.0.0 (build 1796028978) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796028978/iFly-1.0.0-1796028978.ipa",
-          "size": 108486530,
+          "version": "1.0.0+1796089036",
+          "buildVersion": "1796089036",
+          "date": "2026-12-01",
+          "localizedDescription": "iFly 1.0.0 (build 1796089036) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796089036/iFly-1.0.0-1796089036.ipa",
+          "size": 110560149,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
         },
         {
-          "version": "1.0.0+1796023216",
-          "buildVersion": "1796023216",
+          "version": "1.0.0+1796078487",
+          "buildVersion": "1796078487",
           "date": "2026-11-30",
-          "localizedDescription": "iFly 1.0.0 (build 1796023216) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796023216/iFly-1.0.0-1796023216.ipa",
-          "size": 101502468,
+          "localizedDescription": "iFly 1.0.0 (build 1796078487) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796078487/iFly-1.0.0-1796078487.ipa",
+          "size": 108520355,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
         },
         {
-          "version": "1.0.0+1796018900",
-          "buildVersion": "1796018900",
+          "version": "1.0.0+1796075779",
+          "buildVersion": "1796075779",
           "date": "2026-11-30",
-          "localizedDescription": "iFly 1.0.0 (build 1796018900) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796018900/iFly-1.0.0-1796018900.ipa",
-          "size": 101495776,
+          "localizedDescription": "iFly 1.0.0 (build 1796075779) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796075779/iFly-1.0.0-1796075779.ipa",
+          "size": 108517784,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
         },
         {
-          "version": "1.0.0+1796014223",
-          "buildVersion": "1796014223",
+          "version": "1.0.0+1796074984",
+          "buildVersion": "1796074984",
           "date": "2026-11-30",
-          "localizedDescription": "iFly 1.0.0 (build 1796014223) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796014223/iFly-1.0.0-1796014223.ipa",
-          "size": 101494938,
+          "localizedDescription": "iFly 1.0.0 (build 1796074984) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796074984/iFly-1.0.0-1796074984.ipa",
+          "size": 108515966,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
         },
         {
-          "version": "1.0.0+1796011800",
-          "buildVersion": "1796011800",
+          "version": "1.0.0+1796040392",
+          "buildVersion": "1796040392",
           "date": "2026-11-30",
-          "localizedDescription": "iFly 1.0.0 (build 1796011800) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796011800/iFly-1.0.0-1796011800.ipa",
-          "size": 101484705,
+          "localizedDescription": "iFly 1.0.0 (build 1796040392) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796040392/iFly-1.0.0-1796040392.ipa",
+          "size": 108515976,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
         }
+      ]
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
+      "iconURL": "https://github.com/Aidoku.png",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
+          "isPrerelease": false,
+          "buildVersion": "2",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "Aidoku/Aidoku",
+      "githubAsset": [
+        "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+        15039389,
+        "sha256:565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+        "2026-11-30T19:53:45Z"
+      ]
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\nDSH Go 公测满一个月啦！这一个月发了 20 多个版本，谢谢每一位用它、给它提意见的朋友。这是满月纪念版。\n\n#### 新功能\n\n- **满月纪念。** 更新后会弹一次感谢和求 Star 的小卡片（只弹一次，12 月 14 日后不再出现）。如果 DSH Go 帮到了你，欢迎去 GitHub 点一颗 Star，让更多人发现它。\n- **声音与触感。** 震动和界面音效重新做了一遍：发送、回复完成、等你确认、提问、出错、开关、长按、删除各有自己的震动节奏和提示音，回复输出时有轻微的纹理震动。Android 线性马达和 iPhone 的 Taptic 都用上了，跟随系统的触摸反馈和静音设置。设置 → 界面 → 声音与触感 可以分别关掉。\n- **小鲸鱼启动动画。** 默认启动画面换成一段约 4 秒的小动画：鲸尾跳进水里，座头鲸跃出、喷出水珠，最后 DSH Go 从水面冒出来。轻点屏幕随时跳过；开了「减少动画」时只显示静止图标。\n- **视频壁纸，启动视频带声音。** 可以选 30 MB 以内的 MP4 当壁纸（鸿蒙暂不支持），循环播放、默认静音，App 在后台时暂停；开了减少动效、轻量模式或关掉「播放视频」时只显示第一帧。自定义启动视频有声音的话可以打开「播放声音」，手机静音或振动时不响。\n- **从本地导入插件。** Android 上可以直接选一个 `npm pack` 打出来的 `.tgz` 插件包安装。\n\n#### 修复\n\n- **侧栏 PR 行认对分支。** 查遍 upstream、origin 和推送远端，开着的 PR 优先；同名分支上的旧 PR 不再挂上来。状态换成小图标，检查默认只列没通过的。\n- **鸿蒙。** 修复图像编解码库的构建配方。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查，尚未逐项在真机上验证；震动和音效在不同手机上的手感、启动动画与各家系统启动画面的交接都还没在真机上逐一看过。\n\n### English\n\nDSH Go's public beta is one month old! Twenty-some releases in a month — thank you to everyone who used it and told us what to fix. This is the one-month release.\n\n#### New\n\n- **One month of DSH Go.** After updating, a small card says thanks and asks for a Star, once (it no longer comes after December 14). If DSH Go has helped you, a Star on GitHub helps more people find it.\n- **Sound and haptics.** Vibration and interface sounds, redone: sending, a finished reply, waiting for your approval, a question, an error, switches, long presses and deletes each have their own rhythm and sound, and replies get a light texture while they stream. Android linear motors and the iPhone's Taptic Engine are used, following the system's touch feedback and silent settings. Each can be turned off in Settings → Interface → Sound and haptics.\n- **A little whale at launch.** The default launch screen is now a short animation (about 4 seconds): the whale tail dives, a humpback leaps out and blows a droplet, and DSH Go rises from the water. Tap to skip; with reduced motion it is just the still icon.\n- **Video wallpapers, launch videos with sound.** An MP4 of up to 30 MB can be the wallpaper (not yet on HarmonyOS): it loops, starts muted and pauses while the app is in the background; with reduced motion, Lightweight mode or Play video off, only its first frame shows. A custom launch video with sound can play it with Play sound, never when the phone is silent or on vibrate.\n- **Plugins from local files.** On Android, a plugin packed with `npm pack` (`.tgz`) can be picked and installed directly.\n\n#### Fixes\n\n- **The side panel's PR row finds the right pull request.** It looks through upstream, origin and the push remote, prefers open ones, and no longer shows an old pull request of a reused branch name. Its states are small icons now, and checks list only the failing ones by default.\n- **HarmonyOS.** Fixed the build recipe of the image codec library.\n\n#### Testing\n\nMost of this version has only been checked by automated tests and builds and has not each been verified on a real device; how the haptics and sounds feel on different phones, and the hand-off from each system's launch screen to the animation, have not been looked at on real devices.\n",
+      "iconURL": "https://github.com/ccch1mneyyy.png",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-11-30T17:00:12Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
+          "size": 136827035,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\nDSH Go 公测满一个月啦！这一个月发了 20 多个版本，谢谢每一位用它、给它提意见的朋友。这是满月纪念版。\n\n#### 新功能\n\n- **满月纪念。** 更新后会弹一次感谢和求 Star 的小卡片（只弹一次，12 月 14 日后不再出现）。如果 DSH Go 帮到了你，欢迎去 GitHub 点一颗 Star，让更多人发现它。\n- **声音与触感。** 震动和界面音效重新做了一遍：发送、回复完成、等你确认、提问、出错、开关、长按、删除各有自己的震动节奏和提示音，回复输出时有轻微的纹理震动。Android 线性马达和 iPhone 的 Taptic 都用上了，跟随系统的触摸反馈和静音设置。设置 → 界面 → 声音与触感 可以分别关掉。\n- **小鲸鱼启动动画。** 默认启动画面换成一段约 4 秒的小动画：鲸尾跳进水里，座头鲸跃出、喷出水珠，最后 DSH Go 从水面冒出来。轻点屏幕随时跳过；开了「减少动画」时只显示静止图标。\n- **视频壁纸，启动视频带声音。** 可以选 30 MB 以内的 MP4 当壁纸（鸿蒙暂不支持），循环播放、默认静音，App 在后台时暂停；开了减少动效、轻量模式或关掉「播放视频」时只显示第一帧。自定义启动视频有声音的话可以打开「播放声音」，手机静音或振动时不响。\n- **从本地导入插件。** Android 上可以直接选一个 `npm pack` 打出来的 `.tgz` 插件包安装。\n\n#### 修复\n\n- **侧栏 PR 行认对分支。** 查遍 upstream、origin 和推送远端，开着的 PR 优先；同名分支上的旧 PR 不再挂上来。状态换成小图标，检查默认只列没通过的。\n- **鸿蒙。** 修复图像编解码库的构建配方。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查，尚未逐项在真机上验证；震动和音效在不同手机上的手感、启动动画与各家系统启动画面的交接都还没在真机上逐一看过。\n\n### English\n\nDSH Go's public beta is one month old! Twenty-some releases in a month — thank you to everyone who used it and told us what to fix. This is the one-month release.\n\n#### New\n\n- **One month of DSH Go.** After updating, a small card says thanks and asks for a Star, once (it no longer comes after December 14). If DSH Go has helped you, a Star on GitHub helps more people find it.\n- **Sound and haptics.** Vibration and interface sounds, redone: sending, a finished reply, waiting for your approval, a question, an error, switches, long presses and deletes each have their own rhythm and sound, and replies get a light texture while they stream. Android linear motors and the iPhone's Taptic Engine are used, following the system's touch feedback and silent settings. Each can be turned off in Settings → Interface → Sound and haptics.\n- **A little whale at launch.** The default launch screen is now a short animation (about 4 seconds): the whale tail dives, a humpback leaps out and blows a droplet, and DSH Go rises from the water. Tap to skip; with reduced motion it is just the still icon.\n- **Video wallpapers, launch videos with sound.** An MP4 of up to 30 MB can be the wallpaper (not yet on HarmonyOS): it loops, starts muted and pauses while the app is in the background; with reduced motion, Lightweight mode or Play video off, only its first frame shows. A custom launch video with sound can play it with Play sound, never when the phone is silent or on vibrate.\n- **Plugins from local files.** On Android, a plugin packed with `npm pack` (`.tgz`) can be picked and installed directly.\n\n#### Fixes\n\n- **The side panel's PR row finds the right pull request.** It looks through upstream, origin and the push remote, prefers open ones, and no longer shows an old pull request of a reused branch name. Its states are small icons now, and checks list only the failing ones by default.\n- **HarmonyOS.** Fixed the build recipe of the image codec library.\n\n#### Testing\n\nMost of this version has only been checked by automated tests and builds and has not each been verified on a real device; how the haptics and sounds feel on different phones, and the hand-off from each system's launch screen to the animation, have not been looked at on real devices.\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "ccch1mneyyy/dsh-Go",
+      "githubAsset": [
+        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
+        136827035,
+        "sha256:2be9e42d8ffc799a2b743ef6d9f981ce67be23cd8dc0a32ba7b217d77efe894e",
+        "2026-11-30T18:18:19Z"
       ]
     },
     {
@@ -478,32 +504,6 @@
         50052300,
         "sha256:87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
         "2026-11-23T15:22:42Z"
-      ]
-    },
-    {
-      "name": "Andarium",
-      "bundleIdentifier": "com.imxieyi.andarium",
-      "developerName": "imxieyi",
-      "localizedDescription": "### What's new\r\n- **Root access**: apps you allow in Magisk can now run as root. Turn on Root access on Home, and the next start installs the official Magisk app.\r\n- **AOT**: Android's system libraries now run from code translated ahead of time, so Android runs faster. It is on by default, in Performance on Home.\r\n- **120 Hz**: on a ProMotion iPhone or iPad, Android can now run at 120 Hz for smoother motion, using more battery. It is off until you turn it on in Performance on Home.\r\n- **Add to Home Screen**: on iPhone and iPad with iOS 27, put an Android app's icon on the Home Screen, and open the app from there, from Shortcuts or with Siri.\r\n- **VoiceOver and TalkBack**: Andarium now works with VoiceOver. To hear Android's screen, turn on TalkBack under Accessibility.\r\n- **Frame rate when hot**: Android now lowers the frame rate only when the device is very hot. To keep it even then, set When hot to Full frame rate under Performance.\r\n- **Text messages**: Android can now receive a text message that you write. Choose Send text message… in Settings while Android is running, and it arrives as an incoming text.\r\n- **Update notice**: when a newer version is out, Home tells you and shows how to update. It checks once a day, and you can turn it off in Info.\r\n- **iOS 26**: the app now runs on iOS 26 or later.\r\n- Fixes:\r\n  - Fixed the virtual machine's Wi-Fi dropping briefly when you return to Andarium\r\n  - Fixed face scans failing in some apps that use the front camera\r\n  - Fixed connections hanging after the device moves from Wi-Fi to cellular data\r\n  - Fixed apps failing to reach servers for a while after the network returns\r\n  - VP9 videos now play with the device's hardware decoder\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io).\r\n\r\nThe easy way is to add the source, so updates show up in AltStore or SideStore:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nAlternatively, install the IPA by hand:\r\n\r\n1. Download `Andarium-1.1-16.ipa` on the device. It's about 1 GB.\r\n2. Open AltStore or SideStore, tap `+` in **My Apps** and pick the IPA.\r\n\r\nA few things to know:\r\n\r\n- iOS 26 or later is required.\r\n- The app uses the [Increased Memory Limit](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit) and [Extended Virtual Addressing](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.extended-virtual-addressing) entitlements.\r\n- A free Apple ID works, but the app expires after 7 days and must be refreshed in AltStore or SideStore.\r\n- With a free Apple ID, Android gets less memory. AltStore 2.2 or later keeps the increased memory limit, SideStore doesn't by default. Extended virtual addressing needs a paid developer account.\r\n- JIT is optional and experimental. To use it, assign the universal script to Andarium in [StikDebug](https://github.com/StikDebug/StikDebug) once, then open Andarium from StikDebug.\r\n- To update by hand, install the new IPA with the same Apple ID and the same tool. It replaces the old version and keeps your virtual machine.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-ca1.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-…-r29.tar.gz**: the accepted Android system release.\r\n- **lineage24-…-r29-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261121-los24-r29 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261121-los24-r29-aot`.\r\n",
-      "iconURL": "https://github.com/imxieyi.png",
-      "versions": [
-        {
-          "version": "1.1",
-          "date": "2026-11-22T18:45:39Z",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
-          "size": 1248669708,
-          "localizedDescription": "### What's new\r\n- **Root access**: apps you allow in Magisk can now run as root. Turn on Root access on Home, and the next start installs the official Magisk app.\r\n- **AOT**: Android's system libraries now run from code translated ahead of time, so Android runs faster. It is on by default, in Performance on Home.\r\n- **120 Hz**: on a ProMotion iPhone or iPad, Android can now run at 120 Hz for smoother motion, using more battery. It is off until you turn it on in Performance on Home.\r\n- **Add to Home Screen**: on iPhone and iPad with iOS 27, put an Android app's icon on the Home Screen, and open the app from there, from Shortcuts or with Siri.\r\n- **VoiceOver and TalkBack**: Andarium now works with VoiceOver. To hear Android's screen, turn on TalkBack under Accessibility.\r\n- **Frame rate when hot**: Android now lowers the frame rate only when the device is very hot. To keep it even then, set When hot to Full frame rate under Performance.\r\n- **Text messages**: Android can now receive a text message that you write. Choose Send text message… in Settings while Android is running, and it arrives as an incoming text.\r\n- **Update notice**: when a newer version is out, Home tells you and shows how to update. It checks once a day, and you can turn it off in Info.\r\n- **iOS 26**: the app now runs on iOS 26 or later.\r\n- Fixes:\r\n  - Fixed the virtual machine's Wi-Fi dropping briefly when you return to Andarium\r\n  - Fixed face scans failing in some apps that use the front camera\r\n  - Fixed connections hanging after the device moves from Wi-Fi to cellular data\r\n  - Fixed apps failing to reach servers for a while after the network returns\r\n  - VP9 videos now play with the device's hardware decoder\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io).\r\n\r\nThe easy way is to add the source, so updates show up in AltStore or SideStore:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nAlternatively, install the IPA by hand:\r\n\r\n1. Download `Andarium-1.1-16.ipa` on the device. It's about 1 GB.\r\n2. Open AltStore or SideStore, tap `+` in **My Apps** and pick the IPA.\r\n\r\nA few things to know:\r\n\r\n- iOS 26 or later is required.\r\n- The app uses the [Increased Memory Limit](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit) and [Extended Virtual Addressing](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.extended-virtual-addressing) entitlements.\r\n- A free Apple ID works, but the app expires after 7 days and must be refreshed in AltStore or SideStore.\r\n- With a free Apple ID, Android gets less memory. AltStore 2.2 or later keeps the increased memory limit, SideStore doesn't by default. Extended virtual addressing needs a paid developer account.\r\n- JIT is optional and experimental. To use it, assign the universal script to Andarium in [StikDebug](https://github.com/StikDebug/StikDebug) once, then open Andarium from StikDebug.\r\n- To update by hand, install the new IPA with the same Apple ID and the same tool. It replaces the old version and keeps your virtual machine.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-ca1.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-…-r29.tar.gz**: the accepted Android system release.\r\n- **lineage24-…-r29-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261121-los24-r29 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261121-los24-r29-aot`.\r\n",
-          "isPrerelease": false,
-          "buildVersion": "16",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "githubRepository": "imxieyi/Kernarium",
-      "githubAsset": [
-        "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
-        1248669708,
-        "sha256:da277dced66f2208299232172168f71add6de4252a2cbb3f63d450626bf20ac7",
-        "2026-11-22T18:43:18Z"
       ]
     },
     {
