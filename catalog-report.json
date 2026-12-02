@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:51:05.309151+00:00",
+  "generated_at": "2026-12-02T21:44:13.455805+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -286,15 +286,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 79,
-      "eligible_releases": 55,
+      "releases_scanned": 81,
+      "eligible_releases": 57,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.0.4"
+          "version": "3.0.6"
         },
         {
           "name": "APP",
@@ -367,8 +367,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 1332,
-      "eligible_releases": 116,
+      "releases_scanned": 1334,
+      "eligible_releases": 117,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -409,8 +409,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 269,
-      "eligible_releases": 267,
+      "releases_scanned": 270,
+      "eligible_releases": 268,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -629,8 +629,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 29,
-      "eligible_releases": 15,
+      "releases_scanned": 30,
+      "eligible_releases": 16,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -677,8 +677,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 136,
-      "eligible_releases": 135,
+      "releases_scanned": 137,
+      "eligible_releases": 136,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -705,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 84,
-      "eligible_releases": 84,
+      "releases_scanned": 85,
+      "eligible_releases": 85,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -748,7 +748,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 53,
-      "eligible_releases": 41,
+      "eligible_releases": 40,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -987,7 +987,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 304,
+      "releases_scanned": 306,
       "eligible_releases": 149,
       "status": "no_ipa",
       "attempts": 1,
@@ -1044,8 +1044,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 5,
-    "last_complete_scan_at": "2026-12-01T22:51:05.309151+00:00",
+    "last_complete_scan_at": "2026-12-02T21:44:13.455805+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46763866508"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46977349377"
 }
