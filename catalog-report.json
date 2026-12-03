@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:44:13.455805+00:00",
+  "generated_at": "2026-12-03T21:52:33.700645+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -368,7 +368,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 1334,
-      "eligible_releases": 117,
+      "eligible_releases": 116,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -381,8 +381,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 168,
-      "eligible_releases": 26,
+      "releases_scanned": 169,
+      "eligible_releases": 27,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -395,8 +395,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 131,
-      "eligible_releases": 131,
+      "releases_scanned": 132,
+      "eligible_releases": 132,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -677,8 +677,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 137,
-      "eligible_releases": 136,
+      "releases_scanned": 143,
+      "eligible_releases": 142,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -987,8 +987,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 306,
-      "eligible_releases": 149,
+      "releases_scanned": 307,
+      "eligible_releases": 150,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1044,8 +1044,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 5,
-    "last_complete_scan_at": "2026-12-02T21:44:13.455805+00:00",
+    "last_complete_scan_at": "2026-12-03T21:52:33.700645+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/46977349377"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47211194045"
 }
