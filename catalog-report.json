@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:55:19.761546+00:00",
+  "generated_at": "2026-12-04T23:21:04.228785+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "url": "https://git.ryujinx.app/melonx/emu/-/raw/XC-ios-ht/source.json",
-      "error": "HTTP Error 526: <none>"
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "url": "https://github.com/chachillie/Flycast-iOS/raw/refs/heads/main/flycast-ios.json",
@@ -88,7 +88,7 @@
     },
     {
       "url": "https://flyinghead.github.io/flycast-builds/altstore.json",
-      "accepted": 0
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://github.com/loloshilele?tab=stars",
@@ -286,15 +286,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 81,
-      "eligible_releases": 57,
+      "releases_scanned": 82,
+      "eligible_releases": 58,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.0.6"
+          "version": "3.0.7"
         },
         {
           "name": "APP",
@@ -705,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 85,
-      "eligible_releases": 85,
+      "releases_scanned": 86,
+      "eligible_releases": 86,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -908,14 +908,14 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 98,
-      "eligible_releases": 43,
+      "eligible_releases": 44,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "AIRI",
           "bundleIdentifier": "ai.moeru.airi-pocket",
-          "version": "0.15.2"
+          "version": "0.16.0"
         }
       ],
       "retained_apps": 0
@@ -1043,9 +1043,9 @@
     "github_repositories": 60,
     "github_failed": 0,
     "github_included": 14,
-    "official_source_failures": 5,
-    "last_complete_scan_at": "2026-12-04T13:55:19.761546+00:00",
+    "official_source_failures": 6,
+    "last_complete_scan_at": "2026-12-04T23:21:04.228785+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47348435191"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47445940415"
 }
