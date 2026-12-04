@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:14:25.979764+00:00",
+  "generated_at": "2026-12-04T10:50:50.787695+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "url": "https://git.ryujinx.app/melonx/emu/-/raw/XC-ios-ht/source.json",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "HTTP Error 526: <none>"
     },
     {
       "url": "https://github.com/chachillie/Flycast-iOS/raw/refs/heads/main/flycast-ios.json",
@@ -381,8 +381,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 169,
-      "eligible_releases": 27,
+      "releases_scanned": 170,
+      "eligible_releases": 28,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -409,8 +409,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 270,
-      "eligible_releases": 268,
+      "releases_scanned": 271,
+      "eligible_releases": 269,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -677,8 +677,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 143,
-      "eligible_releases": 142,
+      "releases_scanned": 146,
+      "eligible_releases": 144,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1044,8 +1044,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 5,
-    "last_complete_scan_at": "2026-12-04T01:14:25.979764+00:00",
+    "last_complete_scan_at": "2026-12-04T10:50:50.787695+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47241405212"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47319586750"
 }
