@@ -5,6 +5,111 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：下载页-下载任务-下载曲线UI\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"1241\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0157f5c9-a778-4122-84e4-03bae52b0d72\" />\r\n",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:53:18Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+          "size": 67997673,
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：下载页-下载任务-下载曲线UI\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"1241\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0157f5c9-a778-4122-84e4-03bae52b0d72\" />\r\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+        67997673,
+        "sha256:a06d5006f4baa5bf6e8d687c3b078476e48f066173d033b9712fc18913c0c8f3",
+        "2026-12-06T21:52:34Z"
+      ]
+    },
+    {
+      "name": "Mona - HRT journal",
+      "bundleIdentifier": "com.deliacheminot.mona",
+      "developerName": "Délia Cheminot",
+      "subtitle": "Your hormonal journal",
+      "localizedDescription": "Take control of your hormonal health with Mona, the fully local, open-source app designed to help you track, understand, and manage your hormone journey.\n\nWhy Mona is different:\n- Completely private: All your data stays on your device. Nothing is sent to servers.\n- Open source: The app is fully open source, allowing maximum transparency and contributions from the community.\n- Free for life: No subscriptions, no premium features. Mona is free for everyone.\n\nMedication reminders:\n- Add your medication regimens\n- Get detailed info for each upcoming dose (quantity, date, side, missed doses)\n- Receive notifications so you never miss a dose\n\nManage your medication stock efficiently:\n- Keep track of each medication in stock\n- Quantities are automatically updated with each intake\n\nHormone level graphs: \n- For users on estradiol monotherapy, visualize simulated hormone levels over time",
+      "iconURL": "https://i.imgur.com/Xb9A1Lh.png",
+      "tintColor": "#4d0473",
+      "category": "utilities",
+      "screenshots": [
+        "https://i.imgur.com/9lIZ9Ft.png",
+        "https://i.imgur.com/ZxD1twb.png",
+        "https://i.imgur.com/pGfNAcY.png"
+      ],
+      "screenshotURLs": [
+        "https://i.imgur.com/dSOQssK.png",
+        "https://i.imgur.com/vuSqW2l.png",
+        "https://i.imgur.com/5cjzlB0.png"
+      ],
+      "versionDescription": "New:\n\n- You can now specify the dead space of your syringes and needles.\n- When taking a medication, easy to use presets have been added to the dead space option. Adding syringe and needle items automatically picks the correct dead space.",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.27.0/mona-1.27.0.ipa",
+          "size": 12015213,
+          "version": "1.27.0",
+          "buildVersion": "38",
+          "date": "2026-12-06T18:13:51Z",
+          "localizedDescription": "New:\n\n- You can now specify the dead space of your syringes and needles.\n- When taking a medication, easy to use presets have been added to the dead space option. Adding syringe and needle items automatically picks the correct dead space.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.26.0/mona-1.26.0.ipa",
+          "size": 11957537,
+          "version": "1.26.0",
+          "buildVersion": "37",
+          "date": "2026-11-29T15:47:48Z",
+          "localizedDescription": "New:\n\n- Calibration is coming to Mona! The estradiol simulator now uses blood tests to give you a more accurate estimation.\n- Daily and weekly schedules now don't send notifications when they're already taken.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.3/mona-1.25.3.ipa",
+          "size": 11956975,
+          "version": "1.25.3",
+          "buildVersion": "36",
+          "date": "2026-11-22T17:36:38Z",
+          "localizedDescription": "New:\n\n- New languages: Northern Kurdish, Pashto, Tajik, Turkish.\n\n\nFix:\n\n- The estradiol graph now shows all blood tests.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.2/mona-1.25.2.ipa",
+          "size": 11882599,
+          "version": "1.25.2",
+          "buildVersion": "35",
+          "date": "2026-11-08T18:20:12Z",
+          "localizedDescription": "Fix:\n\n- Corrected a performance drop in the simulator.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.1/mona-1.25.1.ipa",
+          "size": 11873556,
+          "version": "1.25.1",
+          "buildVersion": "34",
+          "date": "2026-11-07T19:05:25Z",
+          "localizedDescription": "Fix:\r\n\r\n- Reverted the time charts to left-to-right in all languages.\r\n- Minor UI improvements.",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.developer.usernotifications.time-sensitive"
+          },
+          {
+            "name": "get-task-allow"
+          }
+        ],
+        "privacy": {}
+      }
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -26,11 +131,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1113",
-          "date": "2026-12-06T10:29:40.396Z",
+          "buildVersion": "1125",
+          "date": "2026-12-06T17:24:14.490Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1113.ipa",
-          "size": 146157404,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1125.ipa",
+          "size": 146180532,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
@@ -38,29 +143,29 @@
       ]
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：ADIKit 工具链\r\n\r\n```",
-      "iconURL": "https://github.com/pxx917144686.png",
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
+      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
       "versions": [
         {
-          "version": "3.0.8",
-          "date": "2026-12-06T10:06:00Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
-          "size": 67946056,
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：ADIKit 工具链\r\n\r\n```",
+          "version": "2.4.8",
+          "date": "2026-12-06T14:02:10Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508,
+          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
           "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "16.4"
+          "buildVersion": "20408",
+          "minOSVersion": "15.0"
         }
       ],
-      "githubRepository": "pxx917144686/APP",
+      "githubRepository": "Predidit/Kazumi",
       "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
-        67946056,
-        "sha256:4c101be355b35d82dde27faa49b54e9ef126eb636f43884c8ebae32ddec80645",
-        "2026-12-06T10:05:54Z"
+        "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+        30473508,
+        "sha256:4a095c94fa002e13b182e5a8c8193daa6423355aa40b4a9002fbd7aa0f87441c",
+        "2026-12-06T14:02:07Z"
       ]
     },
     {
@@ -75,12 +180,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11514",
-          "marketingVersion": "3.4.0-alpha.20261206.70554d9",
+          "buildVersion": "11525",
+          "marketingVersion": "3.4.0-alpha.20261206.4bb3f95",
           "date": "2026-12-06",
-          "localizedDescription": "Alpha build 70554d9 · 2026-12-06\n\nChanges in this build:\n• improve claude rules\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build 4bb3f95 · 2026-12-06\n\nChanges in this build:\n• [Agent] build: link prebuilt CrabEmu, Bliss and 4DO engines (#3961)\n• [Agent] fix(sentry): drop emulator-host MetricKit disk-write exceptions (ICUBE-BC) (#3962)\n• [Agent] build(deps): update shared packages (#3963)\n• [Agent] fix: route stray logging through PVLogging (#3959)\n• refactor(skins): name the semantic inputs once and rewrap long comments\n• fix(skins): redraw console switches after a core action\n• fix(skins): draw the 7800 difficulty switches where the core has them\n• feat(skins): wire std.consoleSwitches on Atari 2600, 7800 and 5200\n• [Agent] fix: embed PVWidgets frameworks so the widget extension loads (#3957)\n• [Agent] build(deps): update shared packages (#3958)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 790188480,
+          "size": 790342258,
           "minOSVersion": "17.0"
         }
       ],
@@ -107,6 +212,83 @@
           }
         ]
       }
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.provenance.ifly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#ff6900",
+      "category": "games",
+      "screenshots": [
+        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
+        "https://ifly-emu.com/screenshots/iphone/search.jpg",
+        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0+1796546314",
+          "buildVersion": "1796546314",
+          "date": "2026-12-06",
+          "localizedDescription": "iFly 1.0.0 (build 1796546314) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa",
+          "size": 111294545,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796278651",
+          "buildVersion": "1796278651",
+          "date": "2026-12-03",
+          "localizedDescription": "iFly 1.0.0 (build 1796278651) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
+          "size": 111207378,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796275184",
+          "buildVersion": "1796275184",
+          "date": "2026-12-03",
+          "localizedDescription": "iFly 1.0.0 (build 1796275184) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796275184/iFly-1.0.0-1796275184.ipa",
+          "size": 111207092,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796111260",
+          "buildVersion": "1796111260",
+          "date": "2026-12-01",
+          "localizedDescription": "iFly 1.0.0 (build 1796111260) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796111260/iFly-1.0.0-1796111260.ipa",
+          "size": 110947510,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796105724",
+          "buildVersion": "1796105724",
+          "date": "2026-12-01",
+          "localizedDescription": "iFly 1.0.0 (build 1796105724) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796105724/iFly-1.0.0-1796105724.ipa",
+          "size": 110946577,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        }
+      ]
     },
     {
       "name": "DSH Go",
@@ -158,83 +340,6 @@
         178292954,
         "sha256:b5ea13b80bd570b14238f00f7635c7d4d04d3f3efc68e2d25b8a23a265964334",
         "2026-12-04T11:28:23Z"
-      ]
-    },
-    {
-      "name": "iFly",
-      "bundleIdentifier": "com.provenance.ifly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#ff6900",
-      "category": "games",
-      "screenshots": [
-        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
-        "https://ifly-emu.com/screenshots/iphone/library.jpg",
-        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
-        "https://ifly-emu.com/screenshots/iphone/search.jpg",
-        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
-        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0+1796278651",
-          "buildVersion": "1796278651",
-          "date": "2026-12-03",
-          "localizedDescription": "iFly 1.0.0 (build 1796278651) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
-          "size": 111207378,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796275184",
-          "buildVersion": "1796275184",
-          "date": "2026-12-03",
-          "localizedDescription": "iFly 1.0.0 (build 1796275184) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796275184/iFly-1.0.0-1796275184.ipa",
-          "size": 111207092,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796111260",
-          "buildVersion": "1796111260",
-          "date": "2026-12-01",
-          "localizedDescription": "iFly 1.0.0 (build 1796111260) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796111260/iFly-1.0.0-1796111260.ipa",
-          "size": 110947510,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796105724",
-          "buildVersion": "1796105724",
-          "date": "2026-12-01",
-          "localizedDescription": "iFly 1.0.0 (build 1796105724) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796105724/iFly-1.0.0-1796105724.ipa",
-          "size": 110946577,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796101010",
-          "buildVersion": "1796101010",
-          "date": "2026-12-01",
-          "localizedDescription": "iFly 1.0.0 (build 1796101010) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796101010/iFly-1.0.0-1796101010.ipa",
-          "size": 110946677,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
       ]
     },
     {
@@ -313,111 +418,6 @@
         15039389,
         "sha256:565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
         "2026-11-30T19:53:45Z"
-      ]
-    },
-    {
-      "name": "Mona - HRT journal",
-      "bundleIdentifier": "com.deliacheminot.mona",
-      "developerName": "Délia Cheminot",
-      "subtitle": "Your hormonal journal",
-      "localizedDescription": "Take control of your hormonal health with Mona, the fully local, open-source app designed to help you track, understand, and manage your hormone journey.\n\nWhy Mona is different:\n- Completely private: All your data stays on your device. Nothing is sent to servers.\n- Open source: The app is fully open source, allowing maximum transparency and contributions from the community.\n- Free for life: No subscriptions, no premium features. Mona is free for everyone.\n\nMedication reminders:\n- Add your medication regimens\n- Get detailed info for each upcoming dose (quantity, date, side, missed doses)\n- Receive notifications so you never miss a dose\n\nManage your medication stock efficiently:\n- Keep track of each medication in stock\n- Quantities are automatically updated with each intake\n\nHormone level graphs: \n- For users on estradiol monotherapy, visualize simulated hormone levels over time",
-      "iconURL": "https://i.imgur.com/Xb9A1Lh.png",
-      "tintColor": "#4d0473",
-      "category": "utilities",
-      "screenshots": [
-        "https://i.imgur.com/9lIZ9Ft.png",
-        "https://i.imgur.com/ZxD1twb.png",
-        "https://i.imgur.com/pGfNAcY.png"
-      ],
-      "screenshotURLs": [
-        "https://i.imgur.com/dSOQssK.png",
-        "https://i.imgur.com/vuSqW2l.png",
-        "https://i.imgur.com/5cjzlB0.png"
-      ],
-      "versionDescription": "New:\n\n- Calibration is coming to Mona! The estradiol simulator now uses blood tests to give you a more accurate estimation.\n- Daily and weekly schedules now don't send notifications when they're already taken.",
-      "versions": [
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.26.0/mona-1.26.0.ipa",
-          "size": 11957537,
-          "version": "1.26.0",
-          "buildVersion": "37",
-          "date": "2026-11-29T15:47:48Z",
-          "localizedDescription": "New:\n\n- Calibration is coming to Mona! The estradiol simulator now uses blood tests to give you a more accurate estimation.\n- Daily and weekly schedules now don't send notifications when they're already taken.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.3/mona-1.25.3.ipa",
-          "size": 11956975,
-          "version": "1.25.3",
-          "buildVersion": "36",
-          "date": "2026-11-22T17:36:38Z",
-          "localizedDescription": "New:\n\n- New languages: Northern Kurdish, Pashto, Tajik, Turkish.\n\n\nFix:\n\n- The estradiol graph now shows all blood tests.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.2/mona-1.25.2.ipa",
-          "size": 11882599,
-          "version": "1.25.2",
-          "buildVersion": "35",
-          "date": "2026-11-08T18:20:12Z",
-          "localizedDescription": "Fix:\n\n- Corrected a performance drop in the simulator.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.1/mona-1.25.1.ipa",
-          "size": 11873556,
-          "version": "1.25.1",
-          "buildVersion": "34",
-          "date": "2026-11-07T19:05:25Z",
-          "localizedDescription": "Fix:\r\n\r\n- Reverted the time charts to left-to-right in all languages.\r\n- Minor UI improvements.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.0/mona-1.25.0.ipa",
-          "size": 11876148,
-          "version": "1.25.0",
-          "buildVersion": "33",
-          "date": "2026-11-03T12:53:20Z",
-          "localizedDescription": "New:\r\n\r\n- You can now record labs with data below or above a value.\r\n- New units: ng/L and µg/L.\r\n- New languages: Arabic, Kurdish, Persian, Hebrew, Luri and Dari.\r\n\r\nFix:\r\n\r\n- Corrected wrong time on daily / weekly notifications after DST.\r\n- The estradiol undecylate graph is not cut anymore after 100 days.",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "com.apple.developer.usernotifications.time-sensitive"
-          },
-          {
-            "name": "get-task-allow"
-          }
-        ],
-        "privacy": {}
-      }
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "localizedDescription": "- 修复 Linux 平台偶发的崩溃问题 (@Predidit)\r\n- 修复 windows 平台偶发的崩溃问题 (#2876) (@Predidit)\r\n- 修复部分规则来源下载只能下载到首个片段的问题 (#2886) (@wanxinlei1)\r\n- 修复桌面平台调整窗体大小时图片闪烁的问题 (@LiggMax)\r\n- 优化 windows/Linux 平台超分辨率性能 (@Predidit)",
-      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
-      "versions": [
-        {
-          "version": "2.4.7",
-          "date": "2026-11-26T05:31:42Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
-          "size": 30376353,
-          "localizedDescription": "- 修复 Linux 平台偶发的崩溃问题 (@Predidit)\r\n- 修复 windows 平台偶发的崩溃问题 (#2876) (@Predidit)\r\n- 修复部分规则来源下载只能下载到首个片段的问题 (#2886) (@wanxinlei1)\r\n- 修复桌面平台调整窗体大小时图片闪烁的问题 (@LiggMax)\r\n- 优化 windows/Linux 平台超分辨率性能 (@Predidit)",
-          "isPrerelease": false,
-          "buildVersion": "20407",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "Predidit/Kazumi",
-      "githubAsset": [
-        "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
-        30376353,
-        "sha256:148fae14e0a90a853b4a1a60da6a75aaeaf30b729103528d53edd711c5786f36",
-        "2026-11-26T05:31:41Z"
       ]
     },
     {
