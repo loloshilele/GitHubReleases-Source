@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:50:25.301719+00:00",
+  "generated_at": "2026-12-07T08:34:07.878517+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -136,8 +136,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 16,
-      "eligible_releases": 16,
+      "releases_scanned": 17,
+      "eligible_releases": 17,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -218,15 +218,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 84,
-      "eligible_releases": 12,
+      "releases_scanned": 85,
+      "eligible_releases": 13,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "pikapika",
           "bundleIdentifier": "opensource.pikapika",
-          "version": "1.8.28"
+          "version": "1.8.29"
         }
       ],
       "retained_apps": 0
@@ -705,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 88,
-      "eligible_releases": 88,
+      "releases_scanned": 89,
+      "eligible_releases": 89,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -762,7 +762,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 43,
-      "eligible_releases": 8,
+      "eligible_releases": 9,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -987,8 +987,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 310,
-      "eligible_releases": 152,
+      "releases_scanned": 311,
+      "eligible_releases": 153,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1044,8 +1044,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-06T22:50:25.301719+00:00",
+    "last_complete_scan_at": "2026-12-07T08:34:07.878517+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47712463073"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47781468379"
 }
