@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:34:07.878517+00:00",
+  "generated_at": "2026-12-07T23:24:13.680360+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -102,15 +102,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 145,
-      "eligible_releases": 52,
+      "releases_scanned": 146,
+      "eligible_releases": 53,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Kazumi",
           "bundleIdentifier": "com.example.kazumi",
-          "version": "2.4.8"
+          "version": "2.4.9"
         }
       ],
       "retained_apps": 0
@@ -164,7 +164,7 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 27,
+      "releases_scanned": 28,
       "eligible_releases": 26,
       "status": "included",
       "attempts": 1,
@@ -218,15 +218,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 85,
-      "eligible_releases": 13,
+      "releases_scanned": 86,
+      "eligible_releases": 14,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "pikapika",
           "bundleIdentifier": "opensource.pikapika",
-          "version": "1.8.29"
+          "version": "1.8.30"
         }
       ],
       "retained_apps": 0
@@ -409,8 +409,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 273,
-      "eligible_releases": 271,
+      "releases_scanned": 274,
+      "eligible_releases": 272,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -677,8 +677,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 148,
-      "eligible_releases": 146,
+      "releases_scanned": 151,
+      "eligible_releases": 147,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1044,8 +1044,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-07T08:34:07.878517+00:00",
+    "last_complete_scan_at": "2026-12-07T23:24:13.680360+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47781468379"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47943896535"
 }
