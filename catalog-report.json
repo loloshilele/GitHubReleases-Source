@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:18:39.711813+00:00",
+  "generated_at": "2026-12-08T15:41:06.599218+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -93,7 +93,7 @@
     {
       "url": "https://github.com/loloshilele?tab=stars",
       "status": "complete",
-      "repositories": 60
+      "repositories": 61
     },
     {
       "url": "https://github.com/Predidit/Kazumi/releases",
@@ -113,6 +113,20 @@
           "version": "2.4.9"
         }
       ],
+      "retained_apps": 0
+    },
+    {
+      "url": "https://github.com/fmhy/FMHY/releases",
+      "repository": "fmhy/FMHY",
+      "accepted": 0,
+      "ipa_assets": 0,
+      "failures": [],
+      "duplicates": [],
+      "releases_scanned": 0,
+      "eligible_releases": 0,
+      "status": "no_recent_release",
+      "attempts": 1,
+      "published_apps": [],
       "retained_apps": 0
     },
     {
@@ -205,7 +219,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 110,
-      "eligible_releases": 27,
+      "eligible_releases": 26,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -437,8 +451,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 454,
-      "eligible_releases": 20,
+      "releases_scanned": 455,
+      "eligible_releases": 21,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -677,7 +691,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 152,
+      "releases_scanned": 154,
       "eligible_releases": 148,
       "status": "no_ipa",
       "attempts": 1,
@@ -761,7 +775,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 43,
+      "releases_scanned": 44,
       "eligible_releases": 9,
       "status": "no_ipa",
       "attempts": 1,
@@ -987,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 311,
-      "eligible_releases": 153,
+      "releases_scanned": 314,
+      "eligible_releases": 154,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1038,14 +1052,14 @@
     }
   ],
   "app_count": 32,
-  "github_repositories": 60,
+  "github_repositories": 61,
   "health": {
-    "github_repositories": 60,
+    "github_repositories": 61,
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-08T02:18:39.711813+00:00",
+    "last_complete_scan_at": "2026-12-08T15:41:06.599218+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/47969659261"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48096436875"
 }
