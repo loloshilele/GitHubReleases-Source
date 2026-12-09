@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:56:42.670172+00:00",
+  "generated_at": "2026-12-09T18:02:28.651853+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -178,15 +178,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 29,
-      "eligible_releases": 26,
+      "releases_scanned": 32,
+      "eligible_releases": 27,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "1.7.0"
+          "version": "1.8.0"
         }
       ],
       "retained_apps": 0
@@ -381,8 +381,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 1334,
-      "eligible_releases": 116,
+      "releases_scanned": 1336,
+      "eligible_releases": 117,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 274,
-      "eligible_releases": 272,
+      "releases_scanned": 275,
+      "eligible_releases": 273,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -671,15 +671,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 29,
-      "eligible_releases": 5,
+      "releases_scanned": 30,
+      "eligible_releases": 6,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Feather",
           "bundleIdentifier": "thewonderofyou.Feather",
-          "version": "2.9.0"
+          "version": "2.10.1"
         }
       ],
       "retained_apps": 0
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 157,
-      "eligible_releases": 149,
+      "releases_scanned": 158,
+      "eligible_releases": 150,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 314,
-      "eligible_releases": 154,
+      "releases_scanned": 315,
+      "eligible_releases": 155,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-09T01:56:42.670172+00:00",
+    "last_complete_scan_at": "2026-12-09T18:02:28.651853+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48208923681"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48368794190"
 }

@@ -5,29 +5,29 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
-      "iconURL": "https://github.com/pxx917144686.png",
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **伙伴「门廊」：邻里、串门与明信片。** 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 `dshgo://` 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。\n- **鲸屿 3D 盒庭藏品与观感重做。** 新增离线 3D 程序化鲸屿藏品与全球顺号发号，支持分享固定总览机位、不受系统字号缩放影响的鲸屿海报；同步修复窗外体积光穿墙与加载期 HUD 压住状态栏，重做小屋暮色底与加载态，并在关于页新增 3D 像素观星者铭牌。\n- **伙伴小屋视图记忆与全记录玻璃球。** 进入伙伴小屋自动恢复上次选中的视图（舞台 / 半屏记录 / 全屏记录）；在全屏记录顶部新增可居中拖动微调的玻璃球悬浮视窗，双击回到舞台、下拉切回半屏，展开记录时来源、笔记、地图与工作对话链接均可直接点击，静置时自动降帧省电。\n- **Android Ubuntu 目录共享（SAF）与根目录维护模式。** 在 设置 → 引擎 中支持通过系统存储访问框架（SAF）开放 `/root/workspace` 给 MT 管理器、Material Files 等外部文件管理器（支持引擎运行期并发读写，关闭开关立即收回授权）；同时提供高危「Ubuntu 根目录（维护模式）」，停机并锁定启动入口供外部抢修完整 rootfs，写回与截断保留特殊权限位。\n- **抽屉「来过的日子」日历、文本引用与技能导入。** 侧边栏顶部新增你来过的天数与月度泡泡日历（含 GitHub Star 数与弹性数字滚动），「网页界面」入口归入「模式」切换；对话中新增选中文本段落直接引用回复，Android 手机操控支持从 Markdown 导入经审阅的试跑技能脚本。\n\n#### 改进与修复\n\n- **全栈性能优化与酒馆 35+ 项修复。** 落地覆盖聊天流、酒馆/远程、UI/GPU、冷启动与运行时的全栈优化；集中修复酒馆画布阅读位置保持、未读楼层按视口裁剪与变量延迟拷贝、上下文快照与正则冗余序列化、预设与全局正则异步保存竞态、MVU 启动与续写顺序、脚本按钮与音频面板控制以及失败桥接请求释放。\n- **聊天渐进模糊、自定义壁纸材质与动效细节。** 聊天顶 / 底栏（含新对话空态）改用 Impeller 连续着色器与羽化对齐，消除滚动渐进模糊硬边界；修复伙伴小屋底栏切换液态滑块失效的回归；开启自定义壁纸时柔化卡片、代码、表格与提问框表面材质；在 设置 → 性能 → 动效细节 提供文字扫光、长按发送弹出玻璃工具栏、可选文字乱序解码与回底未读滚动数字等克制动效；升级运行时安装页呼吸光环，并在非首次安装时隐藏步骤条。\n- **伙伴记忆、用量统计与多端稳定性。** 完整保留满盘、系统校时、只读归档、长改名、编辑屏幕话术与流式中断（Gemini / OpenAI / Anthropic）下的记忆日志与用量记录，支持损坏记忆日志逐行恢复与 1.7.0 前既有伙伴会话自动接管；修复 `tawcroot` 回退归因与 `boot-cache` 清理、ChatGPT 令牌拒绝后请求恢复、手机操控后台收尾清理以及鸿蒙本地附件持久化与 JPEG 扫描。\n\n#### 验证情况\n\n这版改动已通过 CI 全量自动化测试（Flutter 分片、Dart 包、Android JVM 单测、运行时与记忆回放、鸿蒙 ArkTS 编译与 iOS 编译检查），但伙伴门廊两机真实串门、Android SAF 在各厂商 ROM 上的外部挂载、以及全机型下的渐进模糊与高帧率表现仍以实机为准。\n\n### English\n\n#### New\n\n- **Companion Porch: neighbors, visits, and postcards.** Adds the Porch section to the companion room. Draft and edit an outfit card in place from her name and persona (with numbered Whale Island stamps for Star holders), pair via one-time QR codes, short codes, or `dshgo://` links, and send her visiting with a gift and note. Both homes receive a postcard with the visit transcript, return-visit action, journal keeping, and read-only access to the neighbor's Whale Island, alongside pacing, per-neighbor daily limits, and hidden mode. Cross-device mail is sealed with local X25519 + Ed25519 identities over a Noise IK blind mailbox and automatically masks phone numbers, emails, links, and local paths.\n- **3D Whale Island collectible and visual rework.** Adds an offline procedural 3D Whale Island diorama with global serial claiming and shareable posters framed from a fixed overview independent of system font scale. Fixes exterior window volumetric beams and startup HUD overlap, reworks the cabin dusk backdrop and loading state, and adds a 3D voxel Stargazer nameplate in About.\n- **Remembered room view and full-log glass ball.** Reopens the companion room in the view last chosen (stage, half log, or full log). Over the full log, she sits in a centered, adjustable glass ball at the top — double-tap to return to stage, pull down to halve the log, keep sources, notes, maps, and active chat links clickable, and settle to a lower frame rate at rest.\n- **Android SAF Ubuntu workspace sharing and rootfs maintenance mode.** Under Settings → Engine, shares `/root/workspace` via Android SAF to external file mana",
+      "iconURL": "https://github.com/ccch1mneyyy.png",
       "versions": [
         {
-          "version": "3.1.0",
-          "date": "2026-12-08T18:20:22Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-          "size": 68041200,
-          "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
+          "version": "1.8.0",
+          "date": "2026-12-09T17:41:43Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
+          "size": 138657614,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **伙伴「门廊」：邻里、串门与明信片。** 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 `dshgo://` 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。\n- **鲸屿 3D 盒庭藏品与观感重做。** 新增离线 3D 程序化鲸屿藏品与全球顺号发号，支持分享固定总览机位、不受系统字号缩放影响的鲸屿海报；同步修复窗外体积光穿墙与加载期 HUD 压住状态栏，重做小屋暮色底与加载态，并在关于页新增 3D 像素观星者铭牌。\n- **伙伴小屋视图记忆与全记录玻璃球。** 进入伙伴小屋自动恢复上次选中的视图（舞台 / 半屏记录 / 全屏记录）；在全屏记录顶部新增可居中拖动微调的玻璃球悬浮视窗，双击回到舞台、下拉切回半屏，展开记录时来源、笔记、地图与工作对话链接均可直接点击，静置时自动降帧省电。\n- **Android Ubuntu 目录共享（SAF）与根目录维护模式。** 在 设置 → 引擎 中支持通过系统存储访问框架（SAF）开放 `/root/workspace` 给 MT 管理器、Material Files 等外部文件管理器（支持引擎运行期并发读写，关闭开关立即收回授权）；同时提供高危「Ubuntu 根目录（维护模式）」，停机并锁定启动入口供外部抢修完整 rootfs，写回与截断保留特殊权限位。\n- **抽屉「来过的日子」日历、文本引用与技能导入。** 侧边栏顶部新增你来过的天数与月度泡泡日历（含 GitHub Star 数与弹性数字滚动），「网页界面」入口归入「模式」切换；对话中新增选中文本段落直接引用回复，Android 手机操控支持从 Markdown 导入经审阅的试跑技能脚本。\n\n#### 改进与修复\n\n- **全栈性能优化与酒馆 35+ 项修复。** 落地覆盖聊天流、酒馆/远程、UI/GPU、冷启动与运行时的全栈优化；集中修复酒馆画布阅读位置保持、未读楼层按视口裁剪与变量延迟拷贝、上下文快照与正则冗余序列化、预设与全局正则异步保存竞态、MVU 启动与续写顺序、脚本按钮与音频面板控制以及失败桥接请求释放。\n- **聊天渐进模糊、自定义壁纸材质与动效细节。** 聊天顶 / 底栏（含新对话空态）改用 Impeller 连续着色器与羽化对齐，消除滚动渐进模糊硬边界；修复伙伴小屋底栏切换液态滑块失效的回归；开启自定义壁纸时柔化卡片、代码、表格与提问框表面材质；在 设置 → 性能 → 动效细节 提供文字扫光、长按发送弹出玻璃工具栏、可选文字乱序解码与回底未读滚动数字等克制动效；升级运行时安装页呼吸光环，并在非首次安装时隐藏步骤条。\n- **伙伴记忆、用量统计与多端稳定性。** 完整保留满盘、系统校时、只读归档、长改名、编辑屏幕话术与流式中断（Gemini / OpenAI / Anthropic）下的记忆日志与用量记录，支持损坏记忆日志逐行恢复与 1.7.0 前既有伙伴会话自动接管；修复 `tawcroot` 回退归因与 `boot-cache` 清理、ChatGPT 令牌拒绝后请求恢复、手机操控后台收尾清理以及鸿蒙本地附件持久化与 JPEG 扫描。\n\n#### 验证情况\n\n这版改动已通过 CI 全量自动化测试（Flutter 分片、Dart 包、Android JVM 单测、运行时与记忆回放、鸿蒙 ArkTS 编译与 iOS 编译检查），但伙伴门廊两机真实串门、Android SAF 在各厂商 ROM 上的外部挂载、以及全机型下的渐进模糊与高帧率表现仍以实机为准。\n\n### English\n\n#### New\n\n- **Companion Porch: neighbors, visits, and postcards.** Adds the Porch section to the companion room. Draft and edit an outfit card in place from her name and persona (with numbered Whale Island stamps for Star holders), pair via one-time QR codes, short codes, or `dshgo://` links, and send her visiting with a gift and note. Both homes receive a postcard with the visit transcript, return-visit action, journal keeping, and read-only access to the neighbor's Whale Island, alongside pacing, per-neighbor daily limits, and hidden mode. Cross-device mail is sealed with local X25519 + Ed25519 identities over a Noise IK blind mailbox and automatically masks phone numbers, emails, links, and local paths.\n- **3D Whale Island collectible and visual rework.** Adds an offline procedural 3D Whale Island diorama with global serial claiming and shareable posters framed from a fixed overview independent of system font scale. Fixes exterior window volumetric beams and startup HUD overlap, reworks the cabin dusk backdrop and loading state, and adds a 3D voxel Stargazer nameplate in About.\n- **Remembered room view and full-log glass ball.** Reopens the companion room in the view last chosen (stage, half log, or full log). Over the full log, she sits in a centered, adjustable glass ball at the top — double-tap to return to stage, pull down to halve the log, keep sources, notes, maps, and active chat links clickable, and settle to a lower frame rate at rest.\n- **Android SAF Ubuntu workspace sharing and rootfs maintenance mode.** Under Settings → Engine, shares `/root/workspace` via Android SAF to external file mana",
           "isPrerelease": false,
           "buildVersion": "1",
-          "minOSVersion": "16.4"
+          "minOSVersion": "15.0"
         }
       ],
-      "githubRepository": "pxx917144686/APP",
+      "githubRepository": "ccch1mneyyy/dsh-Go",
       "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-        68041200,
-        "sha256:24d3709978ff364e14eb06d27f5e5738b68e23122087868c3c5c4408cc40237a",
-        "2026-12-08T18:20:17Z"
+        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
+        138657614,
+        "sha256:f85dddd49977d642d0c3a8a117cddcccd02a57b082f0726e238ab8afc4adbf44",
+        "2026-12-09T17:45:25Z"
       ]
     },
     {
@@ -52,15 +52,65 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1228",
-          "date": "2026-12-08T05:49:17.461Z",
+          "buildVersion": "1240",
+          "date": "2026-12-09T16:32:02.919Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
-          "size": 146554554,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1240.ipa",
+          "size": 146563951,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
         }
+      ]
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara",
+      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "localizedDescription": "Feather is a free on-device iOS application manager/installer built with UIKit for quality.",
+      "subtitle": "On-device signing application",
+      "tintColor": "848ef9",
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "size": 12598584,
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "screenshotURLs": [
+        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Library.png?raw=true",
+        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Repos.png?raw=true",
+        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Sign.png?raw=true",
+        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Store.png?raw=true"
+      ]
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-08T18:20:22Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
+          "size": 68041200,
+          "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
+        68041200,
+        "sha256:24d3709978ff364e14eb06d27f5e5738b68e23122087868c3c5c4408cc40237a",
+        "2026-12-08T18:20:17Z"
       ]
     },
     {
@@ -107,6 +157,83 @@
           }
         ]
       }
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.provenance.ifly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#ff6900",
+      "category": "games",
+      "screenshots": [
+        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
+        "https://ifly-emu.com/screenshots/iphone/search.jpg",
+        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0+1796752269",
+          "buildVersion": "1796752269",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796752269) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa",
+          "size": 111349465,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796705802",
+          "buildVersion": "1796705802",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796705802) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796705802/iFly-1.0.0-1796705802.ipa",
+          "size": 111339236,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796678731",
+          "buildVersion": "1796678731",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
+          "size": 111335347,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796641541",
+          "buildVersion": "1796641541",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
+          "size": 111335381,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796640729",
+          "buildVersion": "1796640729",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796640729) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796640729/iFly-1.0.0-1796640729.ipa",
+          "size": 111333914,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        }
+      ]
     },
     {
       "name": "Kazumi",
@@ -158,83 +285,6 @@
         19320721,
         "sha256:57b0d3de11ae6523cf8003dd31ea8a675686f04cc1fea8a569452a889bdf5c32",
         "2026-12-07T13:35:37Z"
-      ]
-    },
-    {
-      "name": "iFly",
-      "bundleIdentifier": "com.provenance.ifly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#ff6900",
-      "category": "games",
-      "screenshots": [
-        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
-        "https://ifly-emu.com/screenshots/iphone/library.jpg",
-        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
-        "https://ifly-emu.com/screenshots/iphone/search.jpg",
-        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
-        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0+1796678731",
-          "buildVersion": "1796678731",
-          "date": "2026-12-07",
-          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
-          "size": 111335347,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796641541",
-          "buildVersion": "1796641541",
-          "date": "2026-12-07",
-          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
-          "size": 111335381,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796640729",
-          "buildVersion": "1796640729",
-          "date": "2026-12-07",
-          "localizedDescription": "iFly 1.0.0 (build 1796640729) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796640729/iFly-1.0.0-1796640729.ipa",
-          "size": 111333914,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796632990",
-          "buildVersion": "1796632990",
-          "date": "2026-12-07",
-          "localizedDescription": "iFly 1.0.0 (build 1796632990) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796632990/iFly-1.0.0-1796632990.ipa",
-          "size": 111328605,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796624994",
-          "buildVersion": "1796624994",
-          "date": "2026-12-07",
-          "localizedDescription": "iFly 1.0.0 (build 1796624994) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796624994/iFly-1.0.0-1796624994.ipa",
-          "size": 111314104,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
       ]
     },
     {
@@ -315,32 +365,6 @@
         ],
         "privacy": {}
       }
-    },
-    {
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **手机操控快车道与技能脚本回放。** 新增可选的手机操控快车道与本地执行计划：成功跑通的任务流程会自动整理成带参数的技能脚本，可在技能页查看、编辑并直接回放；支持把 OCR 识别到的文字区域作为可点目标，在等待页面时本地自动关闭已记住的弹窗，并记住各应用已验证的页面特征。\n- **语音通话后台与锁屏保持。** Android、iOS、鸿蒙三端均支持在语音通话期间切到后台或锁屏后继续保持通话、字幕恢复与远程流式连接。\n- **伙伴小屋重塑与看屏陪伴升级。** 重塑伙伴小屋界面与动效，支持自定义外观背景；可在小屋内直接悬浮展开聊天并切换模型；细化看屏陪伴控制项，看屏吐槽会留存在对话里并进入长期记忆，便于后续接着聊。\n- **对话消息原地切换版本。** 对话中重新生成或编辑重发消息时，可直接在原位置切换不同版本，不用重开分支。\n- **内联读图预览与富文件预览。** 工具读取图片时，对话流支持内联预览，折叠工具组与回合摘要右侧显示微缩图条；文件预览现已支持直接渲染网页与 SVG、播放音视频以及浏览 ZIP 压缩包目录。\n- **自定义主题工作室升级。** 新增 4 种背景渐变模式、交叉/波浪纹理、浮起表面预设、渐变用户气泡、玻璃助手卡片、渐隐分割线和气泡最大宽度，编辑器加入撤销、模板、随机配色与和谐调色，并打磨全部 5 套内置主题的明暗对比度。\n- **独立内测包与更新通道（DSH Run）。** 新增可与正式版并存的独立内测版构建（包名后缀 `.run`）与专属更新通道，后续内测版可直接在应用内接收内测更新。\n\n#### 改进与修复\n\n- **域名迁移至 `chimneys.ai`。** 官网、分享页、创意工坊与自有下载更新源统一切换至 `go.chimneys.ai` 与 `dl.chimneys.ai`，同时保留旧版插件深链兼容。\n- **动态壁纸、界面动效与触感。** 修复动态壁纸预览黑屏、起播延迟和无缝循环；提纯深色玻璃材质、消缝高频动效并统一按压手感；界面音效改为跟随媒体音量，线性马达改用机型原生点按，并修复晚到停止后残留排队震动。\n- **手机操控交互与稳定性。** 收窄确认弹窗触发范围（搜索提交等不再重复确认，仅在真实发送、支付或删除前询问，任务授权空闲保留 30 分钟）；修复 Android 17 后台虚拟屏启动、后台任务复用与 OCR 敏感区域局部遮罩；内置 PRoot 升级至 `5.1.107.104`。\n- **看屏记忆与悬浮聊天。** 视觉读屏失败时自动回落纯文本；修复悬浮聊天回复在看屏吐槽上反复循环、锁屏期间保持安静以及精确遗忘逻辑。\n- **稳健性细节。** 修复消息草稿写前恢复、损坏备份清单拒收、SSH 凭据读取失败保护、托管分享请求超时中止以及跨夏令时日期标签偏差。\n\n#### 验证情况\n\n这版改动已通过 CI 全量自动化测试（Flutter 分片、Dart 包、Android JVM 单测、运行时与记忆回放、iOS 模拟器引擎冒烟与归档校验、鸿蒙 ArkTS 编译检查），尚未在所有机型上逐项实机验收；手机操控快车道、各厂商系统下的后台语音保活、iOS / 鸿蒙侧载安装以及新域名应用内覆盖升级以实机为准。\n\n### English\n\n#### New\n\n- **Phone-control fast lane and scripted skill replay.** Added an opt-in fast lane and typed local execution plans: successful phone tasks compile into parameterized skill scripts that you can inspect, edit and replay from the Skills page. Recognized OCR text regions can be tapped directly, remembered per-app pop-ups close locally during waits, and verified page features are reused per app.\n- **Background and lock-screen voice calls.** Android, iOS and HarmonyOS now keep active voice calls running in the background and with the screen locked, including subtitle recovery and remote streaming keep-alive.\n- **Redesigned companion room and screen-watching upgrades.** Refreshed the companion room UI and animations with customizable backgrounds, added in-room overlay chat with model switching, polished screen-watching controls, and turned screen remarks into lasting chat context and shared memories.\n- **In-place message version switching.** Regenerated or edited-and-resent messages can now be switched right in place without forking the thread.\n- **Inline image-read previews and rich file preview.** Tool image reads now preview inline in the chat stream with thumbnail strips on collapsed tool groups and turn summaries. File preview now renders web pages and SVG, plays audio and video, and lists ZIP archives.\n- **Expanded Theme Studio.** Added four backdrop gradient modes, cross/waves patterns, elevated surface presets, gradient user bubbles, glass assistant cards, fade dividers, configurable bubble width, plus undo, templates, randomizer and harmonize tools, along with refined light/dark contrast across all five built-in presets.\n- **Standalone preview track (`DSH Run`).** Added a side-by-side preview build (`.run` package ID) with its own dedicated in-app update feed so test builds can self-update independently of stable releases.\n\n#### Improvements & Fixes\n\n- **Migrated domains to `",
-      "iconURL": "https://github.com/ccch1mneyyy.png",
-      "versions": [
-        {
-          "version": "1.7.0",
-          "date": "2026-12-05T17:22:01Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
-          "size": 137297465,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **手机操控快车道与技能脚本回放。** 新增可选的手机操控快车道与本地执行计划：成功跑通的任务流程会自动整理成带参数的技能脚本，可在技能页查看、编辑并直接回放；支持把 OCR 识别到的文字区域作为可点目标，在等待页面时本地自动关闭已记住的弹窗，并记住各应用已验证的页面特征。\n- **语音通话后台与锁屏保持。** Android、iOS、鸿蒙三端均支持在语音通话期间切到后台或锁屏后继续保持通话、字幕恢复与远程流式连接。\n- **伙伴小屋重塑与看屏陪伴升级。** 重塑伙伴小屋界面与动效，支持自定义外观背景；可在小屋内直接悬浮展开聊天并切换模型；细化看屏陪伴控制项，看屏吐槽会留存在对话里并进入长期记忆，便于后续接着聊。\n- **对话消息原地切换版本。** 对话中重新生成或编辑重发消息时，可直接在原位置切换不同版本，不用重开分支。\n- **内联读图预览与富文件预览。** 工具读取图片时，对话流支持内联预览，折叠工具组与回合摘要右侧显示微缩图条；文件预览现已支持直接渲染网页与 SVG、播放音视频以及浏览 ZIP 压缩包目录。\n- **自定义主题工作室升级。** 新增 4 种背景渐变模式、交叉/波浪纹理、浮起表面预设、渐变用户气泡、玻璃助手卡片、渐隐分割线和气泡最大宽度，编辑器加入撤销、模板、随机配色与和谐调色，并打磨全部 5 套内置主题的明暗对比度。\n- **独立内测包与更新通道（DSH Run）。** 新增可与正式版并存的独立内测版构建（包名后缀 `.run`）与专属更新通道，后续内测版可直接在应用内接收内测更新。\n\n#### 改进与修复\n\n- **域名迁移至 `chimneys.ai`。** 官网、分享页、创意工坊与自有下载更新源统一切换至 `go.chimneys.ai` 与 `dl.chimneys.ai`，同时保留旧版插件深链兼容。\n- **动态壁纸、界面动效与触感。** 修复动态壁纸预览黑屏、起播延迟和无缝循环；提纯深色玻璃材质、消缝高频动效并统一按压手感；界面音效改为跟随媒体音量，线性马达改用机型原生点按，并修复晚到停止后残留排队震动。\n- **手机操控交互与稳定性。** 收窄确认弹窗触发范围（搜索提交等不再重复确认，仅在真实发送、支付或删除前询问，任务授权空闲保留 30 分钟）；修复 Android 17 后台虚拟屏启动、后台任务复用与 OCR 敏感区域局部遮罩；内置 PRoot 升级至 `5.1.107.104`。\n- **看屏记忆与悬浮聊天。** 视觉读屏失败时自动回落纯文本；修复悬浮聊天回复在看屏吐槽上反复循环、锁屏期间保持安静以及精确遗忘逻辑。\n- **稳健性细节。** 修复消息草稿写前恢复、损坏备份清单拒收、SSH 凭据读取失败保护、托管分享请求超时中止以及跨夏令时日期标签偏差。\n\n#### 验证情况\n\n这版改动已通过 CI 全量自动化测试（Flutter 分片、Dart 包、Android JVM 单测、运行时与记忆回放、iOS 模拟器引擎冒烟与归档校验、鸿蒙 ArkTS 编译检查），尚未在所有机型上逐项实机验收；手机操控快车道、各厂商系统下的后台语音保活、iOS / 鸿蒙侧载安装以及新域名应用内覆盖升级以实机为准。\n\n### English\n\n#### New\n\n- **Phone-control fast lane and scripted skill replay.** Added an opt-in fast lane and typed local execution plans: successful phone tasks compile into parameterized skill scripts that you can inspect, edit and replay from the Skills page. Recognized OCR text regions can be tapped directly, remembered per-app pop-ups close locally during waits, and verified page features are reused per app.\n- **Background and lock-screen voice calls.** Android, iOS and HarmonyOS now keep active voice calls running in the background and with the screen locked, including subtitle recovery and remote streaming keep-alive.\n- **Redesigned companion room and screen-watching upgrades.** Refreshed the companion room UI and animations with customizable backgrounds, added in-room overlay chat with model switching, polished screen-watching controls, and turned screen remarks into lasting chat context and shared memories.\n- **In-place message version switching.** Regenerated or edited-and-resent messages can now be switched right in place without forking the thread.\n- **Inline image-read previews and rich file preview.** Tool image reads now preview inline in the chat stream with thumbnail strips on collapsed tool groups and turn summaries. File preview now renders web pages and SVG, plays audio and video, and lists ZIP archives.\n- **Expanded Theme Studio.** Added four backdrop gradient modes, cross/waves patterns, elevated surface presets, gradient user bubbles, glass assistant cards, fade dividers, configurable bubble width, plus undo, templates, randomizer and harmonize tools, along with refined light/dark contrast across all five built-in presets.\n- **Standalone preview track (`DSH Run`).** Added a side-by-side preview build (`.run` package ID) with its own dedicated in-app update feed so test builds can self-update independently of stable releases.\n\n#### Improvements & Fixes\n\n- **Migrated domains to `",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "ccch1mneyyy/dsh-Go",
-      "githubAsset": [
-        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
-        137297465,
-        "sha256:3780c12fb1f50ce2649765a295e1e54c17a4b629519177cc56f640107fc3a463",
-        "2026-12-05T18:47:56Z"
-      ]
     },
     {
       "name": "AIRI",
@@ -1117,30 +1141,6 @@
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
           "size": 4521039
         }
-      ]
-    },
-    {
-      "name": "Feather",
-      "bundleIdentifier": "thewonderofyou.Feather",
-      "developerName": "Samara",
-      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
-      "localizedDescription": "Feather is a free on-device iOS application manager/installer built with UIKit for quality.",
-      "subtitle": "On-device signing application",
-      "tintColor": "848ef9",
-      "versions": [
-        {
-          "version": "2.9.0",
-          "date": "2026-07-05T02:11:53Z",
-          "size": 12598584,
-          "downloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "screenshotURLs": [
-        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Library.png?raw=true",
-        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Repos.png?raw=true",
-        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Sign.png?raw=true",
-        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Store.png?raw=true"
       ]
     },
     {
