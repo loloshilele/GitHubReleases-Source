@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:41:06.599218+00:00",
+  "generated_at": "2026-12-09T01:56:42.670172+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -300,15 +300,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 84,
-      "eligible_releases": 60,
+      "releases_scanned": 85,
+      "eligible_releases": 61,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.0.9"
+          "version": "3.1.0"
         },
         {
           "name": "APP",
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 154,
-      "eligible_releases": 148,
+      "releases_scanned": 157,
+      "eligible_releases": 149,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -776,7 +776,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 44,
-      "eligible_releases": 9,
+      "eligible_releases": 10,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-08T15:41:06.599218+00:00",
+    "last_complete_scan_at": "2026-12-09T01:56:42.670172+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48096436875"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48208923681"
 }
