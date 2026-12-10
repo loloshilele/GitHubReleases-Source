@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:02:28.651853+00:00",
+  "generated_at": "2026-12-10T08:54:21.196244+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -165,7 +165,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 20,
-      "eligible_releases": 18,
+      "eligible_releases": 17,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -178,15 +178,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 32,
-      "eligible_releases": 27,
+      "releases_scanned": 34,
+      "eligible_releases": 28,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "1.8.0"
+          "version": "1.8.1"
         }
       ],
       "retained_apps": 0
@@ -300,15 +300,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 85,
-      "eligible_releases": 61,
+      "releases_scanned": 86,
+      "eligible_releases": 62,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.1.0"
+          "version": "3.1.1"
         },
         {
           "name": "APP",
@@ -409,8 +409,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 134,
-      "eligible_releases": 134,
+      "releases_scanned": 135,
+      "eligible_releases": 135,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -527,15 +527,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 10,
-      "eligible_releases": 10,
+      "releases_scanned": 11,
+      "eligible_releases": 11,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "StikDebug",
           "bundleIdentifier": "com.stik.stikdebug",
-          "version": "3.2.2"
+          "version": "3.3.0"
         }
       ],
       "retained_apps": 0
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 158,
-      "eligible_releases": 150,
+      "releases_scanned": 159,
+      "eligible_releases": 151,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -705,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 43,
-      "eligible_releases": 43,
+      "releases_scanned": 44,
+      "eligible_releases": 44,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -719,8 +719,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 89,
-      "eligible_releases": 89,
+      "releases_scanned": 90,
+      "eligible_releases": 90,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 315,
-      "eligible_releases": 155,
+      "releases_scanned": 317,
+      "eligible_releases": 156,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-09T18:02:28.651853+00:00",
+    "last_complete_scan_at": "2026-12-10T08:54:21.196244+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48368794190"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48509003845"
 }

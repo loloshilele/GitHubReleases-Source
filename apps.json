@@ -5,18 +5,44 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+      "iconURL": "https://github.com/StikDebug.png",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-10T01:26:49Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "githubRepository": "StikDebug/StikDebug",
+      "githubAsset": [
+        "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+        17353262,
+        "sha256:c73a89db23e09288816c83e26d68364d48ce32660e55648c72bf30f861e27694",
+        "2026-12-10T01:28:35Z"
+      ]
+    },
+    {
       "name": "DSH Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **伙伴「门廊」：邻里、串门与明信片。** 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 `dshgo://` 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。\n- **鲸屿 3D 盒庭藏品与观感重做。** 新增离线 3D 程序化鲸屿藏品与全球顺号发号，支持分享固定总览机位、不受系统字号缩放影响的鲸屿海报；同步修复窗外体积光穿墙与加载期 HUD 压住状态栏，重做小屋暮色底与加载态，并在关于页新增 3D 像素观星者铭牌。\n- **伙伴小屋视图记忆与全记录玻璃球。** 进入伙伴小屋自动恢复上次选中的视图（舞台 / 半屏记录 / 全屏记录）；在全屏记录顶部新增可居中拖动微调的玻璃球悬浮视窗，双击回到舞台、下拉切回半屏，展开记录时来源、笔记、地图与工作对话链接均可直接点击，静置时自动降帧省电。\n- **Android Ubuntu 目录共享（SAF）与根目录维护模式。** 在 设置 → 引擎 中支持通过系统存储访问框架（SAF）开放 `/root/workspace` 给 MT 管理器、Material Files 等外部文件管理器（支持引擎运行期并发读写，关闭开关立即收回授权）；同时提供高危「Ubuntu 根目录（维护模式）」，停机并锁定启动入口供外部抢修完整 rootfs，写回与截断保留特殊权限位。\n- **抽屉「来过的日子」日历、文本引用与技能导入。** 侧边栏顶部新增你来过的天数与月度泡泡日历（含 GitHub Star 数与弹性数字滚动），「网页界面」入口归入「模式」切换；对话中新增选中文本段落直接引用回复，Android 手机操控支持从 Markdown 导入经审阅的试跑技能脚本。\n\n#### 改进与修复\n\n- **全栈性能优化与酒馆 35+ 项修复。** 落地覆盖聊天流、酒馆/远程、UI/GPU、冷启动与运行时的全栈优化；集中修复酒馆画布阅读位置保持、未读楼层按视口裁剪与变量延迟拷贝、上下文快照与正则冗余序列化、预设与全局正则异步保存竞态、MVU 启动与续写顺序、脚本按钮与音频面板控制以及失败桥接请求释放。\n- **聊天渐进模糊、自定义壁纸材质与动效细节。** 聊天顶 / 底栏（含新对话空态）改用 Impeller 连续着色器与羽化对齐，消除滚动渐进模糊硬边界；修复伙伴小屋底栏切换液态滑块失效的回归；开启自定义壁纸时柔化卡片、代码、表格与提问框表面材质；在 设置 → 性能 → 动效细节 提供文字扫光、长按发送弹出玻璃工具栏、可选文字乱序解码与回底未读滚动数字等克制动效；升级运行时安装页呼吸光环，并在非首次安装时隐藏步骤条。\n- **伙伴记忆、用量统计与多端稳定性。** 完整保留满盘、系统校时、只读归档、长改名、编辑屏幕话术与流式中断（Gemini / OpenAI / Anthropic）下的记忆日志与用量记录，支持损坏记忆日志逐行恢复与 1.7.0 前既有伙伴会话自动接管；修复 `tawcroot` 回退归因与 `boot-cache` 清理、ChatGPT 令牌拒绝后请求恢复、手机操控后台收尾清理以及鸿蒙本地附件持久化与 JPEG 扫描。\n\n#### 验证情况\n\n这版改动已通过 CI 全量自动化测试（Flutter 分片、Dart 包、Android JVM 单测、运行时与记忆回放、鸿蒙 ArkTS 编译与 iOS 编译检查），但伙伴门廊两机真实串门、Android SAF 在各厂商 ROM 上的外部挂载、以及全机型下的渐进模糊与高帧率表现仍以实机为准。\n\n### English\n\n#### New\n\n- **Companion Porch: neighbors, visits, and postcards.** Adds the Porch section to the companion room. Draft and edit an outfit card in place from her name and persona (with numbered Whale Island stamps for Star holders), pair via one-time QR codes, short codes, or `dshgo://` links, and send her visiting with a gift and note. Both homes receive a postcard with the visit transcript, return-visit action, journal keeping, and read-only access to the neighbor's Whale Island, alongside pacing, per-neighbor daily limits, and hidden mode. Cross-device mail is sealed with local X25519 + Ed25519 identities over a Noise IK blind mailbox and automatically masks phone numbers, emails, links, and local paths.\n- **3D Whale Island collectible and visual rework.** Adds an offline procedural 3D Whale Island diorama with global serial claiming and shareable posters framed from a fixed overview independent of system font scale. Fixes exterior window volumetric beams and startup HUD overlap, reworks the cabin dusk backdrop and loading state, and adds a 3D voxel Stargazer nameplate in About.\n- **Remembered room view and full-log glass ball.** Reopens the companion room in the view last chosen (stage, half log, or full log). Over the full log, she sits in a centered, adjustable glass ball at the top — double-tap to return to stage, pull down to halve the log, keep sources, notes, maps, and active chat links clickable, and settle to a lower frame rate at rest.\n- **Android SAF Ubuntu workspace sharing and rootfs maintenance mode.** Under Settings → Engine, shares `/root/workspace` via Android SAF to external file mana",
+      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n1.8.0 的修复版：只配了第三方模型也能用门廊和酒馆了，动态壁纸和伙伴小屋的显示也顺手理顺。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go)。\n\n#### 修复\n\n- **门廊串门不再只认 DeepSeek 官方 Key。** 替她草拟外出名片、派她串门和回访，现在都跟着「她的模型」走：完整模式下用她这个会话绑定的模型，本机引擎里配的第三方服务商也可以；没有会话时才用手机上的 DeepSeek Key。连不上本机引擎时提示离线，不再误报「先在设置里配好模型」。\n- **酒馆直接用 App 里配好的第三方模型。** 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。\n- **动态壁纸下底栏不再有接缝。** 视频壁纸时，聊天底栏上方那条一像素的暗线去掉了，底栏和壁纸自然过渡。\n- **伙伴小屋「她的模型」不再竖排。** 模型名很长时不再把标题挤成一列一个字，名字单行显示、放不下就省略；「厂商/模型」格式里重复的厂商前缀会去掉（`deepseek/deepseek-v4.1-flash` 显示为 `V4.1 Flash`）。\n- **门廊细节加固。** 取消了的名片草稿不再继续请求模型；出门前和手动串门时，会重新核对名片是否已撤回、单个邻居的每日上限；`www.` 链接只在词首识别；信箱确认后少做无谓的重扫。\n\n### English\n\nA fix release for 1.8.0: the Porch and the Tavern now work with only a third-party model set up, and the video wallpaper and companion room read cleanly. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go).\n\n#### Fixes\n\n- **Porch visits no longer need a DeepSeek key.** Drafting her card, sending her visiting and return visits now follow \"Her model\": in Full mode, the model bound to her conversation, third-party providers on the on-device engine included; only without a conversation does it use the phone's DeepSeek key. An engine that can't be reached now reads as offline instead of \"set up a model first\".\n- **The Tavern uses third-party models already set up in the app.** On the built-in DeepSeek channel with no key, the Tavern adds an OpenAI-compatible provider set up on the on-device engine (with the key the phone keeps, and its headers) as a channel and switches to it, so nothing is set up twice; a remote host's providers are not taken automatically. With none available, the banner says no model is set up yet and offers a DeepSeek key or any channel.\n- **No seam above the bar on video wallpapers.** The one-pixel dark line above the chat bar is gone; the bar blends into the wallpaper.\n- **\"Her model\" no longer stacks vertically.** A long model name keeps to one line and is shortened when it doesn't fit, instead of squeezing the title one character per line; a `vendor/model` name drops the vendor when the model's own name repeats it (`deepseek/deepseek-v4.1-flash` shows as `V4.1 Flash`).\n- **Porch hardening.** A cancelled card draft no longer goes on to ask the model; outings and manual visits recheck a withdrawn card and per-neighbor daily caps; `www.` is recognized as a link only at the start of a word; mailbox acknowledgements skip needless rescans.\n",
       "iconURL": "https://github.com/ccch1mneyyy.png",
       "versions": [
         {
-          "version": "1.8.0",
-          "date": "2026-12-09T17:41:43Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
-          "size": 138657614,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **伙伴「门廊」：邻里、串门与明信片。** 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 `dshgo://` 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。\n- **鲸屿 3D 盒庭藏品与观感重做。** 新增离线 3D 程序化鲸屿藏品与全球顺号发号，支持分享固定总览机位、不受系统字号缩放影响的鲸屿海报；同步修复窗外体积光穿墙与加载期 HUD 压住状态栏，重做小屋暮色底与加载态，并在关于页新增 3D 像素观星者铭牌。\n- **伙伴小屋视图记忆与全记录玻璃球。** 进入伙伴小屋自动恢复上次选中的视图（舞台 / 半屏记录 / 全屏记录）；在全屏记录顶部新增可居中拖动微调的玻璃球悬浮视窗，双击回到舞台、下拉切回半屏，展开记录时来源、笔记、地图与工作对话链接均可直接点击，静置时自动降帧省电。\n- **Android Ubuntu 目录共享（SAF）与根目录维护模式。** 在 设置 → 引擎 中支持通过系统存储访问框架（SAF）开放 `/root/workspace` 给 MT 管理器、Material Files 等外部文件管理器（支持引擎运行期并发读写，关闭开关立即收回授权）；同时提供高危「Ubuntu 根目录（维护模式）」，停机并锁定启动入口供外部抢修完整 rootfs，写回与截断保留特殊权限位。\n- **抽屉「来过的日子」日历、文本引用与技能导入。** 侧边栏顶部新增你来过的天数与月度泡泡日历（含 GitHub Star 数与弹性数字滚动），「网页界面」入口归入「模式」切换；对话中新增选中文本段落直接引用回复，Android 手机操控支持从 Markdown 导入经审阅的试跑技能脚本。\n\n#### 改进与修复\n\n- **全栈性能优化与酒馆 35+ 项修复。** 落地覆盖聊天流、酒馆/远程、UI/GPU、冷启动与运行时的全栈优化；集中修复酒馆画布阅读位置保持、未读楼层按视口裁剪与变量延迟拷贝、上下文快照与正则冗余序列化、预设与全局正则异步保存竞态、MVU 启动与续写顺序、脚本按钮与音频面板控制以及失败桥接请求释放。\n- **聊天渐进模糊、自定义壁纸材质与动效细节。** 聊天顶 / 底栏（含新对话空态）改用 Impeller 连续着色器与羽化对齐，消除滚动渐进模糊硬边界；修复伙伴小屋底栏切换液态滑块失效的回归；开启自定义壁纸时柔化卡片、代码、表格与提问框表面材质；在 设置 → 性能 → 动效细节 提供文字扫光、长按发送弹出玻璃工具栏、可选文字乱序解码与回底未读滚动数字等克制动效；升级运行时安装页呼吸光环，并在非首次安装时隐藏步骤条。\n- **伙伴记忆、用量统计与多端稳定性。** 完整保留满盘、系统校时、只读归档、长改名、编辑屏幕话术与流式中断（Gemini / OpenAI / Anthropic）下的记忆日志与用量记录，支持损坏记忆日志逐行恢复与 1.7.0 前既有伙伴会话自动接管；修复 `tawcroot` 回退归因与 `boot-cache` 清理、ChatGPT 令牌拒绝后请求恢复、手机操控后台收尾清理以及鸿蒙本地附件持久化与 JPEG 扫描。\n\n#### 验证情况\n\n这版改动已通过 CI 全量自动化测试（Flutter 分片、Dart 包、Android JVM 单测、运行时与记忆回放、鸿蒙 ArkTS 编译与 iOS 编译检查），但伙伴门廊两机真实串门、Android SAF 在各厂商 ROM 上的外部挂载、以及全机型下的渐进模糊与高帧率表现仍以实机为准。\n\n### English\n\n#### New\n\n- **Companion Porch: neighbors, visits, and postcards.** Adds the Porch section to the companion room. Draft and edit an outfit card in place from her name and persona (with numbered Whale Island stamps for Star holders), pair via one-time QR codes, short codes, or `dshgo://` links, and send her visiting with a gift and note. Both homes receive a postcard with the visit transcript, return-visit action, journal keeping, and read-only access to the neighbor's Whale Island, alongside pacing, per-neighbor daily limits, and hidden mode. Cross-device mail is sealed with local X25519 + Ed25519 identities over a Noise IK blind mailbox and automatically masks phone numbers, emails, links, and local paths.\n- **3D Whale Island collectible and visual rework.** Adds an offline procedural 3D Whale Island diorama with global serial claiming and shareable posters framed from a fixed overview independent of system font scale. Fixes exterior window volumetric beams and startup HUD overlap, reworks the cabin dusk backdrop and loading state, and adds a 3D voxel Stargazer nameplate in About.\n- **Remembered room view and full-log glass ball.** Reopens the companion room in the view last chosen (stage, half log, or full log). Over the full log, she sits in a centered, adjustable glass ball at the top — double-tap to return to stage, pull down to halve the log, keep sources, notes, maps, and active chat links clickable, and settle to a lower frame rate at rest.\n- **Android SAF Ubuntu workspace sharing and rootfs maintenance mode.** Under Settings → Engine, shares `/root/workspace` via Android SAF to external file mana",
+          "version": "1.8.1",
+          "date": "2026-12-10T01:14:53Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
+          "size": 138661208,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n1.8.0 的修复版：只配了第三方模型也能用门廊和酒馆了，动态壁纸和伙伴小屋的显示也顺手理顺。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go)。\n\n#### 修复\n\n- **门廊串门不再只认 DeepSeek 官方 Key。** 替她草拟外出名片、派她串门和回访，现在都跟着「她的模型」走：完整模式下用她这个会话绑定的模型，本机引擎里配的第三方服务商也可以；没有会话时才用手机上的 DeepSeek Key。连不上本机引擎时提示离线，不再误报「先在设置里配好模型」。\n- **酒馆直接用 App 里配好的第三方模型。** 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。\n- **动态壁纸下底栏不再有接缝。** 视频壁纸时，聊天底栏上方那条一像素的暗线去掉了，底栏和壁纸自然过渡。\n- **伙伴小屋「她的模型」不再竖排。** 模型名很长时不再把标题挤成一列一个字，名字单行显示、放不下就省略；「厂商/模型」格式里重复的厂商前缀会去掉（`deepseek/deepseek-v4.1-flash` 显示为 `V4.1 Flash`）。\n- **门廊细节加固。** 取消了的名片草稿不再继续请求模型；出门前和手动串门时，会重新核对名片是否已撤回、单个邻居的每日上限；`www.` 链接只在词首识别；信箱确认后少做无谓的重扫。\n\n### English\n\nA fix release for 1.8.0: the Porch and the Tavern now work with only a third-party model set up, and the video wallpaper and companion room read cleanly. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go).\n\n#### Fixes\n\n- **Porch visits no longer need a DeepSeek key.** Drafting her card, sending her visiting and return visits now follow \"Her model\": in Full mode, the model bound to her conversation, third-party providers on the on-device engine included; only without a conversation does it use the phone's DeepSeek key. An engine that can't be reached now reads as offline instead of \"set up a model first\".\n- **The Tavern uses third-party models already set up in the app.** On the built-in DeepSeek channel with no key, the Tavern adds an OpenAI-compatible provider set up on the on-device engine (with the key the phone keeps, and its headers) as a channel and switches to it, so nothing is set up twice; a remote host's providers are not taken automatically. With none available, the banner says no model is set up yet and offers a DeepSeek key or any channel.\n- **No seam above the bar on video wallpapers.** The one-pixel dark line above the chat bar is gone; the bar blends into the wallpaper.\n- **\"Her model\" no longer stacks vertically.** A long model name keeps to one line and is shortened when it doesn't fit, instead of squeezing the title one character per line; a `vendor/model` name drops the vendor when the model's own name repeats it (`deepseek/deepseek-v4.1-flash` shows as `V4.1 Flash`).\n- **Porch hardening.** A cancelled card draft no longer goes on to ask the model; outings and manual visits recheck a withdrawn card and per-neighbor daily caps; `www.` is recognized as a link only at the start of a word; mailbox acknowledgements skip needless rescans.\n",
           "isPrerelease": false,
           "buildVersion": "1",
           "minOSVersion": "15.0"
@@ -24,10 +50,36 @@
       ],
       "githubRepository": "ccch1mneyyy/dsh-Go",
       "githubAsset": [
-        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
-        138657614,
-        "sha256:f85dddd49977d642d0c3a8a117cddcccd02a57b082f0726e238ab8afc4adbf44",
-        "2026-12-09T17:45:25Z"
+        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
+        138661208,
+        "sha256:40c107dabd3e1a2fd61219cd9af42ee179727ffacace5a4f5f36e226cf2b22c9",
+        "2026-12-10T02:04:07Z"
+      ]
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n```js\r\n\r\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\r\n\r\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\r\n\r\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2726\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0b0aa5bd-7ed9-4b76-bdd6-f226086b2f3b\" />\r\n",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "date": "2026-12-09T19:58:44Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
+          "size": 68125948,
+          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n```js\r\n\r\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\r\n\r\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\r\n\r\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2726\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0b0aa5bd-7ed9-4b76-bdd6-f226086b2f3b\" />\r\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
+        68125948,
+        "sha256:c5dbe460852767aa62a228da3f39a04d50cabef6289044a1136fc2ffda7dc859",
+        "2026-12-09T19:56:09Z"
       ]
     },
     {
@@ -85,32 +137,6 @@
         "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Repos.png?raw=true",
         "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Sign.png?raw=true",
         "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Store.png?raw=true"
-      ]
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-08T18:20:22Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-          "size": 68041200,
-          "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-        68041200,
-        "sha256:24d3709978ff364e14eb06d27f5e5738b68e23122087868c3c5c4408cc40237a",
-        "2026-12-08T18:20:17Z"
       ]
     },
     {
@@ -884,32 +910,6 @@
           }
         ]
       }
-    },
-    {
-      "name": "StikDebug",
-      "bundleIdentifier": "com.stik.stikdebug",
-      "developerName": "StikDebug",
-      "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
-      "iconURL": "https://github.com/StikDebug.png",
-      "versions": [
-        {
-          "version": "3.2.2",
-          "date": "2026-11-08T22:05:57Z",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-          "size": 16924687,
-          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "githubRepository": "StikDebug/StikDebug",
-      "githubAsset": [
-        "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-        16924687,
-        "sha256:2f238d89ba828d41b7830e4b1bae44ee6fd04e50d3d8c0ffe15ad47bd66af170",
-        "2026-11-08T22:07:37Z"
-      ]
     },
     {
       "name": "Delta",
