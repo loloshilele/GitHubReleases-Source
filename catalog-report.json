@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:56:40.915435+00:00",
+  "generated_at": "2026-12-11T05:58:49.884293+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -76,11 +76,11 @@
     },
     {
       "url": "https://altstore.ignitedemulator.com/",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -300,15 +300,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 86,
-      "eligible_releases": 62,
+      "releases_scanned": 87,
+      "eligible_releases": 63,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.1.1"
+          "version": "3.1.2"
         },
         {
           "name": "APP",
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 275,
-      "eligible_releases": 273,
+      "releases_scanned": 276,
+      "eligible_releases": 274,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1001,7 +1001,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 319,
+      "releases_scanned": 320,
       "eligible_releases": 157,
       "status": "no_ipa",
       "attempts": 1,
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-11T03:56:40.915435+00:00",
+    "last_complete_scan_at": "2026-12-11T05:58:49.884293+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48709467502"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48724630745"
 }
