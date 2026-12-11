@@ -5,6 +5,167 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1244",
+          "date": "2026-12-11T02:41:45.852Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1244.ipa",
+          "size": 146574776,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        }
+      ]
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这一版迎来重磅升级：伙伴串门现在支持跨手机真实对聊并写进各自记忆，还带来「精简模式」、纸面鲸屿分享卡片、双源插件市场与双列创意工坊改版、对话轨迹直跳轮次、轻点消息查看时间以及官方渠道安全提示。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，让更多人发现它！\n\n#### 新功能\n\n- **伙伴门廊真实对聊与串门记忆。** 派她出门串门时，两位伙伴现在会在各自手机上用各自的模型你来我往聊满 4 句（打招呼 → 邻居回话 → 再聊一句 → 邻居送别），消息通过加密盲信箱异步传递，双方手机无需同时在线；若对方版本较旧、关闭了亲自接待、开启深潜模式或超过一天未回话，本机仍会优雅收尾并送达兼容旧版的明信片。门廊「正在串门」实时逐句浮现对话与当前轮次状态（等待对方回话 / 正在想下一句），串门结束后双方伙伴还会用各自口吻把这次串门记进记忆里（邻居的话以引用区分，手动删掉的记忆不会重新回来）。门廊设置同步新增**「她自己接待客人」**（默认开启）与**「串门时可以聊起你们的事」**（默认关闭，开启后会挑一件最近的小事并在脱敏隐私后聊起）。\n- **精简模式：按需收起用不上的功能。** 首次运行选好本机或远程主机后，新增「要精简一点吗？」引导：可保持完整体验不变，也可勾选收起暂时用不上的功能（伙伴小屋、酒馆、桌宠、鲸屿卡片、社区），随时都能在 **设置 → 界面 → 精简模式** 中单项开启或恢复（老用户升级后默认保持原有界面不变）。收起后对应入口会从侧栏、模式面板、设置首页、全部功能与新对话小技巧中隐去；收起伙伴小屋时同步停掉主动提醒与前台门廊同步，聊天与记忆完好保留，放回即无缝续接。\n- **纸面鲸屿卡片与更精致的 3D 盒庭界面。** 鲸屿分享卡片全新重绘为 3:4 纸面海报：双线边框与四角星标、衬线体小屋名与光影地平线、透明底立体盒庭剪影、每座主题小屋专属短句、带仓库二维码的齿孔邮票，以及底部 `@handle | 日期 | 相伴天数` 落款；内置 6 种主题纸色，分享面板中可自由切换。3D 盒庭界面同步精修为统一衬线标题、单行底部控件（机位预设与三款手绘光影图标）、浅色 Star 按钮与更柔和的加载过渡，截卡后自动恢复实时画面的泛光分辨率。\n- **双源插件市场与创意工坊双列改版。** 插件市场升级为互不阻塞的 **DSH Go 市场** 与 **社区目录** 双视图，覆盖 10 大分类、18 个多选标签并收录 113 款插件；新增安装量统计、点赞、多维度排序（默认 / 热门 / 最多安装 / 最多赞 / 最新）以及无需登录即可匿名参与的「大家怎么看」口碑短签，详情页清晰展示原生适配能力与风险标注。创意工坊焕新为双列视觉网格，支持分类排序、创作者里程碑徽章、**主题包免落盘全 App 实时预览**（退出自动还原、满意一键安装）以及离线也可导出的**桌搭分享码**。\n- **对话轨迹直跳聊天轮次与点消息看时间。** 对话详情的「轨迹」升级为轮次目录：每张轮次卡片显示开始时间，已结束轮次默认折叠、仅展开进行中的一轮；点卡片可直接跳回聊天里那一轮（支持自动加载更早历史并以落点高亮提示），点击右侧箭头区域可独立展开或收起步骤。聊天中轻点任意消息即可在下方展开它的发送时间（AI 回复同步显示模型名），再点收起，且不影响双击选词、长按选字与链接/按钮点击。\n- **官方下载渠道与防投毒提示页。** 首次启动与升级后新增「认准官方下载渠道」安全提示页，明确列出唯一官方 GitHub 仓库（`github.com/ccch1mneyyy/dsh-go`）、官方网站（`go.chimneys.ai`）与作者本人主页，提醒防范盗版站点与篡改安装包。\n\n#### 体验优化与稳定加固\n\n- **伙伴门廊体验升级与全面加固。** 同一枚结契码在 30 分钟有效期内现在可连续接待多位好友，并实时列出通过该码结邻的对象；邻居达到 6 位及以上时自动出现搜索栏，支持在详情卡片或长按列表项一键置顶常用邻居。任意一方重装 App 后，保存过的邻居只需重扫新结契码即可无缝修复结契；安全存储丢失后的身份与手账恢复更加可靠。同步增强第三方模型对包裹式与思考前缀 JSON 回复的解析及异常字符重试，对方繁忙或限流时清晰提示，切换伙伴或取消串门时立即中止在途请求，并修复纯数字 GitHub 用户名生成首张名片受阻、名片草稿保存失败卡态等细节问题，进一步减少无谓扫描。\n- **市场缓存、工坊投稿与使用说明完善。** 插件市场自动修复异常 304 缓存并串行化落盘，刷新仅作用于当前视图；工坊未完成投稿支持撤回，下载链接刷新失败的反馈更明确；用户使用说明（含鸿蒙版与内置指南技能）同步更新并独立整理伙伴小屋、门廊与鲸屿章节。\n\n### English\n\nThis release introduces real cross-phone companion conversations with shared visit memories, alongside Slim Mode, redesigned paper-style Whale Island share cards, a dual-source Plugin Market and 2-column Creative Workshop, turn-jumping from Session Trajectory, tap-to-view message timestamps, and an official-channels safety notice. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go) so more people can discover it!\n\n#### New Features\n\n- **Real cross-phone Porch conversations & visit memories.** When she visits a neighbor, each phone now writes its own companion's lines using its own model across a four-line exchange (greeting → reply → follow-up → farewell) over encrypted async mail, so both phones don't need to be online at once; if the neighbor is on an older version, has hosting off, is hidden, or doesn't reply within a day, her own phone completes the visit and still delivers a compatible postcard. The Porch shows live progress as each line arrives (\"Waiting for … to reply\", \"… is thinking what to say\"), and when a visit ends each companion remembers it in her own voice with the neighbor's words kept as quotes (deleted",
+      "iconURL": "https://github.com/ccch1mneyyy.png",
+      "versions": [
+        {
+          "version": "1.8.2",
+          "date": "2026-12-10T17:53:03Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
+          "size": 139341970,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这一版迎来重磅升级：伙伴串门现在支持跨手机真实对聊并写进各自记忆，还带来「精简模式」、纸面鲸屿分享卡片、双源插件市场与双列创意工坊改版、对话轨迹直跳轮次、轻点消息查看时间以及官方渠道安全提示。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，让更多人发现它！\n\n#### 新功能\n\n- **伙伴门廊真实对聊与串门记忆。** 派她出门串门时，两位伙伴现在会在各自手机上用各自的模型你来我往聊满 4 句（打招呼 → 邻居回话 → 再聊一句 → 邻居送别），消息通过加密盲信箱异步传递，双方手机无需同时在线；若对方版本较旧、关闭了亲自接待、开启深潜模式或超过一天未回话，本机仍会优雅收尾并送达兼容旧版的明信片。门廊「正在串门」实时逐句浮现对话与当前轮次状态（等待对方回话 / 正在想下一句），串门结束后双方伙伴还会用各自口吻把这次串门记进记忆里（邻居的话以引用区分，手动删掉的记忆不会重新回来）。门廊设置同步新增**「她自己接待客人」**（默认开启）与**「串门时可以聊起你们的事」**（默认关闭，开启后会挑一件最近的小事并在脱敏隐私后聊起）。\n- **精简模式：按需收起用不上的功能。** 首次运行选好本机或远程主机后，新增「要精简一点吗？」引导：可保持完整体验不变，也可勾选收起暂时用不上的功能（伙伴小屋、酒馆、桌宠、鲸屿卡片、社区），随时都能在 **设置 → 界面 → 精简模式** 中单项开启或恢复（老用户升级后默认保持原有界面不变）。收起后对应入口会从侧栏、模式面板、设置首页、全部功能与新对话小技巧中隐去；收起伙伴小屋时同步停掉主动提醒与前台门廊同步，聊天与记忆完好保留，放回即无缝续接。\n- **纸面鲸屿卡片与更精致的 3D 盒庭界面。** 鲸屿分享卡片全新重绘为 3:4 纸面海报：双线边框与四角星标、衬线体小屋名与光影地平线、透明底立体盒庭剪影、每座主题小屋专属短句、带仓库二维码的齿孔邮票，以及底部 `@handle | 日期 | 相伴天数` 落款；内置 6 种主题纸色，分享面板中可自由切换。3D 盒庭界面同步精修为统一衬线标题、单行底部控件（机位预设与三款手绘光影图标）、浅色 Star 按钮与更柔和的加载过渡，截卡后自动恢复实时画面的泛光分辨率。\n- **双源插件市场与创意工坊双列改版。** 插件市场升级为互不阻塞的 **DSH Go 市场** 与 **社区目录** 双视图，覆盖 10 大分类、18 个多选标签并收录 113 款插件；新增安装量统计、点赞、多维度排序（默认 / 热门 / 最多安装 / 最多赞 / 最新）以及无需登录即可匿名参与的「大家怎么看」口碑短签，详情页清晰展示原生适配能力与风险标注。创意工坊焕新为双列视觉网格，支持分类排序、创作者里程碑徽章、**主题包免落盘全 App 实时预览**（退出自动还原、满意一键安装）以及离线也可导出的**桌搭分享码**。\n- **对话轨迹直跳聊天轮次与点消息看时间。** 对话详情的「轨迹」升级为轮次目录：每张轮次卡片显示开始时间，已结束轮次默认折叠、仅展开进行中的一轮；点卡片可直接跳回聊天里那一轮（支持自动加载更早历史并以落点高亮提示），点击右侧箭头区域可独立展开或收起步骤。聊天中轻点任意消息即可在下方展开它的发送时间（AI 回复同步显示模型名），再点收起，且不影响双击选词、长按选字与链接/按钮点击。\n- **官方下载渠道与防投毒提示页。** 首次启动与升级后新增「认准官方下载渠道」安全提示页，明确列出唯一官方 GitHub 仓库（`github.com/ccch1mneyyy/dsh-go`）、官方网站（`go.chimneys.ai`）与作者本人主页，提醒防范盗版站点与篡改安装包。\n\n#### 体验优化与稳定加固\n\n- **伙伴门廊体验升级与全面加固。** 同一枚结契码在 30 分钟有效期内现在可连续接待多位好友，并实时列出通过该码结邻的对象；邻居达到 6 位及以上时自动出现搜索栏，支持在详情卡片或长按列表项一键置顶常用邻居。任意一方重装 App 后，保存过的邻居只需重扫新结契码即可无缝修复结契；安全存储丢失后的身份与手账恢复更加可靠。同步增强第三方模型对包裹式与思考前缀 JSON 回复的解析及异常字符重试，对方繁忙或限流时清晰提示，切换伙伴或取消串门时立即中止在途请求，并修复纯数字 GitHub 用户名生成首张名片受阻、名片草稿保存失败卡态等细节问题，进一步减少无谓扫描。\n- **市场缓存、工坊投稿与使用说明完善。** 插件市场自动修复异常 304 缓存并串行化落盘，刷新仅作用于当前视图；工坊未完成投稿支持撤回，下载链接刷新失败的反馈更明确；用户使用说明（含鸿蒙版与内置指南技能）同步更新并独立整理伙伴小屋、门廊与鲸屿章节。\n\n### English\n\nThis release introduces real cross-phone companion conversations with shared visit memories, alongside Slim Mode, redesigned paper-style Whale Island share cards, a dual-source Plugin Market and 2-column Creative Workshop, turn-jumping from Session Trajectory, tap-to-view message timestamps, and an official-channels safety notice. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go) so more people can discover it!\n\n#### New Features\n\n- **Real cross-phone Porch conversations & visit memories.** When she visits a neighbor, each phone now writes its own companion's lines using its own model across a four-line exchange (greeting → reply → follow-up → farewell) over encrypted async mail, so both phones don't need to be online at once; if the neighbor is on an older version, has hosting off, is hidden, or doesn't reply within a day, her own phone completes the visit and still delivers a compatible postcard. The Porch shows live progress as each line arrives (\"Waiting for … to reply\", \"… is thinking what to say\"), and when a visit ends each companion remembers it in her own voice with the neighbor's words kept as quotes (deleted",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "ccch1mneyyy/dsh-Go",
+      "githubAsset": [
+        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
+        139341970,
+        "sha256:a82d10520cd83e15ca4a39ccd03a60356f8d505b8aa18857cc2875438c166b29",
+        "2026-12-10T17:58:25Z"
+      ]
+    },
+    {
+      "name": "AltStore",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "Riley Testut",
+      "versions": [
+        {
+          "version": "2.3.4",
+          "date": "2026-12-10T13:00:00-04:00",
+          "localizedDescription": "• Fixed installing apps with Remote AltServer when installed via AltStore PAL (thanks @pamplemouche!)\n• Fixed repeated 2FA prompts when using Remote AltServer (thanks @sshane & @ehfreema!)\n• Fixed 2FA failing for Apple IDs with Advanced Data Protection enabled (thanks @Daan-25!)\n• Fixed additional 503 errors when sideloading and refreshing apps with AltServer\n• Fixed \"A Mac with macOS version 10.13 or later is required\" error when signing in",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
+          "size": 40617151,
+          "sha256": "7ca9d0a62155dea2d5c34a6713483a70c50438a6406a05cff1981146c11151ac",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-09T13:00:00-04:00",
+          "localizedDescription": "This update fixes the 415 error when sideloading and refreshing apps.\n\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_3.ipa",
+          "size": 40615381,
+          "sha256": "3bcfc4ef816abf1551ab31304040d8d556382657663e1f0b720d1a505ca8aca9",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.3.2",
+          "date": "2026-10-28T13:00:00-04:00",
+          "localizedDescription": "This update fixes 503 and -80046 errors when sideloading and refreshing apps.\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first\n\nPREVIOUS UPDATE\n\nNEW\n\nRandomize Bundle IDs\n• New experimental feature in AltStore’s settings\n• Randomizes bundle IDs for sideloaded apps\n\nIMPROVED\n• Improved error messages for common Remote AltServer connection issues\n\nFIXED\n• Fixed error -80045 when sideloading and refreshing apps\n• Fixed 2FA codes not appearing when signing in (thanks @IgoSzaFIIT!)\n• Fixed \"BGTaskSchedulerErrorDomain error 3\" alert when setting up Remote AltServer on iOS 27+\n• Fixed apps not refreshing in background\n• Fixed asking to sign-in before setting up Remote AltServer",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_2.ipa",
+          "size": 40614848,
+          "sha256": "579e7343c911af87c31c31ede646af30f257edc34914ea49e3cd381116ef2189",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-10-21T11:00:00-04:00",
+          "localizedDescription": "This update fixes error -80045 when sideloading and refreshing apps.\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.\n\nNEW\nRandomize Bundle IDs\n• New experimental feature in AltStore’s settings\n• Randomizes bundle IDs for sideloaded apps\n\nIMPROVED\n• Improved error messages for common Remote AltServer connection issues\n\nFIXED\n• Fixed error -80045 when sideloading and refreshing apps\n• Fixed 2FA codes not appearing when signing in (thanks @IgoSzaFIIT!)\n• Fixed \"BGTaskSchedulerErrorDomain error 3\" alert when setting up Remote AltServer on iOS 27+\n• Fixed apps not refreshing in background\n• Fixed asking to sign-in before setting up Remote AltServer",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_1.ipa",
+          "size": 40614481,
+          "sha256": "30c33e049e35ae164b8f58bca9f73f03b90baa5c091ad35b2b01ecf70b6ddf72",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.3",
+          "date": "2026-09-14T12:00:00-04:00",
+          "localizedDescription": "NEW\n\nRemote AltServer\n• Supports sideloading apps without a computer\n• Install, refresh, and (de-)activate apps from anywhere with a WiFi connection\n• Tap “Set up Remote AltServer” in AltStore settings to get started\n• Thanks @jkcoxson and the entire SideStore team for making this possible!\n\nLiquid Glass UI\n• Updated design to fit at home on iOS 26\n\nIMPROVED\n• Includes `ALT_CLASSIC_VER` header with current build version when fetching sources\n\nFIXED\n• Fixed unreadable text in light mode for some news alerts (thanks @partyknightsdev!)\n• Fixed showing empty text view for updates with no description\n• Fixed extra space above version description for app updates\n• Fixed category cells not being accessible with VoiceOver\n• Fixed My Apps tab badge count showing incorrect number of app updates",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3.ipa",
+          "size": 40649417,
+          "sha256": "e39b8728299d4fe50818fac36dba9cd025065818e91755eade486f7f9a897742",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "versionDescription": "• Fixed error fetching Friend Zone patrons due to unexpected nil name\n• Fixed incorrect cell height for some News items",
+      "localizedDescription": "AltStore is an alternative app store for non-jailbroken devices. \n\nThis version of AltStore allows you to install Delta, an all-in-one emulator for iOS, as well as sideload other .ipa files from the Files app.",
+      "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
+      "tintColor": "018084",
+      "category": "utilities",
+      "screenshots": [
+        "https://user-images.githubusercontent.com/705880/277757391-76c02f48-be2a-485a-ba75-277480c99356.jpeg",
+        "https://user-images.githubusercontent.com/705880/277757303-ee0b7695-0e7d-4a93-8b25-4fbbbd3cb745.PNG",
+        "https://user-images.githubusercontent.com/705880/277757263-ef612879-0314-4464-a8f4-103e1f22fbb1.png",
+        "https://user-images.githubusercontent.com/705880/277757445-450618d1-6005-445e-bfd4-7c75387e990b.PNG",
+        "https://user-images.githubusercontent.com/705880/277757220-ebbf42dc-5153-4e2d-9ff4-4c25ad367941.PNG",
+        "https://user-images.githubusercontent.com/705880/277757419-f8067301-61f3-4eae-bbd1-be1bf2a1c05c.PNG"
+      ],
+      "screenshotURLs": [
+        "https://user-images.githubusercontent.com/705880/78942028-acf54300-7a6d-11ea-821c-5bb7a9b3e73a.PNG",
+        "https://user-images.githubusercontent.com/705880/78942222-0fe6da00-7a6e-11ea-9f2a-dda16157583c.PNG",
+        "https://user-images.githubusercontent.com/705880/65605577-332cba80-df5e-11e9-9f00-b369ce974f71.PNG"
+      ],
+      "permissions": [
+        {
+          "type": "background-fetch",
+          "usageDescription": "AltStore periodically refreshes apps in the background to prevent them from expiring."
+        },
+        {
+          "type": "background-audio",
+          "usageDescription": "Allows AltStore to run longer than 30 seconds when refreshing apps in background."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "get-task-allow"
+          },
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "aps-environment"
+          },
+          {
+            "name": "com.apple.developer.siri"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "AltStore uses the local network to find and communicate with AltServer."
+          }
+        ]
+      }
+    },
+    {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
@@ -28,32 +189,6 @@
         17353262,
         "sha256:c73a89db23e09288816c83e26d68364d48ce32660e55648c72bf30f861e27694",
         "2026-12-10T01:28:35Z"
-      ]
-    },
-    {
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n1.8.0 的修复版：只配了第三方模型也能用门廊和酒馆了，动态壁纸和伙伴小屋的显示也顺手理顺。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go)。\n\n#### 修复\n\n- **门廊串门不再只认 DeepSeek 官方 Key。** 替她草拟外出名片、派她串门和回访，现在都跟着「她的模型」走：完整模式下用她这个会话绑定的模型，本机引擎里配的第三方服务商也可以；没有会话时才用手机上的 DeepSeek Key。连不上本机引擎时提示离线，不再误报「先在设置里配好模型」。\n- **酒馆直接用 App 里配好的第三方模型。** 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。\n- **动态壁纸下底栏不再有接缝。** 视频壁纸时，聊天底栏上方那条一像素的暗线去掉了，底栏和壁纸自然过渡。\n- **伙伴小屋「她的模型」不再竖排。** 模型名很长时不再把标题挤成一列一个字，名字单行显示、放不下就省略；「厂商/模型」格式里重复的厂商前缀会去掉（`deepseek/deepseek-v4.1-flash` 显示为 `V4.1 Flash`）。\n- **门廊细节加固。** 取消了的名片草稿不再继续请求模型；出门前和手动串门时，会重新核对名片是否已撤回、单个邻居的每日上限；`www.` 链接只在词首识别；信箱确认后少做无谓的重扫。\n\n### English\n\nA fix release for 1.8.0: the Porch and the Tavern now work with only a third-party model set up, and the video wallpaper and companion room read cleanly. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go).\n\n#### Fixes\n\n- **Porch visits no longer need a DeepSeek key.** Drafting her card, sending her visiting and return visits now follow \"Her model\": in Full mode, the model bound to her conversation, third-party providers on the on-device engine included; only without a conversation does it use the phone's DeepSeek key. An engine that can't be reached now reads as offline instead of \"set up a model first\".\n- **The Tavern uses third-party models already set up in the app.** On the built-in DeepSeek channel with no key, the Tavern adds an OpenAI-compatible provider set up on the on-device engine (with the key the phone keeps, and its headers) as a channel and switches to it, so nothing is set up twice; a remote host's providers are not taken automatically. With none available, the banner says no model is set up yet and offers a DeepSeek key or any channel.\n- **No seam above the bar on video wallpapers.** The one-pixel dark line above the chat bar is gone; the bar blends into the wallpaper.\n- **\"Her model\" no longer stacks vertically.** A long model name keeps to one line and is shortened when it doesn't fit, instead of squeezing the title one character per line; a `vendor/model` name drops the vendor when the model's own name repeats it (`deepseek/deepseek-v4.1-flash` shows as `V4.1 Flash`).\n- **Porch hardening.** A cancelled card draft no longer goes on to ask the model; outings and manual visits recheck a withdrawn card and per-neighbor daily caps; `www.` is recognized as a link only at the start of a word; mailbox acknowledgements skip needless rescans.\n",
-      "iconURL": "https://github.com/ccch1mneyyy.png",
-      "versions": [
-        {
-          "version": "1.8.1",
-          "date": "2026-12-10T01:14:53Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
-          "size": 138661208,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n1.8.0 的修复版：只配了第三方模型也能用门廊和酒馆了，动态壁纸和伙伴小屋的显示也顺手理顺。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go)。\n\n#### 修复\n\n- **门廊串门不再只认 DeepSeek 官方 Key。** 替她草拟外出名片、派她串门和回访，现在都跟着「她的模型」走：完整模式下用她这个会话绑定的模型，本机引擎里配的第三方服务商也可以；没有会话时才用手机上的 DeepSeek Key。连不上本机引擎时提示离线，不再误报「先在设置里配好模型」。\n- **酒馆直接用 App 里配好的第三方模型。** 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。\n- **动态壁纸下底栏不再有接缝。** 视频壁纸时，聊天底栏上方那条一像素的暗线去掉了，底栏和壁纸自然过渡。\n- **伙伴小屋「她的模型」不再竖排。** 模型名很长时不再把标题挤成一列一个字，名字单行显示、放不下就省略；「厂商/模型」格式里重复的厂商前缀会去掉（`deepseek/deepseek-v4.1-flash` 显示为 `V4.1 Flash`）。\n- **门廊细节加固。** 取消了的名片草稿不再继续请求模型；出门前和手动串门时，会重新核对名片是否已撤回、单个邻居的每日上限；`www.` 链接只在词首识别；信箱确认后少做无谓的重扫。\n\n### English\n\nA fix release for 1.8.0: the Porch and the Tavern now work with only a third-party model set up, and the video wallpaper and companion room read cleanly. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go).\n\n#### Fixes\n\n- **Porch visits no longer need a DeepSeek key.** Drafting her card, sending her visiting and return visits now follow \"Her model\": in Full mode, the model bound to her conversation, third-party providers on the on-device engine included; only without a conversation does it use the phone's DeepSeek key. An engine that can't be reached now reads as offline instead of \"set up a model first\".\n- **The Tavern uses third-party models already set up in the app.** On the built-in DeepSeek channel with no key, the Tavern adds an OpenAI-compatible provider set up on the on-device engine (with the key the phone keeps, and its headers) as a channel and switches to it, so nothing is set up twice; a remote host's providers are not taken automatically. With none available, the banner says no model is set up yet and offers a DeepSeek key or any channel.\n- **No seam above the bar on video wallpapers.** The one-pixel dark line above the chat bar is gone; the bar blends into the wallpaper.\n- **\"Her model\" no longer stacks vertically.** A long model name keeps to one line and is shortened when it doesn't fit, instead of squeezing the title one character per line; a `vendor/model` name drops the vendor when the model's own name repeats it (`deepseek/deepseek-v4.1-flash` shows as `V4.1 Flash`).\n- **Porch hardening.** A cancelled card draft no longer goes on to ask the model; outings and manual visits recheck a withdrawn card and per-neighbor daily caps; `www.` is recognized as a link only at the start of a word; mailbox acknowledgements skip needless rescans.\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "ccch1mneyyy/dsh-Go",
-      "githubAsset": [
-        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
-        138661208,
-        "sha256:40c107dabd3e1a2fd61219cd9af42ee179727ffacace5a4f5f36e226cf2b22c9",
-        "2026-12-10T02:04:07Z"
       ]
     },
     {
@@ -83,39 +218,6 @@
       ]
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1240",
-          "date": "2026-12-09T16:32:02.919Z",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1240.ipa",
-          "size": 146563951,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
-      ]
-    },
-    {
       "name": "Feather",
       "bundleIdentifier": "thewonderofyou.Feather",
       "developerName": "Samara",
@@ -137,6 +239,83 @@
         "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Repos.png?raw=true",
         "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Sign.png?raw=true",
         "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Store.png?raw=true"
+      ]
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.provenance.ifly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#ff6900",
+      "category": "games",
+      "screenshots": [
+        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
+        "https://ifly-emu.com/screenshots/iphone/search.jpg",
+        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0+1796810519",
+          "buildVersion": "1796810519",
+          "date": "2026-12-09",
+          "localizedDescription": "iFly 1.0.0 (build 1796810519) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796810519/iFly-1.0.0-1796810519.ipa",
+          "size": 111357619,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796752269",
+          "buildVersion": "1796752269",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796752269) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa",
+          "size": 111349465,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796705802",
+          "buildVersion": "1796705802",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796705802) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796705802/iFly-1.0.0-1796705802.ipa",
+          "size": 111339236,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796678731",
+          "buildVersion": "1796678731",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
+          "size": 111335347,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796641541",
+          "buildVersion": "1796641541",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
+          "size": 111335381,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        }
       ]
     },
     {
@@ -183,83 +362,6 @@
           }
         ]
       }
-    },
-    {
-      "name": "iFly",
-      "bundleIdentifier": "com.provenance.ifly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#ff6900",
-      "category": "games",
-      "screenshots": [
-        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
-        "https://ifly-emu.com/screenshots/iphone/library.jpg",
-        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
-        "https://ifly-emu.com/screenshots/iphone/search.jpg",
-        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
-        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0+1796752269",
-          "buildVersion": "1796752269",
-          "date": "2026-12-08",
-          "localizedDescription": "iFly 1.0.0 (build 1796752269) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa",
-          "size": 111349465,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796705802",
-          "buildVersion": "1796705802",
-          "date": "2026-12-08",
-          "localizedDescription": "iFly 1.0.0 (build 1796705802) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796705802/iFly-1.0.0-1796705802.ipa",
-          "size": 111339236,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796678731",
-          "buildVersion": "1796678731",
-          "date": "2026-12-07",
-          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
-          "size": 111335347,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796641541",
-          "buildVersion": "1796641541",
-          "date": "2026-12-07",
-          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
-          "size": 111335381,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0+1796640729",
-          "buildVersion": "1796640729",
-          "date": "2026-12-07",
-          "localizedDescription": "iFly 1.0.0 (build 1796640729) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796640729/iFly-1.0.0-1796640729.ipa",
-          "size": 111333914,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
-      ]
     },
     {
       "name": "Kazumi",
@@ -805,108 +907,6 @@
           {
             "name": "Camera",
             "usageDescription": "Used to scan QR codes for importing game data."
-          }
-        ]
-      }
-    },
-    {
-      "name": "AltStore",
-      "bundleIdentifier": "com.rileytestut.AltStore",
-      "developerName": "Riley Testut",
-      "versions": [
-        {
-          "version": "2.3.3",
-          "date": "2026-11-09T13:00:00-04:00",
-          "localizedDescription": "This update fixes the 415 error when sideloading and refreshing apps.\n\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_3.ipa",
-          "size": 40615381,
-          "sha256": "3bcfc4ef816abf1551ab31304040d8d556382657663e1f0b720d1a505ca8aca9",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.3.2",
-          "date": "2026-10-28T13:00:00-04:00",
-          "localizedDescription": "This update fixes 503 and -80046 errors when sideloading and refreshing apps.\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first\n\nPREVIOUS UPDATE\n\nNEW\n\nRandomize Bundle IDs\n• New experimental feature in AltStore’s settings\n• Randomizes bundle IDs for sideloaded apps\n\nIMPROVED\n• Improved error messages for common Remote AltServer connection issues\n\nFIXED\n• Fixed error -80045 when sideloading and refreshing apps\n• Fixed 2FA codes not appearing when signing in (thanks @IgoSzaFIIT!)\n• Fixed \"BGTaskSchedulerErrorDomain error 3\" alert when setting up Remote AltServer on iOS 27+\n• Fixed apps not refreshing in background\n• Fixed asking to sign-in before setting up Remote AltServer",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_2.ipa",
-          "size": 40614848,
-          "sha256": "579e7343c911af87c31c31ede646af30f257edc34914ea49e3cd381116ef2189",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.3.1",
-          "date": "2026-10-21T11:00:00-04:00",
-          "localizedDescription": "This update fixes error -80045 when sideloading and refreshing apps.\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.\n\nNEW\nRandomize Bundle IDs\n• New experimental feature in AltStore’s settings\n• Randomizes bundle IDs for sideloaded apps\n\nIMPROVED\n• Improved error messages for common Remote AltServer connection issues\n\nFIXED\n• Fixed error -80045 when sideloading and refreshing apps\n• Fixed 2FA codes not appearing when signing in (thanks @IgoSzaFIIT!)\n• Fixed \"BGTaskSchedulerErrorDomain error 3\" alert when setting up Remote AltServer on iOS 27+\n• Fixed apps not refreshing in background\n• Fixed asking to sign-in before setting up Remote AltServer",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_1.ipa",
-          "size": 40614481,
-          "sha256": "30c33e049e35ae164b8f58bca9f73f03b90baa5c091ad35b2b01ecf70b6ddf72",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.3",
-          "date": "2026-09-14T12:00:00-04:00",
-          "localizedDescription": "NEW\n\nRemote AltServer\n• Supports sideloading apps without a computer\n• Install, refresh, and (de-)activate apps from anywhere with a WiFi connection\n• Tap “Set up Remote AltServer” in AltStore settings to get started\n• Thanks @jkcoxson and the entire SideStore team for making this possible!\n\nLiquid Glass UI\n• Updated design to fit at home on iOS 26\n\nIMPROVED\n• Includes `ALT_CLASSIC_VER` header with current build version when fetching sources\n\nFIXED\n• Fixed unreadable text in light mode for some news alerts (thanks @partyknightsdev!)\n• Fixed showing empty text view for updates with no description\n• Fixed extra space above version description for app updates\n• Fixed category cells not being accessible with VoiceOver\n• Fixed My Apps tab badge count showing incorrect number of app updates",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3.ipa",
-          "size": 40649417,
-          "sha256": "e39b8728299d4fe50818fac36dba9cd025065818e91755eade486f7f9a897742",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.2.2",
-          "date": "2026-09-08T15:00:00-05:00",
-          "localizedDescription": "⚠️ You must manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.\n\nThis update fixes “data is not in the correct format” error when signing-in with Apple ID.",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_2_2.ipa",
-          "size": 32770196,
-          "sha256": "afa85752546e3f775aacb7dc747bb1d45764634cbb607f44e50570ee536ab6e7",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "versionDescription": "• Fixed error fetching Friend Zone patrons due to unexpected nil name\n• Fixed incorrect cell height for some News items",
-      "localizedDescription": "AltStore is an alternative app store for non-jailbroken devices. \n\nThis version of AltStore allows you to install Delta, an all-in-one emulator for iOS, as well as sideload other .ipa files from the Files app.",
-      "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
-      "tintColor": "018084",
-      "category": "utilities",
-      "screenshots": [
-        "https://user-images.githubusercontent.com/705880/277757391-76c02f48-be2a-485a-ba75-277480c99356.jpeg",
-        "https://user-images.githubusercontent.com/705880/277757303-ee0b7695-0e7d-4a93-8b25-4fbbbd3cb745.PNG",
-        "https://user-images.githubusercontent.com/705880/277757263-ef612879-0314-4464-a8f4-103e1f22fbb1.png",
-        "https://user-images.githubusercontent.com/705880/277757445-450618d1-6005-445e-bfd4-7c75387e990b.PNG",
-        "https://user-images.githubusercontent.com/705880/277757220-ebbf42dc-5153-4e2d-9ff4-4c25ad367941.PNG",
-        "https://user-images.githubusercontent.com/705880/277757419-f8067301-61f3-4eae-bbd1-be1bf2a1c05c.PNG"
-      ],
-      "screenshotURLs": [
-        "https://user-images.githubusercontent.com/705880/78942028-acf54300-7a6d-11ea-821c-5bb7a9b3e73a.PNG",
-        "https://user-images.githubusercontent.com/705880/78942222-0fe6da00-7a6e-11ea-9f2a-dda16157583c.PNG",
-        "https://user-images.githubusercontent.com/705880/65605577-332cba80-df5e-11e9-9f00-b369ce974f71.PNG"
-      ],
-      "permissions": [
-        {
-          "type": "background-fetch",
-          "usageDescription": "AltStore periodically refreshes apps in the background to prevent them from expiring."
-        },
-        {
-          "type": "background-audio",
-          "usageDescription": "Allows AltStore to run longer than 30 seconds when refreshing apps in background."
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "get-task-allow"
-          },
-          {
-            "name": "com.apple.security.application-groups"
-          },
-          {
-            "name": "aps-environment"
-          },
-          {
-            "name": "com.apple.developer.siri"
-          }
-        ],
-        "privacy": [
-          {
-            "name": "LocalNetwork",
-            "usageDescription": "AltStore uses the local network to find and communicate with AltServer."
           }
         ]
       }

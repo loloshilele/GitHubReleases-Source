@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:54:21.196244+00:00",
+  "generated_at": "2026-12-11T03:56:40.915435+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -178,15 +178,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 34,
-      "eligible_releases": 28,
+      "releases_scanned": 36,
+      "eligible_releases": 29,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "1.8.1"
+          "version": "1.8.2"
         }
       ],
       "retained_apps": 0
@@ -382,7 +382,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 1336,
-      "eligible_releases": 117,
+      "eligible_releases": 116,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -396,7 +396,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 170,
-      "eligible_releases": 28,
+      "eligible_releases": 26,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 159,
-      "eligible_releases": 151,
+      "releases_scanned": 168,
+      "eligible_releases": 160,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 317,
-      "eligible_releases": 156,
+      "releases_scanned": 319,
+      "eligible_releases": 157,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-10T08:54:21.196244+00:00",
+    "last_complete_scan_at": "2026-12-11T03:56:40.915435+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48509003845"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48709467502"
 }
