@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:58:49.884293+00:00",
+  "generated_at": "2026-12-11T21:31:02.512844+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -103,7 +103,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 146,
-      "eligible_releases": 53,
+      "eligible_releases": 52,
       "status": "included",
       "attempts": 1,
       "published_apps": [
@@ -136,8 +136,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 70,
-      "eligible_releases": 22,
+      "releases_scanned": 71,
+      "eligible_releases": 23,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -300,15 +300,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 87,
-      "eligible_releases": 63,
+      "releases_scanned": 88,
+      "eligible_releases": 64,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.1.2"
+          "version": "3.1.3"
         },
         {
           "name": "APP",
@@ -832,7 +832,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 144,
-      "eligible_releases": 38,
+      "eligible_releases": 36,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -922,7 +922,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 98,
-      "eligible_releases": 44,
+      "eligible_releases": 43,
       "status": "included",
       "attempts": 1,
       "published_apps": [
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-11T05:58:49.884293+00:00",
+    "last_complete_scan_at": "2026-12-11T21:31:02.512844+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48724630745"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48879832812"
 }
