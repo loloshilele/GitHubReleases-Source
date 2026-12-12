@@ -5,6 +5,111 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "Mona - HRT journal",
+      "bundleIdentifier": "com.deliacheminot.mona",
+      "developerName": "Délia Cheminot",
+      "subtitle": "Your hormonal journal",
+      "localizedDescription": "Take control of your hormonal health with Mona, the fully local, open-source app designed to help you track, understand, and manage your hormone journey.\n\nWhy Mona is different:\n- Completely private: All your data stays on your device. Nothing is sent to servers.\n- Open source: The app is fully open source, allowing maximum transparency and contributions from the community.\n- Free for life: No subscriptions, no premium features. Mona is free for everyone.\n\nMedication reminders:\n- Add your medication regimens\n- Get detailed info for each upcoming dose (quantity, date, side, missed doses)\n- Receive notifications so you never miss a dose\n\nManage your medication stock efficiently:\n- Keep track of each medication in stock\n- Quantities are automatically updated with each intake\n\nHormone level graphs: \n- For users on estradiol monotherapy, visualize simulated hormone levels over time",
+      "iconURL": "https://i.imgur.com/Xb9A1Lh.png",
+      "tintColor": "#4d0473",
+      "category": "utilities",
+      "screenshots": [
+        "https://i.imgur.com/9lIZ9Ft.png",
+        "https://i.imgur.com/ZxD1twb.png",
+        "https://i.imgur.com/pGfNAcY.png"
+      ],
+      "screenshotURLs": [
+        "https://i.imgur.com/dSOQssK.png",
+        "https://i.imgur.com/vuSqW2l.png",
+        "https://i.imgur.com/5cjzlB0.png"
+      ],
+      "versionDescription": "New:\n\n- Estradiol patches are now simulated ! You can view your estimated levels on the levels tab.\n- Added nmol/L unit for estradiol.\n- You can specify a custom HRT start date in the settings.\n- New languages: Vietnamese, Irish.\n\nFix:\n\n- For daily schedules, opening a notification from a previous day doesn't mark it taken for today anymore.",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.28.0/mona-1.28.0.ipa",
+          "size": 12048940,
+          "version": "1.28.0",
+          "buildVersion": "39",
+          "date": "2026-12-12T18:54:44Z",
+          "localizedDescription": "New:\n\n- Estradiol patches are now simulated ! You can view your estimated levels on the levels tab.\n- Added nmol/L unit for estradiol.\n- You can specify a custom HRT start date in the settings.\n- New languages: Vietnamese, Irish.\n\nFix:\n\n- For daily schedules, opening a notification from a previous day doesn't mark it taken for today anymore.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.27.0/mona-1.27.0.ipa",
+          "size": 12015213,
+          "version": "1.27.0",
+          "buildVersion": "38",
+          "date": "2026-12-06T18:13:51Z",
+          "localizedDescription": "New:\n\n- You can now specify the dead space of your syringes and needles.\n- When taking a medication, easy to use presets have been added to the dead space option. Adding syringe and needle items automatically picks the correct dead space.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.26.0/mona-1.26.0.ipa",
+          "size": 11957537,
+          "version": "1.26.0",
+          "buildVersion": "37",
+          "date": "2026-11-29T15:47:48Z",
+          "localizedDescription": "New:\n\n- Calibration is coming to Mona! The estradiol simulator now uses blood tests to give you a more accurate estimation.\n- Daily and weekly schedules now don't send notifications when they're already taken.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.3/mona-1.25.3.ipa",
+          "size": 11956975,
+          "version": "1.25.3",
+          "buildVersion": "36",
+          "date": "2026-11-22T17:36:38Z",
+          "localizedDescription": "New:\n\n- New languages: Northern Kurdish, Pashto, Tajik, Turkish.\n\n\nFix:\n\n- The estradiol graph now shows all blood tests.",
+          "minOSVersion": "13.0"
+        },
+        {
+          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.2/mona-1.25.2.ipa",
+          "size": 11882599,
+          "version": "1.25.2",
+          "buildVersion": "35",
+          "date": "2026-11-08T18:20:12Z",
+          "localizedDescription": "Fix:\n\n- Corrected a performance drop in the simulator.",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.developer.usernotifications.time-sensitive"
+          },
+          {
+            "name": "get-task-allow"
+          }
+        ],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "AIRI",
+      "bundleIdentifier": "ai.moeru.airi-pocket",
+      "developerName": "moeru-ai",
+      "localizedDescription": "## v0.16.1 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat\r\n\r\n- When you send a message, your text now flies from the input box into its bubble. A streamed reply grows smoothly instead of several lines at a time, and a card at the end of a reply opens the same way.\r\n- Tabs, pages, and folds now keep long content in one reply card. Suggestion buttons and a fill-in sentence on a card let you answer with one tap. A character can also ask you several questions at once, with answers to pick. A new setting controls how often replies use cards.\r\n- A character now asks you on an approval card before it shares a memory with every character, changes a shared memory, or saves a recipe. The reply goes on as soon as you decide.\r\n- A chat error now says in plain words what went wrong, for example that the service is unreachable. A button takes you to the next step, and Details shows the original error text.\r\n- Synced images now show a soft preview while the original downloads.\r\n\r\n#### Characters and memory\r\n\r\n- Deleting a character now moves it to a recycle bin on your device for 7 days, together with its chats and memories. A restore brings all of it back, also on a device without an account.\r\n- You can now edit or delete your first character like any other character. AIRI also works when you have no characters at all.\r\n- Settings > Memory now holds the long-term memory switch, your memories, and your recipes in one place. Each memory shows when it was saved.\r\n- One sync switch, \"Characters and chats\", now covers a character, its chats, and its Live2D and VRM models. Providers keep their own switch.\r\n\r\n#### Desktop\r\n\r\n- You can now move the floating chat by its top bars and islands, as you move a native window by its title bar.\r\n- The classic chat window can collapse its conversation list.\r\n- While an update downloads, the About window shows the downloaded and total size. You can stop the download, or switch the update channel in the middle of it.\r\n- When chat has no desktop tools, the tools menu now says why. Most often, the bundled Terminal is off in the MCP settings. The MCP card on the modules page also lights up while MCP servers run.\r\n\r\n#### Web and mobile\r\n\r\n- On wide screens, the chat panel is wider, and you can drag its edge to resize it. The character rail sits right beside the panel, and your character stays centered in the space that is left.\r\n- The web app has a new update prompt. It shows the download progress and works well on phones.\r\n- Dialogs, the character rail, and the chat toolbar now share one lighter look.\r\n\r\n#### AIRI Cloud\r\n\r\n- Daily check-in: your first chat with the official provider each day (UTC) earns Flux. A notice above the input shows your streak. The check-in calendar opens from the account menu, the mobile menu, and the Controls Island menu.\r\n- You can now pick from the official speech recognition models that the service offers.\r\n- Speech prices now show in your language.\r\n- A request to AIRI services that gets no answer now ends with an error, so the app never waits forever.\r\n- AIRI now sends product analytics only to PostHog. The data collection switch in settings turns it off.\r\n\r\n#### Providers\r\n\r\n- OpenRouter speech models now work for text-to-speech, each with its own voices.\r\n\r\n### Bug fixes\r\n\r\n- On desktop, the main window sometimes stayed on \"Loading...\" forever when the active character used a model that this device cannot get. It now asks you to pick a model, and updates no longer roll back for these users.\r\n- After Computer Use took a screenshot, the next message to the official provider often failed with a \"request too large\" error. AIRI now shrinks large images in the request before it sends it. Your saved chat keeps the original images.\r\n- On Linux Wayland, Computer Use now waits while you pick a screen in the screen-sharing dialog.\r\n- Live2D models with an off-center canvas no longer draw partly outside the stage, and a switch of idle motions restores the pose.\r\n- The floating chat stuttered",
+      "iconURL": "https://github.com/moeru-ai.png",
+      "versions": [
+        {
+          "version": "0.16.1",
+          "date": "2026-12-12T00:06:49Z",
+          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.1/AIRI-0.16.1_.39.-ios.ipa",
+          "size": 178392102,
+          "localizedDescription": "## v0.16.1 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat\r\n\r\n- When you send a message, your text now flies from the input box into its bubble. A streamed reply grows smoothly instead of several lines at a time, and a card at the end of a reply opens the same way.\r\n- Tabs, pages, and folds now keep long content in one reply card. Suggestion buttons and a fill-in sentence on a card let you answer with one tap. A character can also ask you several questions at once, with answers to pick. A new setting controls how often replies use cards.\r\n- A character now asks you on an approval card before it shares a memory with every character, changes a shared memory, or saves a recipe. The reply goes on as soon as you decide.\r\n- A chat error now says in plain words what went wrong, for example that the service is unreachable. A button takes you to the next step, and Details shows the original error text.\r\n- Synced images now show a soft preview while the original downloads.\r\n\r\n#### Characters and memory\r\n\r\n- Deleting a character now moves it to a recycle bin on your device for 7 days, together with its chats and memories. A restore brings all of it back, also on a device without an account.\r\n- You can now edit or delete your first character like any other character. AIRI also works when you have no characters at all.\r\n- Settings > Memory now holds the long-term memory switch, your memories, and your recipes in one place. Each memory shows when it was saved.\r\n- One sync switch, \"Characters and chats\", now covers a character, its chats, and its Live2D and VRM models. Providers keep their own switch.\r\n\r\n#### Desktop\r\n\r\n- You can now move the floating chat by its top bars and islands, as you move a native window by its title bar.\r\n- The classic chat window can collapse its conversation list.\r\n- While an update downloads, the About window shows the downloaded and total size. You can stop the download, or switch the update channel in the middle of it.\r\n- When chat has no desktop tools, the tools menu now says why. Most often, the bundled Terminal is off in the MCP settings. The MCP card on the modules page also lights up while MCP servers run.\r\n\r\n#### Web and mobile\r\n\r\n- On wide screens, the chat panel is wider, and you can drag its edge to resize it. The character rail sits right beside the panel, and your character stays centered in the space that is left.\r\n- The web app has a new update prompt. It shows the download progress and works well on phones.\r\n- Dialogs, the character rail, and the chat toolbar now share one lighter look.\r\n\r\n#### AIRI Cloud\r\n\r\n- Daily check-in: your first chat with the official provider each day (UTC) earns Flux. A notice above the input shows your streak. The check-in calendar opens from the account menu, the mobile menu, and the Controls Island menu.\r\n- You can now pick from the official speech recognition models that the service offers.\r\n- Speech prices now show in your language.\r\n- A request to AIRI services that gets no answer now ends with an error, so the app never waits forever.\r\n- AIRI now sends product analytics only to PostHog. The data collection switch in settings turns it off.\r\n\r\n#### Providers\r\n\r\n- OpenRouter speech models now work for text-to-speech, each with its own voices.\r\n\r\n### Bug fixes\r\n\r\n- On desktop, the main window sometimes stayed on \"Loading...\" forever when the active character used a model that this device cannot get. It now asks you to pick a model, and updates no longer roll back for these users.\r\n- After Computer Use took a screenshot, the next message to the official provider often failed with a \"request too large\" error. AIRI now shrinks large images in the request before it sends it. Your saved chat keeps the original images.\r\n- On Linux Wayland, Computer Use now waits while you pick a screen in the screen-sharing dialog.\r\n- Live2D models with an off-center canvas no longer draw partly outside the stage, and a switch of idle motions restores the pose.\r\n- The floating chat stuttered",
+          "isPrerelease": false,
+          "buildVersion": "39",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "moeru-ai/airi",
+      "githubAsset": [
+        "https://github.com/moeru-ai/airi/releases/download/v0.16.1/AIRI-0.16.1_.39.-ios.ipa",
+        178392102,
+        "sha256:3e4638df7f21786840aa51c438f74348caa4ec3eee29a6e51dce011aeec26f28",
+        "2026-12-12T00:19:53Z"
+      ]
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -413,111 +518,6 @@
         19320721,
         "sha256:57b0d3de11ae6523cf8003dd31ea8a675686f04cc1fea8a569452a889bdf5c32",
         "2026-12-07T13:35:37Z"
-      ]
-    },
-    {
-      "name": "Mona - HRT journal",
-      "bundleIdentifier": "com.deliacheminot.mona",
-      "developerName": "Délia Cheminot",
-      "subtitle": "Your hormonal journal",
-      "localizedDescription": "Take control of your hormonal health with Mona, the fully local, open-source app designed to help you track, understand, and manage your hormone journey.\n\nWhy Mona is different:\n- Completely private: All your data stays on your device. Nothing is sent to servers.\n- Open source: The app is fully open source, allowing maximum transparency and contributions from the community.\n- Free for life: No subscriptions, no premium features. Mona is free for everyone.\n\nMedication reminders:\n- Add your medication regimens\n- Get detailed info for each upcoming dose (quantity, date, side, missed doses)\n- Receive notifications so you never miss a dose\n\nManage your medication stock efficiently:\n- Keep track of each medication in stock\n- Quantities are automatically updated with each intake\n\nHormone level graphs: \n- For users on estradiol monotherapy, visualize simulated hormone levels over time",
-      "iconURL": "https://i.imgur.com/Xb9A1Lh.png",
-      "tintColor": "#4d0473",
-      "category": "utilities",
-      "screenshots": [
-        "https://i.imgur.com/9lIZ9Ft.png",
-        "https://i.imgur.com/ZxD1twb.png",
-        "https://i.imgur.com/pGfNAcY.png"
-      ],
-      "screenshotURLs": [
-        "https://i.imgur.com/dSOQssK.png",
-        "https://i.imgur.com/vuSqW2l.png",
-        "https://i.imgur.com/5cjzlB0.png"
-      ],
-      "versionDescription": "New:\n\n- You can now specify the dead space of your syringes and needles.\n- When taking a medication, easy to use presets have been added to the dead space option. Adding syringe and needle items automatically picks the correct dead space.",
-      "versions": [
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.27.0/mona-1.27.0.ipa",
-          "size": 12015213,
-          "version": "1.27.0",
-          "buildVersion": "38",
-          "date": "2026-12-06T18:13:51Z",
-          "localizedDescription": "New:\n\n- You can now specify the dead space of your syringes and needles.\n- When taking a medication, easy to use presets have been added to the dead space option. Adding syringe and needle items automatically picks the correct dead space.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.26.0/mona-1.26.0.ipa",
-          "size": 11957537,
-          "version": "1.26.0",
-          "buildVersion": "37",
-          "date": "2026-11-29T15:47:48Z",
-          "localizedDescription": "New:\n\n- Calibration is coming to Mona! The estradiol simulator now uses blood tests to give you a more accurate estimation.\n- Daily and weekly schedules now don't send notifications when they're already taken.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.3/mona-1.25.3.ipa",
-          "size": 11956975,
-          "version": "1.25.3",
-          "buildVersion": "36",
-          "date": "2026-11-22T17:36:38Z",
-          "localizedDescription": "New:\n\n- New languages: Northern Kurdish, Pashto, Tajik, Turkish.\n\n\nFix:\n\n- The estradiol graph now shows all blood tests.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.2/mona-1.25.2.ipa",
-          "size": 11882599,
-          "version": "1.25.2",
-          "buildVersion": "35",
-          "date": "2026-11-08T18:20:12Z",
-          "localizedDescription": "Fix:\n\n- Corrected a performance drop in the simulator.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.1/mona-1.25.1.ipa",
-          "size": 11873556,
-          "version": "1.25.1",
-          "buildVersion": "34",
-          "date": "2026-11-07T19:05:25Z",
-          "localizedDescription": "Fix:\r\n\r\n- Reverted the time charts to left-to-right in all languages.\r\n- Minor UI improvements.",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "com.apple.developer.usernotifications.time-sensitive"
-          },
-          {
-            "name": "get-task-allow"
-          }
-        ],
-        "privacy": {}
-      }
-    },
-    {
-      "name": "AIRI",
-      "bundleIdentifier": "ai.moeru.airi-pocket",
-      "developerName": "moeru-ai",
-      "localizedDescription": "## v0.16.0 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat and characters\r\n\r\n- Desktop chat windows, the floating chat, and the web app now center on a character rail and a conversation list for each character. Pick a character on the rail to switch to it and see its chats.\r\n- On phones, a left drawer holds your characters and conversations. The chat view moves with the drawer as you drag it.\r\n- On desktop, drag the floating chat near any edge or corner of the main window to snap it into place. Pull or push harder to detach it, or lock the magnet to keep it attached.\r\n- You can now search the conversations of the active character and see the time of the last message on each row.\r\n- You can now select several conversations with a mouse drag or with Shift and a click. Right-click menus, swipe-to-pin on rows, and a two-finger swipe back to the list work in the chat views.\r\n- Images you send in chat now sync across devices through cloud storage.\r\n- Settings now has a model library, and you can open the display model editor directly from a character. Each Live2D, VRM, and MMD model keeps its own display settings.\r\n- Settings now uses the name \"Characters\" across the app, and module settings pages state that they change your global defaults.\r\n\r\n#### Desktop controls and appearance\r\n\r\n- The Controls Island now uses a single capsule dock with one app menu. The menu opens in its own window, so a small main window does not clip menu items.\r\n- The Island menu now has a Subscription row.\r\n- On macOS, native window glass now blurs the desktop behind Spotlight, the Controls Island, tooltips, status pills, and danmaku docks.\r\n\r\n#### Computer Use, terminal, and long conversations\r\n\r\n- The desktop app now includes Computer Use and terminal tools with approval controls. An Auto approval mode can review actions inside a closed boundary.\r\n- On Linux Wayland, Computer Use supports screen capture, verification, and terminal commands. Display input and browser control are not yet available on Wayland.\r\n- When a long conversation reaches the token budget, AIRI compacts the context sent to the model. Your full local history stays untouched.\r\n\r\n#### Onboarding and local data\r\n\r\n- First-run onboarding now walks through microphone, Push to Talk, and screen permissions with live checks.\r\n- You can now enroll a voiceprint during onboarding and save more than one voiceprint. When you speak more than one language, speaker recognition matches your voice more reliably.\r\n- You can now export and import your chats, display models, and local speech models in Data settings.\r\n\r\n#### Account, billing, and AIRI Cloud\r\n\r\n- Your account page now separates usage history from payment receipts, shows an animated usage view, and opens receipts in a new tab.\r\n- Sign-in is more reliable across desktop and web. The desktop app now handles sign-in in its main process, and the web app uses HttpOnly cookies. Parallel refreshes no longer sign you out by mistake.\r\n- AIRI Cloud now supports Fish Audio for text-to-speech and prices cloud speech by the selected catalog model. Official speech recognition now routes through Model Studio Fun-ASR in Singapore.\r\n- AIRI now sends product analytics to PostHog as well as to our own server while we compare the two. The data collection switch in settings turns both off at once, and you can turn analytics back on without a restart.\r\n\r\n#### Providers and integrations\r\n\r\n- You can now connect AIRI to iMessage through Photon and configure it from the new iMessage module settings page.\r\n- The Chrome Prompt API provider now works without credentials and lists its built-in model automatically.\r\n- Google Gemini text-to-speech now uses Gemini 3.8 models and no longer sends the unsupported temperature field.\r\n- We removed the X (Twitter) module settings page and the `twitter-services` integration.\r\n\r\n### Bug fixes\r\n\r\n- In packaged desktop builds with error reporting turned on, downloaded local inference and speech models failed to load. Local models now ",
-      "iconURL": "https://github.com/moeru-ai.png",
-      "versions": [
-        {
-          "version": "0.16.0",
-          "date": "2026-12-04T11:08:14Z",
-          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.0/AIRI-0.16.0_.38.-ios.ipa",
-          "size": 178292954,
-          "localizedDescription": "## v0.16.0 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat and characters\r\n\r\n- Desktop chat windows, the floating chat, and the web app now center on a character rail and a conversation list for each character. Pick a character on the rail to switch to it and see its chats.\r\n- On phones, a left drawer holds your characters and conversations. The chat view moves with the drawer as you drag it.\r\n- On desktop, drag the floating chat near any edge or corner of the main window to snap it into place. Pull or push harder to detach it, or lock the magnet to keep it attached.\r\n- You can now search the conversations of the active character and see the time of the last message on each row.\r\n- You can now select several conversations with a mouse drag or with Shift and a click. Right-click menus, swipe-to-pin on rows, and a two-finger swipe back to the list work in the chat views.\r\n- Images you send in chat now sync across devices through cloud storage.\r\n- Settings now has a model library, and you can open the display model editor directly from a character. Each Live2D, VRM, and MMD model keeps its own display settings.\r\n- Settings now uses the name \"Characters\" across the app, and module settings pages state that they change your global defaults.\r\n\r\n#### Desktop controls and appearance\r\n\r\n- The Controls Island now uses a single capsule dock with one app menu. The menu opens in its own window, so a small main window does not clip menu items.\r\n- The Island menu now has a Subscription row.\r\n- On macOS, native window glass now blurs the desktop behind Spotlight, the Controls Island, tooltips, status pills, and danmaku docks.\r\n\r\n#### Computer Use, terminal, and long conversations\r\n\r\n- The desktop app now includes Computer Use and terminal tools with approval controls. An Auto approval mode can review actions inside a closed boundary.\r\n- On Linux Wayland, Computer Use supports screen capture, verification, and terminal commands. Display input and browser control are not yet available on Wayland.\r\n- When a long conversation reaches the token budget, AIRI compacts the context sent to the model. Your full local history stays untouched.\r\n\r\n#### Onboarding and local data\r\n\r\n- First-run onboarding now walks through microphone, Push to Talk, and screen permissions with live checks.\r\n- You can now enroll a voiceprint during onboarding and save more than one voiceprint. When you speak more than one language, speaker recognition matches your voice more reliably.\r\n- You can now export and import your chats, display models, and local speech models in Data settings.\r\n\r\n#### Account, billing, and AIRI Cloud\r\n\r\n- Your account page now separates usage history from payment receipts, shows an animated usage view, and opens receipts in a new tab.\r\n- Sign-in is more reliable across desktop and web. The desktop app now handles sign-in in its main process, and the web app uses HttpOnly cookies. Parallel refreshes no longer sign you out by mistake.\r\n- AIRI Cloud now supports Fish Audio for text-to-speech and prices cloud speech by the selected catalog model. Official speech recognition now routes through Model Studio Fun-ASR in Singapore.\r\n- AIRI now sends product analytics to PostHog as well as to our own server while we compare the two. The data collection switch in settings turns both off at once, and you can turn analytics back on without a restart.\r\n\r\n#### Providers and integrations\r\n\r\n- You can now connect AIRI to iMessage through Photon and configure it from the new iMessage module settings page.\r\n- The Chrome Prompt API provider now works without credentials and lists its built-in model automatically.\r\n- Google Gemini text-to-speech now uses Gemini 3.8 models and no longer sends the unsupported temperature field.\r\n- We removed the X (Twitter) module settings page and the `twitter-services` integration.\r\n\r\n### Bug fixes\r\n\r\n- In packaged desktop builds with error reporting turned on, downloaded local inference and speech models failed to load. Local models now ",
-          "isPrerelease": false,
-          "buildVersion": "38",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "moeru-ai/airi",
-      "githubAsset": [
-        "https://github.com/moeru-ai/airi/releases/download/v0.16.0/AIRI-0.16.0_.38.-ios.ipa",
-        178292954,
-        "sha256:b5ea13b80bd570b14238f00f7635c7d4d04d3f3efc68e2d25b8a23a265964334",
-        "2026-12-04T11:28:23Z"
       ]
     },
     {
