@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:31:02.512844+00:00",
+  "generated_at": "2026-12-12T01:38:53.853340+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -382,7 +382,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 1336,
-      "eligible_releases": 116,
+      "eligible_releases": 115,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -395,8 +395,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 170,
-      "eligible_releases": 26,
+      "releases_scanned": 171,
+      "eligible_releases": 27,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 168,
-      "eligible_releases": 160,
+      "releases_scanned": 171,
+      "eligible_releases": 161,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -921,7 +921,7 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 98,
+      "releases_scanned": 99,
       "eligible_releases": 43,
       "status": "included",
       "attempts": 1,
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 320,
-      "eligible_releases": 157,
+      "releases_scanned": 321,
+      "eligible_releases": 158,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-11T21:31:02.512844+00:00",
+    "last_complete_scan_at": "2026-12-12T01:38:53.853340+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48879832812"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48914102352"
 }
