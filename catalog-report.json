@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:38:53.853340+00:00",
+  "generated_at": "2026-12-12T11:33:16.734833+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -409,8 +409,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 135,
-      "eligible_releases": 135,
+      "releases_scanned": 137,
+      "eligible_releases": 137,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 276,
-      "eligible_releases": 274,
+      "releases_scanned": 277,
+      "eligible_releases": 275,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 171,
-      "eligible_releases": 161,
+      "releases_scanned": 178,
+      "eligible_releases": 164,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -775,7 +775,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 44,
+      "releases_scanned": 43,
       "eligible_releases": 10,
       "status": "no_ipa",
       "attempts": 1,
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 321,
-      "eligible_releases": 158,
+      "releases_scanned": 323,
+      "eligible_releases": 159,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-12T01:38:53.853340+00:00",
+    "last_complete_scan_at": "2026-12-12T11:33:16.734833+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48914102352"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/48969175044"
 }
