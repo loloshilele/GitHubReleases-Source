@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:44:05.738916+00:00",
+  "generated_at": "2026-12-13T18:33:44.712900+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -102,15 +102,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 146,
-      "eligible_releases": 52,
+      "releases_scanned": 147,
+      "eligible_releases": 53,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Kazumi",
           "bundleIdentifier": "com.example.kazumi",
-          "version": "2.4.9"
+          "version": "2.5.0"
         }
       ],
       "retained_apps": 0
@@ -178,15 +178,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 37,
-      "eligible_releases": 29,
+      "releases_scanned": 41,
+      "eligible_releases": 31,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "1.8.2"
+          "version": "1.9.1"
         }
       ],
       "retained_apps": 0
@@ -300,15 +300,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 89,
-      "eligible_releases": 65,
+      "releases_scanned": 90,
+      "eligible_releases": 66,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.1.4"
+          "version": "3.1.5"
         },
         {
           "name": "APP",
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 277,
-      "eligible_releases": 275,
+      "releases_scanned": 278,
+      "eligible_releases": 276,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -615,7 +615,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 11,
+      "releases_scanned": 12,
       "eligible_releases": 9,
       "status": "no_ipa",
       "attempts": 1,
@@ -762,7 +762,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 54,
-      "eligible_releases": 41,
+      "eligible_releases": 40,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-13T08:44:05.738916+00:00",
+    "last_complete_scan_at": "2026-12-13T18:33:44.712900+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/49088606913"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/49147502323"
 }
