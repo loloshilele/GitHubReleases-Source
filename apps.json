@@ -5,44 +5,51 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.0` 之后的快速增强与稳定版本：在 App 原生界面补齐了自定义 MCP 服务器管理与 7 大官方连接器支持，并全面加固了升级至 DSH `0.3.0-rc.1` 后的配置迁移、安全恢复与手机操控体验。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **原生管理自定义 MCP 服务器与 7 大官方连接器。** 插件 → 连接器与 MCP 页面现已支持直接在 App 内**添加、编辑、开关、删除自定义 MCP 服务器**，并支持一键从 **Codex / Claude Code** 导入配置（首次使用自动开启连接器插件包）；同步原生接入**飞书、企业微信、钉钉、腾讯会议、Notion、腾讯文档、Linear** 7 款官方连接器的安装、开关与插件详情页；远程模式同步放行连接器与插件包安装接口。\n- **补齐 DSH 0.3 引擎与界面设置。** 引擎与界面设置新增 **人设前后缀、个性化推荐卡片、折叠回复、并发上传数** 等 DSH 0.3 选项；网页版跳转可直接定位至插件页的连接器标签。\n- **三端新增「停用第三方插件并重启」一键恢复。** Android、iOS 与鸿蒙的安全模式与引擎启动异常卡片新增一键停用第三方插件并重启恢复（自动保护核心内置插件），排障更省心。\n\n#### 稳定性与升级体验优化\n\n- **升级配置平滑迁移与启动顺畅度提升。** 升级至 DSH `0.3.0-rc.1` 时自动迁移历史废弃配置键，并在运行时自动接管已过期的残留写入锁，跨版本升级或异常退出后引擎重启更顺畅。\n- **手机操控与后台屏自愈优化。** 进程意外退出留下未完成手机任务时不再拦截后续操控，仅在 **设置 → 手机操控** 顶部清晰提示上次中断的时间、工具与动作并支持一键确认清除；后台屏清理遇异常时在下次调用自动重试回收旧屏并平滑恢复，不重放旧动作。\n\n### English\n\nA fast feature and stability update following `1.9.0`, bringing full native management for custom MCP servers and 7 official connectors alongside smoother DSH `0.3.0-rc.1` upgrade migration, one-tap safe recovery, and phone control resilience. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **Native custom MCP servers & 7 official connectors.** Manage **custom MCP servers** directly in **Plugins → Connectors & MCP** (add, edit, toggle, delete, or import from **Codex / Claude Code**, with automatic connector bundle activation on first use), plus native install, toggle, and plugin detail views for **Feishu, WeCom, DingTalk, Tencent Meeting, Notion, Tencent Docs, and Linear**; DSH Remote now also routes connector and bundle install endpoints.\n- **More DSH 0.3 settings.** Added DSH 0.3 options including **persona prefix/suffix, personalized recommendation cards, collapsible replies, and concurrent upload count**; web deep links can now land directly on the Connectors tab.\n- **One-tap \"Disable third-party plugins and restart\" across all platforms.** Android, iOS, and HarmonyOS safe-mode and startup recovery cards now offer one-tap recovery that disables third-party plugins while preserving core bundles.\n\n#### Stability & Upgrade Improvements\n\n- **Smoother upgrades to DSH `0.3.0-rc.1`.** Automatically migrates deprecated pre-0.3 config keys on startup and safely takes over expired stale writer locks, keeping upgrades and post-crash restarts reliable.\n- **Self-healing phone control & background displays.** Interrupted phone tasks from an earlier process no longer block new runs—they show as a clear dismissible notice (with timestamp, tool, and action) at the top of **Settings → Phone control**; failed background-display cleanups now retry and recover automatically on the next request without replaying prior actions.\n",
-      "iconURL": "https://github.com/ccch1mneyyy.png",
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
       "versions": [
         {
-          "version": "1.9.1",
-          "date": "2026-12-13T18:09:58Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
-          "size": 163956642,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.0` 之后的快速增强与稳定版本：在 App 原生界面补齐了自定义 MCP 服务器管理与 7 大官方连接器支持，并全面加固了升级至 DSH `0.3.0-rc.1` 后的配置迁移、安全恢复与手机操控体验。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **原生管理自定义 MCP 服务器与 7 大官方连接器。** 插件 → 连接器与 MCP 页面现已支持直接在 App 内**添加、编辑、开关、删除自定义 MCP 服务器**，并支持一键从 **Codex / Claude Code** 导入配置（首次使用自动开启连接器插件包）；同步原生接入**飞书、企业微信、钉钉、腾讯会议、Notion、腾讯文档、Linear** 7 款官方连接器的安装、开关与插件详情页；远程模式同步放行连接器与插件包安装接口。\n- **补齐 DSH 0.3 引擎与界面设置。** 引擎与界面设置新增 **人设前后缀、个性化推荐卡片、折叠回复、并发上传数** 等 DSH 0.3 选项；网页版跳转可直接定位至插件页的连接器标签。\n- **三端新增「停用第三方插件并重启」一键恢复。** Android、iOS 与鸿蒙的安全模式与引擎启动异常卡片新增一键停用第三方插件并重启恢复（自动保护核心内置插件），排障更省心。\n\n#### 稳定性与升级体验优化\n\n- **升级配置平滑迁移与启动顺畅度提升。** 升级至 DSH `0.3.0-rc.1` 时自动迁移历史废弃配置键，并在运行时自动接管已过期的残留写入锁，跨版本升级或异常退出后引擎重启更顺畅。\n- **手机操控与后台屏自愈优化。** 进程意外退出留下未完成手机任务时不再拦截后续操控，仅在 **设置 → 手机操控** 顶部清晰提示上次中断的时间、工具与动作并支持一键确认清除；后台屏清理遇异常时在下次调用自动重试回收旧屏并平滑恢复，不重放旧动作。\n\n### English\n\nA fast feature and stability update following `1.9.0`, bringing full native management for custom MCP servers and 7 official connectors alongside smoother DSH `0.3.0-rc.1` upgrade migration, one-tap safe recovery, and phone control resilience. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **Native custom MCP servers & 7 official connectors.** Manage **custom MCP servers** directly in **Plugins → Connectors & MCP** (add, edit, toggle, delete, or import from **Codex / Claude Code**, with automatic connector bundle activation on first use), plus native install, toggle, and plugin detail views for **Feishu, WeCom, DingTalk, Tencent Meeting, Notion, Tencent Docs, and Linear**; DSH Remote now also routes connector and bundle install endpoints.\n- **More DSH 0.3 settings.** Added DSH 0.3 options including **persona prefix/suffix, personalized recommendation cards, collapsible replies, and concurrent upload count**; web deep links can now land directly on the Connectors tab.\n- **One-tap \"Disable third-party plugins and restart\" across all platforms.** Android, iOS, and HarmonyOS safe-mode and startup recovery cards now offer one-tap recovery that disables third-party plugins while preserving core bundles.\n\n#### Stability & Upgrade Improvements\n\n- **Smoother upgrades to DSH `0.3.0-rc.1`.** Automatically migrates deprecated pre-0.3 config keys on startup and safely takes over expired stale writer locks, keeping upgrades and post-crash restarts reliable.\n- **Self-healing phone control & background displays.** Interrupted phone tasks from an earlier process no longer block new runs—they show as a clear dismissible notice (with timestamp, tool, and action) at the top of **Settings → Phone control**; failed background-display cleanups now retry and recover automatically on the next request without replaying prior actions.\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
+          "version": "1.0.0",
+          "buildVersion": "1285",
+          "date": "2026-12-14T03:23:13.947Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1285.ipa",
+          "size": 145950810,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
         }
-      ],
-      "githubRepository": "ccch1mneyyy/dsh-Go",
-      "githubAsset": [
-        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
-        163956642,
-        "sha256:da9e55068a2682c7e4fa61caa8b31a3c607b6eb30893d21cbdf063285be0e74a",
-        "2026-12-13T18:05:06Z"
       ]
     },
     {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.改进：下载页-下载任务卡片-关于脱壳内容\r\n2.修复：改动一点代码，解决一下修改导致的bug\r\n\r\n```",
+      "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
       "iconURL": "https://github.com/pxx917144686.png",
       "versions": [
         {
-          "version": "3.1.5",
-          "date": "2026-12-13T16:32:23Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
-          "size": 74804412,
-          "localizedDescription": "```js\r\n\r\n1.改进：下载页-下载任务卡片-关于脱壳内容\r\n2.修复：改动一点代码，解决一下修改导致的bug\r\n\r\n```",
+          "version": "3.1.6",
+          "date": "2026-12-14T01:11:36Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+          "size": 74832004,
+          "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
           "isPrerelease": false,
           "buildVersion": "1",
           "minOSVersion": "17.0"
@@ -50,10 +57,36 @@
       ],
       "githubRepository": "pxx917144686/APP",
       "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
-        74804412,
-        "sha256:3ddde9fd7b98f5cc420f3bc84884355e870dde84fae3045569ae261e0c78e3f8",
-        "2026-12-13T16:31:22Z"
+        "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+        74832004,
+        "sha256:90172c2d5b4b1cdd70079ed345e7ea1332331ca54c7bc317e0c362480b18e9ea",
+        "2026-12-14T01:25:13Z"
+      ]
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.1` 之后的修复版：远程连接切换网络后能自己恢复；升级后因残留锁起不来的剩余几种情况也能自动处理；MCP 服务器和连接器账号的设置全部搬进了 App。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **MCP 和连接器全部在 App 里设置。** 主机设置里的 MCP 服务器现在也能在 插件 → 连接器与 MCP 里直接添加和编辑，包括**工具加载方式、各项超时、断线重连**和已有 OAuth 服务器的选项；飞书、钉钉等官方连接器和自定义 OAuth 服务器的**账号**可以在各自的页面里直接连接、取消或退出，不再跳转网页版。\n\n#### 修复\n\n- **切换网络后远程连接自动恢复。** 远程连接用着时把 Wi-Fi 切到移动数据，断开后不会再停住不动，会自己退避重连并恢复对话同步。\n- **升级后引擎卡在残留锁上的剩余情况。** 手机重启后进程号被别的程序复用、以及 DSH `0.2.2` 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。\n\n### English\n\nA fix release following `1.9.1`: remote connections now recover on their own after a network switch, the remaining stale-lock cases that kept the engine from starting after an upgrade are handled automatically, and MCP server and connector account settings now live entirely in the app. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **MCP and connectors, fully in the app.** MCP servers from the host settings can now be added and edited in **Plugins → Connectors & MCP**, including **tool loading, timeouts, reconnection**, and options for existing OAuth servers. **Accounts** for official connectors such as Feishu and DingTalk, and for custom OAuth servers, can be connected, cancelled, or signed out right on their own pages, with no trip to the web UI.\n\n#### Fixes\n\n- **Remote connections recover after a network switch.** Switching from Wi-Fi to mobile data during a remote session no longer leaves the connection stuck; it backs off, reconnects, and resumes syncing.\n- **Remaining stale-lock cases after upgrading.** Locks whose process ID was reused after a phone restart, and old-format locks left by DSH `0.2.2`, are now recognized and taken over, so the local engine no longer waits until it times out; **Restore last working configuration** in safe mode also understands the new lock record.\n",
+      "iconURL": "https://github.com/ccch1mneyyy.png",
+      "versions": [
+        {
+          "version": "1.9.2",
+          "date": "2026-12-13T19:56:03Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+          "size": 159356049,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.1` 之后的修复版：远程连接切换网络后能自己恢复；升级后因残留锁起不来的剩余几种情况也能自动处理；MCP 服务器和连接器账号的设置全部搬进了 App。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **MCP 和连接器全部在 App 里设置。** 主机设置里的 MCP 服务器现在也能在 插件 → 连接器与 MCP 里直接添加和编辑，包括**工具加载方式、各项超时、断线重连**和已有 OAuth 服务器的选项；飞书、钉钉等官方连接器和自定义 OAuth 服务器的**账号**可以在各自的页面里直接连接、取消或退出，不再跳转网页版。\n\n#### 修复\n\n- **切换网络后远程连接自动恢复。** 远程连接用着时把 Wi-Fi 切到移动数据，断开后不会再停住不动，会自己退避重连并恢复对话同步。\n- **升级后引擎卡在残留锁上的剩余情况。** 手机重启后进程号被别的程序复用、以及 DSH `0.2.2` 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。\n\n### English\n\nA fix release following `1.9.1`: remote connections now recover on their own after a network switch, the remaining stale-lock cases that kept the engine from starting after an upgrade are handled automatically, and MCP server and connector account settings now live entirely in the app. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **MCP and connectors, fully in the app.** MCP servers from the host settings can now be added and edited in **Plugins → Connectors & MCP**, including **tool loading, timeouts, reconnection**, and options for existing OAuth servers. **Accounts** for official connectors such as Feishu and DingTalk, and for custom OAuth servers, can be connected, cancelled, or signed out right on their own pages, with no trip to the web UI.\n\n#### Fixes\n\n- **Remote connections recover after a network switch.** Switching from Wi-Fi to mobile data during a remote session no longer leaves the connection stuck; it backs off, reconnects, and resumes syncing.\n- **Remaining stale-lock cases after upgrading.** Locks whose process ID was reused after a phone restart, and old-format locks left by DSH `0.2.2`, are now recognized and taken over, so the local engine no longer waits until it times out; **Restore last working configuration** in safe mode also understands the new lock record.\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "ccch1mneyyy/dsh-Go",
+      "githubAsset": [
+        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+        159356049,
+        "sha256:e253d886d434ee44ccd288c8f97310798317bb7328ee53b8ba794dc61b56eea9",
+        "2026-12-13T20:35:28Z"
       ]
     },
     {
@@ -185,39 +218,6 @@
         178392102,
         "sha256:3e4638df7f21786840aa51c438f74348caa4ec3eee29a6e51dce011aeec26f28",
         "2026-12-12T00:19:53Z"
-      ]
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1266",
-          "date": "2026-12-11T16:35:06.115Z",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1266.ipa",
-          "size": 145950821,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
       ]
     },
     {
