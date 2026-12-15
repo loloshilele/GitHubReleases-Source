@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:10:15.770789+00:00",
+  "generated_at": "2026-12-15T05:45:12.480880+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -198,15 +198,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 4,
-      "eligible_releases": 3,
+      "releases_scanned": 5,
+      "eligible_releases": 4,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Andarium",
           "bundleIdentifier": "com.imxieyi.andarium",
-          "version": "1.2"
+          "version": "1.3"
         }
       ],
       "retained_apps": 0
@@ -300,15 +300,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 92,
-      "eligible_releases": 68,
+      "releases_scanned": 93,
+      "eligible_releases": 69,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.1.7"
+          "version": "3.1.8"
         },
         {
           "name": "APP",
@@ -395,8 +395,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 171,
-      "eligible_releases": 27,
+      "releases_scanned": 172,
+      "eligible_releases": 28,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 278,
-      "eligible_releases": 276,
+      "releases_scanned": 279,
+      "eligible_releases": 277,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 190,
-      "eligible_releases": 170,
+      "releases_scanned": 197,
+      "eligible_releases": 175,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-14T21:10:15.770789+00:00",
+    "last_complete_scan_at": "2026-12-15T05:45:12.480880+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/49393447646"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/49473414712"
 }
