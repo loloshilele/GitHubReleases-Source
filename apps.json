@@ -5,6 +5,159 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "bundleIdentifier": "eu.pokemmo.client",
+      "developerName": "PokeMMO",
+      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
+      "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
+      "name": "PokeMMO",
+      "screenshotURLs": [
+        "https://pokemmo.com/build/images/screenshot/c.b5d935d8.png",
+        "https://pokemmo.com/build/images/screenshot/b.3a233486.png",
+        "https://pokemmo.com/build/images/screenshot/d.4080dd9c.png",
+        "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png",
+        "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
+      ],
+      "tintColor": "73ACE2",
+      "versions": [
+        {
+          "version": "35835",
+          "date": "2026-12-16T06:48:15+00:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
+          "size": 134704421
+        }
+      ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "localizedDescription": "* Yet another loopback VPN migration\r\n* Proper Apple TV support\r\n* Misc fixes, including #507\r\n\r\n## What's Changed\r\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n## New Contributors\r\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+      "iconURL": "https://github.com/StikDebug.png",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T06:07:23Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "localizedDescription": "* Yet another loopback VPN migration\r\n* Proper Apple TV support\r\n* Misc fixes, including #507\r\n\r\n## What's Changed\r\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n## New Contributors\r\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "githubRepository": "StikDebug/StikDebug",
+      "githubAsset": [
+        "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+        17399661,
+        "sha256:15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
+        "2026-12-16T06:09:21Z"
+      ]
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1287",
+          "date": "2026-12-16T02:54:05.609Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
+          "size": 145950803,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        }
+      ]
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "FF6B35",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11670",
+          "marketingVersion": "3.4.0-alpha.20261216.ae4fdd7",
+          "date": "2026-12-16",
+          "localizedDescription": "Alpha build ae4fdd7 · 2026-12-16\n\nChanges in this build:\n• chore(changelog): absorb 1 pending fragment(s) (#4040)\n• [Agent] feat(telemetry): report one performance summary per play session (#4036)\n• fix(privacy): cancel uploads already running when Share Diagnostics is turned off\n• fix(privacy): refuse Sentry uploads once Share Diagnostics is off\n• feat(privacy): add Share Diagnostics opt-out for Sentry reports\n• fix: stop Sentry screenshots hanging the main thread (#4029)\n• [Agent] fix: pick the first valid Atari ST TOS image (#4033)\n• chore(changelog): absorb 1 pending fragment(s) (#4039)\n• [Agent] fix: keep custom artwork when clearing the artwork cache (#4032)\n• [Agent] fix: keep SNES aspect ratio stable in hi-res modes (#4034)\n• fix(importer): stop mirroring imports into a SwiftData store in the App Group (#4031)\n• [Agent] test: cover the game import pipeline and fix four bugs it exposed (#4037)\n• docs: use 2013 as the project start date in the README (#4030)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 797999552,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "com.apple.developer.icloud-services"
+          },
+          {
+            "name": "com.apple.developer.icloud-container-identifiers"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Used to discover and connect to local network game servers for netplay."
+          },
+          {
+            "name": "Camera",
+            "usageDescription": "Used to scan QR codes for importing game data."
+          }
+        ]
+      }
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，并共享分发给主机上所有支持的 Agent 引擎，告别逐个后端重复填 Key 的繁琐。\n  - **一脉相承的深度对话与完整会话操控**：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：**模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接**。\n  - **独立主机终端与后台保活**：在非 DSH 对话中也能直接按工作目录打开主机终端；侧边栏随所选引擎自动列出对应后端的历史对话，切出 App 后会话继续在主机端持续运行不中断。\n- **电脑端独立 Agent 主机一键部署（不装 DSH 也能用）。**\n  - 手机通过 SSH 连上任意电脑后，可直接在 App 内一键安装并后台拉起独立 Agent 主机，无需先在电脑配置 DSH 环境，并支持按电脑独立开关。\n  - **服务级稳定守护**：已安装的独立主机支持**开机自启**、**异常崩溃自动拉起**以及**空闲时自动更新（新版拉起失败自动回滚上一版本）**，长期挂机省心可靠。\n- **内置引擎升级至 DSH `0.3.0-rc.2`。**\n  - 全面升级内置 DSH 运行时至 `0.3.0-rc.2`（Android 运行时升至 `r17`），同步更新官方插件槽位目录及 Android / iOS / 鸿蒙三端兼容基线，完整承接最新内核生态。\n- **全平台灵动岛与会话完成/失败通知体系。**\n  - 统一 **iOS ActivityKit 灵动岛**、**Android 16 实时更新**、**小米 HyperOS 焦点通知** 与 **App 内横幅** 的全生命周期体验：多会话并发状态更精准，等待审批实时突出提醒，锁屏隐私策略保持一致。\n  - 细分会话「完成」与「失败」提醒通道并杜绝重复响铃，通知设置页新增状态诊断、权限引导与**「发送测试通知」**按钮，一测便知当前系统通知是否就绪。\n- **悬浮桌宠体验全面进阶。**\n  - **结果提醒更醒目**：桌宠悬浮在 App 外时，任务完成或出错的气泡现在自带弹性回弹与二次轻顶提示，配合通知级完成/出错音效与清晰震动（完成两下、出错三下），且气泡至少停留 15 秒，不再轻易错过（完整遵守系统静音/勿扰与 App 内声音触感开关）。\n  - **鲜活待机、点按唤醒与贴边探头**：变淡状态下动画不再冻结（像素宠物照播待机小动作、伙伴维持柔和帧率），点按/拖拽/长按悬浮窗都能把她叫醒，切出 App 后延长至 5 分钟未碰才入睡；新增**「闲着时变淡」**开关，空闲 30 秒时像素宠物与伙伴均会自动缩进贴边一半探头张望。\n- **自定义 MCP 高级设置全面原生化。**\n  - 无论是主机自带、手动新增还是导入的 MCP 服务器，现在全部可在 App 原生界面配置**工具加载方式、启动/调用/关闭超时、断线重连策略**以及 OAuth 服务器超时项；清空重连子项时精准回退默认值，真正告别切网页改配置。\n\n#### 优化\n\n- **第二轮全栈性能、温控与续航专项优化。**\n  - 精细收紧息屏唤醒锁持有范围（仅在安装、启动、活跃对话、手机任务与下载期持有），消除空闲常驻耗电与 120 Hz 锁频开销。\n  - 大幅降低本机直连与远程连接的无效空轮询频率，隐藏状态下的 WebView 与 3D 舞台自动暂停渲染，同步压低酒馆大角色卡的堆内存驻留——手机发热、掉帧、续航与冷启动速度全面跃升。\n- **按马达档位定制触感与动效仪式感。**\n  - **智能分档马达触感**：自动识别线性马达与转子马达，线性马达尽享输出轻震、工具流转与滑块每格清脆刻度；转子马达保留干净利落的点按、开关与完成单震，不再糊成一片嗡嗡声。同时为常用控件、底部弹窗下拉过关闭线与下拉刷新越线补齐精准越限触感。\n  - **边缘渐隐与完成打勾体验**：加载百分比、热力图计数等滚动数字与横向滚动标签条新增边缘柔和渐隐与微动态模糊；环境准备、更新校验、插件/模型/工坊下载安装、DeepSeek 导入与分享保存完成打勾时，同步奉上清脆的「完成」音效与先轻后重完成震动。\n  - **更顺手的聊天输入框**：合并语音与发送键，为 `+` 键环绕实时**上下文占用环**（展开面板直观查看已用容量）；宽屏/横屏编辑多行草稿时自动铺满整行宽度、功能键自动排至下方，输入长指令更舒展。\n\n#### 修复\n\n- **远程主机与多后端兼容加固。** Windows 远程主机托管启动全面改走 Git Bash，彻底规避命令行转义异常；旧版 Claude Code 兼容借用 MCP 服务，且单个后端启动失败不再影响整台主机运行；鸿蒙远程后台保活补齐 `submode` 并默认开启。\n- **日常对话与伴生细节修复。** 新建对话不再被失效的默认预设卡住，请求失败时可展开查看原始错误信息；切换模型后即时清理旧的伴生辅助能力缓存；读取不到自定义渠道时给出更准确的提示；strict 模式下新建记忆不再因空字符串可选参数失败。\n\n再次感谢大家一路以来的反馈与陪伴！如果你喜欢 `2.0.0` 带来的新体验，别忘了去 [GitHub 点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 或分享给身边的朋友～\n\n### English\n\nWelcome to **DSH Go `2.0.0`** — our biggest milestone release yet! DSH Go evolves from a mobile DSH client into a **unified mobile multi-",
+      "iconURL": "https://github.com/ccch1mneyyy.png",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-15T20:36:54Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+          "size": 166595323,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，并共享分发给主机上所有支持的 Agent 引擎，告别逐个后端重复填 Key 的繁琐。\n  - **一脉相承的深度对话与完整会话操控**：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：**模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接**。\n  - **独立主机终端与后台保活**：在非 DSH 对话中也能直接按工作目录打开主机终端；侧边栏随所选引擎自动列出对应后端的历史对话，切出 App 后会话继续在主机端持续运行不中断。\n- **电脑端独立 Agent 主机一键部署（不装 DSH 也能用）。**\n  - 手机通过 SSH 连上任意电脑后，可直接在 App 内一键安装并后台拉起独立 Agent 主机，无需先在电脑配置 DSH 环境，并支持按电脑独立开关。\n  - **服务级稳定守护**：已安装的独立主机支持**开机自启**、**异常崩溃自动拉起**以及**空闲时自动更新（新版拉起失败自动回滚上一版本）**，长期挂机省心可靠。\n- **内置引擎升级至 DSH `0.3.0-rc.2`。**\n  - 全面升级内置 DSH 运行时至 `0.3.0-rc.2`（Android 运行时升至 `r17`），同步更新官方插件槽位目录及 Android / iOS / 鸿蒙三端兼容基线，完整承接最新内核生态。\n- **全平台灵动岛与会话完成/失败通知体系。**\n  - 统一 **iOS ActivityKit 灵动岛**、**Android 16 实时更新**、**小米 HyperOS 焦点通知** 与 **App 内横幅** 的全生命周期体验：多会话并发状态更精准，等待审批实时突出提醒，锁屏隐私策略保持一致。\n  - 细分会话「完成」与「失败」提醒通道并杜绝重复响铃，通知设置页新增状态诊断、权限引导与**「发送测试通知」**按钮，一测便知当前系统通知是否就绪。\n- **悬浮桌宠体验全面进阶。**\n  - **结果提醒更醒目**：桌宠悬浮在 App 外时，任务完成或出错的气泡现在自带弹性回弹与二次轻顶提示，配合通知级完成/出错音效与清晰震动（完成两下、出错三下），且气泡至少停留 15 秒，不再轻易错过（完整遵守系统静音/勿扰与 App 内声音触感开关）。\n  - **鲜活待机、点按唤醒与贴边探头**：变淡状态下动画不再冻结（像素宠物照播待机小动作、伙伴维持柔和帧率），点按/拖拽/长按悬浮窗都能把她叫醒，切出 App 后延长至 5 分钟未碰才入睡；新增**「闲着时变淡」**开关，空闲 30 秒时像素宠物与伙伴均会自动缩进贴边一半探头张望。\n- **自定义 MCP 高级设置全面原生化。**\n  - 无论是主机自带、手动新增还是导入的 MCP 服务器，现在全部可在 App 原生界面配置**工具加载方式、启动/调用/关闭超时、断线重连策略**以及 OAuth 服务器超时项；清空重连子项时精准回退默认值，真正告别切网页改配置。\n\n#### 优化\n\n- **第二轮全栈性能、温控与续航专项优化。**\n  - 精细收紧息屏唤醒锁持有范围（仅在安装、启动、活跃对话、手机任务与下载期持有），消除空闲常驻耗电与 120 Hz 锁频开销。\n  - 大幅降低本机直连与远程连接的无效空轮询频率，隐藏状态下的 WebView 与 3D 舞台自动暂停渲染，同步压低酒馆大角色卡的堆内存驻留——手机发热、掉帧、续航与冷启动速度全面跃升。\n- **按马达档位定制触感与动效仪式感。**\n  - **智能分档马达触感**：自动识别线性马达与转子马达，线性马达尽享输出轻震、工具流转与滑块每格清脆刻度；转子马达保留干净利落的点按、开关与完成单震，不再糊成一片嗡嗡声。同时为常用控件、底部弹窗下拉过关闭线与下拉刷新越线补齐精准越限触感。\n  - **边缘渐隐与完成打勾体验**：加载百分比、热力图计数等滚动数字与横向滚动标签条新增边缘柔和渐隐与微动态模糊；环境准备、更新校验、插件/模型/工坊下载安装、DeepSeek 导入与分享保存完成打勾时，同步奉上清脆的「完成」音效与先轻后重完成震动。\n  - **更顺手的聊天输入框**：合并语音与发送键，为 `+` 键环绕实时**上下文占用环**（展开面板直观查看已用容量）；宽屏/横屏编辑多行草稿时自动铺满整行宽度、功能键自动排至下方，输入长指令更舒展。\n\n#### 修复\n\n- **远程主机与多后端兼容加固。** Windows 远程主机托管启动全面改走 Git Bash，彻底规避命令行转义异常；旧版 Claude Code 兼容借用 MCP 服务，且单个后端启动失败不再影响整台主机运行；鸿蒙远程后台保活补齐 `submode` 并默认开启。\n- **日常对话与伴生细节修复。** 新建对话不再被失效的默认预设卡住，请求失败时可展开查看原始错误信息；切换模型后即时清理旧的伴生辅助能力缓存；读取不到自定义渠道时给出更准确的提示；strict 模式下新建记忆不再因空字符串可选参数失败。\n\n再次感谢大家一路以来的反馈与陪伴！如果你喜欢 `2.0.0` 带来的新体验，别忘了去 [GitHub 点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 或分享给身边的朋友～\n\n### English\n\nWelcome to **DSH Go `2.0.0`** — our biggest milestone release yet! DSH Go evolves from a mobile DSH client into a **unified mobile multi-",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "ccch1mneyyy/dsh-Go",
+      "githubAsset": [
+        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+        166595323,
+        "sha256:5939a808315089fc1c048f65c41f3d489d5f262571b52844a7bcadb4e24ab0cd",
+        "2026-12-15T20:25:22Z"
+      ]
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -57,51 +210,6 @@
       ]
     },
     {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "FF6B35",
-      "screenshotURLs": [],
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11651",
-          "marketingVersion": "3.4.0-alpha.20261215.046e277",
-          "date": "2026-12-15",
-          "localizedDescription": "Alpha build 046e277 · 2026-12-15\n\nChanges in this build:\n• Pin locked FCEUX, Mupen64Plus and ProSystem releases (#4022)\n• Save states: follow-up review fixes for Gambatte conversion (#4021)\n• chore: auto-update license manifest (#4020)\n• Gambatte: check old record sizes, pin the bridge's Swift names, test the clock\n• Gambatte: convert states of games with no cartridge RAM\n• Save states: review fixes for the migration layer and harness\n• Gambatte: refuse old save states that are missing records\n• Save states: convert old formats at load, starting with Gambatte\n• Gambatte: drop unused engine import, mark the new engine's state format\n• Gambatte: add the gambatte-core submodule gitlink\n• Gambatte: build from gambatte-core, Core-Gambatte v0.2.0\n• Pin Mednafen 0.1.2, PicoDrive 0.1.2, PPSSPP 0.1.1 and SNES9x 0.1.1 (#4017)\n• revyl skills\n• Pin Core-Stella 0.1.6 (#4016)\n• Hold Core-Gambatte in the pin bot; pin PicoDrive 0.1.1 and VBA 0.1.2 (#4011)\n• chore(changelog): absorb 1 pending fragment(s) (#4015)\n• chore(changelog): absorb 1 pending fragment(s) (#4014)\n• [Agent] fix: hide contentless entries for thin libretro cores (#4010)\n• [Agent] fix(uti): add .chd to the Jaguar CD file type in Info.plists (#4013)\n• chore(changelog): absorb 1 pending fragment(s) (#4009)\n• [Agent] fix(sentry): expose shared beforeSend hook for single-core apps (ICUBE-13Z) (#4004)\n• Point core submodules at renamed Core-* repos\n• Pin Core-FCEUX 0.1.1\n• Add changelog fragment for the engine updates\n• Log the 1.8 state size only for version 10\n• Revert \"Gambatte: build from the gambatte-core fork\"\n• VBA-M: sync legacy_state.h with Core-VisualBoyAdvance\n• VBA-M: sync legacy_state.h comment with Core-VisualBoyAdvance\n• PicoDrive: emit ogg.c and Tremor from the source-list generator\n• Gambatte: build from the gambatte-core fork\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 797926672,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "com.apple.security.application-groups"
-          },
-          {
-            "name": "com.apple.developer.icloud-services"
-          },
-          {
-            "name": "com.apple.developer.icloud-container-identifiers"
-          }
-        ],
-        "privacy": [
-          {
-            "name": "LocalNetwork",
-            "usageDescription": "Used to discover and connect to local network game servers for netplay."
-          },
-          {
-            "name": "Camera",
-            "usageDescription": "Used to scan QR codes for importing game data."
-          }
-        ]
-      }
-    },
-    {
       "name": "pikapika",
       "bundleIdentifier": "opensource.pikapika",
       "developerName": "ComicSparks",
@@ -125,65 +233,6 @@
         22234580,
         "sha256:96435a6f14124cd0efb73445b108e9d83db3047fe105f4ce80483d75fa740a4b",
         "2026-12-14T20:56:48Z"
-      ]
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1287",
-          "date": "2026-12-14T04:45:26.093Z",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
-          "size": 145950803,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
-      ]
-    },
-    {
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.1` 之后的修复版：远程连接切换网络后能自己恢复；升级后因残留锁起不来的剩余几种情况也能自动处理；MCP 服务器和连接器账号的设置全部搬进了 App。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **MCP 和连接器全部在 App 里设置。** 主机设置里的 MCP 服务器现在也能在 插件 → 连接器与 MCP 里直接添加和编辑，包括**工具加载方式、各项超时、断线重连**和已有 OAuth 服务器的选项；飞书、钉钉等官方连接器和自定义 OAuth 服务器的**账号**可以在各自的页面里直接连接、取消或退出，不再跳转网页版。\n\n#### 修复\n\n- **切换网络后远程连接自动恢复。** 远程连接用着时把 Wi-Fi 切到移动数据，断开后不会再停住不动，会自己退避重连并恢复对话同步。\n- **升级后引擎卡在残留锁上的剩余情况。** 手机重启后进程号被别的程序复用、以及 DSH `0.2.2` 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。\n\n### English\n\nA fix release following `1.9.1`: remote connections now recover on their own after a network switch, the remaining stale-lock cases that kept the engine from starting after an upgrade are handled automatically, and MCP server and connector account settings now live entirely in the app. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **MCP and connectors, fully in the app.** MCP servers from the host settings can now be added and edited in **Plugins → Connectors & MCP**, including **tool loading, timeouts, reconnection**, and options for existing OAuth servers. **Accounts** for official connectors such as Feishu and DingTalk, and for custom OAuth servers, can be connected, cancelled, or signed out right on their own pages, with no trip to the web UI.\n\n#### Fixes\n\n- **Remote connections recover after a network switch.** Switching from Wi-Fi to mobile data during a remote session no longer leaves the connection stuck; it backs off, reconnects, and resumes syncing.\n- **Remaining stale-lock cases after upgrading.** Locks whose process ID was reused after a phone restart, and old-format locks left by DSH `0.2.2`, are now recognized and taken over, so the local engine no longer waits until it times out; **Restore last working configuration** in safe mode also understands the new lock record.\n",
-      "iconURL": "https://github.com/ccch1mneyyy.png",
-      "versions": [
-        {
-          "version": "1.9.2",
-          "date": "2026-12-13T19:56:03Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-          "size": 159356049,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.1` 之后的修复版：远程连接切换网络后能自己恢复；升级后因残留锁起不来的剩余几种情况也能自动处理；MCP 服务器和连接器账号的设置全部搬进了 App。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **MCP 和连接器全部在 App 里设置。** 主机设置里的 MCP 服务器现在也能在 插件 → 连接器与 MCP 里直接添加和编辑，包括**工具加载方式、各项超时、断线重连**和已有 OAuth 服务器的选项；飞书、钉钉等官方连接器和自定义 OAuth 服务器的**账号**可以在各自的页面里直接连接、取消或退出，不再跳转网页版。\n\n#### 修复\n\n- **切换网络后远程连接自动恢复。** 远程连接用着时把 Wi-Fi 切到移动数据，断开后不会再停住不动，会自己退避重连并恢复对话同步。\n- **升级后引擎卡在残留锁上的剩余情况。** 手机重启后进程号被别的程序复用、以及 DSH `0.2.2` 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。\n\n### English\n\nA fix release following `1.9.1`: remote connections now recover on their own after a network switch, the remaining stale-lock cases that kept the engine from starting after an upgrade are handled automatically, and MCP server and connector account settings now live entirely in the app. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **MCP and connectors, fully in the app.** MCP servers from the host settings can now be added and edited in **Plugins → Connectors & MCP**, including **tool loading, timeouts, reconnection**, and options for existing OAuth servers. **Accounts** for official connectors such as Feishu and DingTalk, and for custom OAuth servers, can be connected, cancelled, or signed out right on their own pages, with no trip to the web UI.\n\n#### Fixes\n\n- **Remote connections recover after a network switch.** Switching from Wi-Fi to mobile data during a remote session no longer leaves the connection stuck; it backs off, reconnects, and resumes syncing.\n- **Remaining stale-lock cases after upgrading.** Locks whose process ID was reused after a phone restart, and old-format locks left by DSH `0.2.2`, are now recognized and taken over, so the local engine no longer waits until it times out; **Restore last working configuration** in safe mode also understands the new lock record.\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "ccch1mneyyy/dsh-Go",
-      "githubAsset": [
-        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-        159356049,
-        "sha256:e253d886d434ee44ccd288c8f97310798317bb7328ee53b8ba794dc61b56eea9",
-        "2026-12-13T20:35:28Z"
       ]
     },
     {
@@ -497,32 +546,6 @@
       }
     },
     {
-      "name": "StikDebug",
-      "bundleIdentifier": "com.stik.stikdebug",
-      "developerName": "StikDebug",
-      "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
-      "iconURL": "https://github.com/StikDebug.png",
-      "versions": [
-        {
-          "version": "3.3.0",
-          "date": "2026-12-10T01:26:49Z",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-          "size": 17353262,
-          "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "githubRepository": "StikDebug/StikDebug",
-      "githubAsset": [
-        "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-        17353262,
-        "sha256:c73a89db23e09288816c83e26d68364d48ce32660e55648c72bf30f861e27694",
-        "2026-12-10T01:28:35Z"
-      ]
-    },
-    {
       "name": "Feather",
       "bundleIdentifier": "thewonderofyou.Feather",
       "developerName": "Samara",
@@ -707,29 +730,6 @@
         51606881,
         "sha256:7148637b7786492a0e6e79f44583a1c77029bdbe8f738c2ad06d888ef4072d9a",
         "2026-11-21T00:03:49Z"
-      ]
-    },
-    {
-      "bundleIdentifier": "eu.pokemmo.client",
-      "developerName": "PokeMMO",
-      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
-      "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
-      "name": "PokeMMO",
-      "screenshotURLs": [
-        "https://pokemmo.com/build/images/screenshot/c.b5d935d8.png",
-        "https://pokemmo.com/build/images/screenshot/b.3a233486.png",
-        "https://pokemmo.com/build/images/screenshot/d.4080dd9c.png",
-        "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png",
-        "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
-      ],
-      "tintColor": "73ACE2",
-      "versions": [
-        {
-          "version": "35119",
-          "date": "2026-11-19T01:07:41+00:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35119",
-          "size": 133893685
-        }
       ]
     },
     {

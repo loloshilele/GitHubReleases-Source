@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:40:04.779394+00:00",
+  "generated_at": "2026-12-16T09:15:05.922722+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -178,15 +178,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 42,
-      "eligible_releases": 32,
+      "releases_scanned": 44,
+      "eligible_releases": 33,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "1.9.2"
+          "version": "2.0.0"
         }
       ],
       "retained_apps": 0
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 279,
-      "eligible_releases": 277,
+      "releases_scanned": 280,
+      "eligible_releases": 278,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -527,15 +527,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 11,
-      "eligible_releases": 11,
+      "releases_scanned": 12,
+      "eligible_releases": 12,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "StikDebug",
           "bundleIdentifier": "com.stik.stikdebug",
-          "version": "3.3.0"
+          "version": "3.4.0"
         }
       ],
       "retained_apps": 0
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 201,
-      "eligible_releases": 177,
+      "releases_scanned": 202,
+      "eligible_releases": 178,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1001,7 +1001,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 329,
+      "releases_scanned": 330,
       "eligible_releases": 162,
       "status": "no_ipa",
       "attempts": 1,
@@ -1043,8 +1043,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 149,
-      "eligible_releases": 5,
+      "releases_scanned": 150,
+      "eligible_releases": 6,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-15T19:40:04.779394+00:00",
+    "last_complete_scan_at": "2026-12-16T09:15:05.922722+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/49629866527"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/49761570804"
 }
