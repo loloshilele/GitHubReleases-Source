@@ -5,6 +5,65 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-16T19:19:13Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+          "size": 75200140,
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+        75200140,
+        "sha256:a34c1abb098a2eb7b5c412e0020329d47887799944f00943b21ee17748b4cbed",
+        "2026-12-16T19:16:55Z"
+      ]
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1317",
+          "date": "2026-12-16T10:00:08.288Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1317.ipa",
+          "size": 146106479,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        }
+      ]
+    },
+    {
       "bundleIdentifier": "eu.pokemmo.client",
       "developerName": "PokeMMO",
       "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
@@ -54,39 +113,6 @@
       ]
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1287",
-          "date": "2026-12-16T02:54:05.609Z",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
-          "size": 145950803,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
-      ]
-    },
-    {
       "name": "Provenance Alpha",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
       "developerName": "Provenance-EMU",
@@ -98,12 +124,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11670",
-          "marketingVersion": "3.4.0-alpha.20261216.ae4fdd7",
+          "buildVersion": "11671",
+          "marketingVersion": "3.4.0-alpha.20261216.e001dff",
           "date": "2026-12-16",
-          "localizedDescription": "Alpha build ae4fdd7 · 2026-12-16\n\nChanges in this build:\n• chore(changelog): absorb 1 pending fragment(s) (#4040)\n• [Agent] feat(telemetry): report one performance summary per play session (#4036)\n• fix(privacy): cancel uploads already running when Share Diagnostics is turned off\n• fix(privacy): refuse Sentry uploads once Share Diagnostics is off\n• feat(privacy): add Share Diagnostics opt-out for Sentry reports\n• fix: stop Sentry screenshots hanging the main thread (#4029)\n• [Agent] fix: pick the first valid Atari ST TOS image (#4033)\n• chore(changelog): absorb 1 pending fragment(s) (#4039)\n• [Agent] fix: keep custom artwork when clearing the artwork cache (#4032)\n• [Agent] fix: keep SNES aspect ratio stable in hi-res modes (#4034)\n• fix(importer): stop mirroring imports into a SwiftData store in the App Group (#4031)\n• [Agent] test: cover the game import pipeline and fix four bugs it exposed (#4037)\n• docs: use 2013 as the project start date in the README (#4030)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build e001dff · 2026-12-16\n\nChanges in this build:\n• Update the Plus prices in the README (#4041)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 797999552,
+          "size": 798046326,
           "minOSVersion": "17.0"
         }
       ],
@@ -155,32 +181,6 @@
         166595323,
         "sha256:5939a808315089fc1c048f65c41f3d489d5f262571b52844a7bcadb4e24ab0cd",
         "2026-12-15T20:25:22Z"
-      ]
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />\r\n",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.1.9",
-          "date": "2026-12-15T19:09:24Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
-          "size": 75021634,
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />\r\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
-        75021634,
-        "sha256:213e65420661ae7699071253b11ac8ae3fcb6425f6c6393db545fa4e04238181",
-        "2026-12-15T19:07:56Z"
       ]
     },
     {
