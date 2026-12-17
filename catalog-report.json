@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:14:33.854156+00:00",
+  "generated_at": "2026-12-17T06:07:15.855657+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -395,7 +395,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 172,
+      "releases_scanned": 173,
       "eligible_releases": 28,
       "status": "no_ipa",
       "attempts": 1,
@@ -705,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 44,
-      "eligible_releases": 44,
+      "releases_scanned": 45,
+      "eligible_releases": 45,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -719,8 +719,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 90,
-      "eligible_releases": 90,
+      "releases_scanned": 92,
+      "eligible_releases": 92,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -922,14 +922,14 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 100,
-      "eligible_releases": 43,
+      "eligible_releases": 44,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "AIRI",
           "bundleIdentifier": "ai.moeru.airi-pocket",
-          "version": "0.16.1"
+          "version": "0.16.2"
         }
       ],
       "retained_apps": 0
@@ -1001,7 +1001,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 331,
+      "releases_scanned": 332,
       "eligible_releases": 163,
       "status": "no_ipa",
       "attempts": 1,
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-16T21:14:33.854156+00:00",
+    "last_complete_scan_at": "2026-12-17T06:07:15.855657+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/49906410246"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/49989088114"
 }

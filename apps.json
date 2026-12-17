@@ -5,6 +5,84 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1323",
+          "date": "2026-12-17T05:25:19.248Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1323.ipa",
+          "size": 146113335,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        }
+      ]
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "FF6B35",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11673",
+          "marketingVersion": "3.4.0-alpha.20261217.7434f3a",
+          "date": "2026-12-17",
+          "localizedDescription": "Alpha build 7434f3a · 2026-12-17\n\nChanges in this build:\n• [Agent] test: verify Dolphin CachedInterpreter CPU exceptions are dropped (ICUBE-12R) (#4043)\n• docs: give the 4031 changelog entry its number and correct the plan's store path (#4042)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 798042704,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "com.apple.developer.icloud-services"
+          },
+          {
+            "name": "com.apple.developer.icloud-container-identifiers"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Used to discover and connect to local network game servers for netplay."
+          },
+          {
+            "name": "Camera",
+            "usageDescription": "Used to scan QR codes for importing game data."
+          }
+        ]
+      }
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -28,39 +106,6 @@
         75200140,
         "sha256:a34c1abb098a2eb7b5c412e0020329d47887799944f00943b21ee17748b4cbed",
         "2026-12-16T19:16:55Z"
-      ]
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1317",
-          "date": "2026-12-16T10:00:08.288Z",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1317.ipa",
-          "size": 146106479,
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true
-        }
       ]
     },
     {
@@ -113,51 +158,6 @@
       ]
     },
     {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "FF6B35",
-      "screenshotURLs": [],
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11671",
-          "marketingVersion": "3.4.0-alpha.20261216.e001dff",
-          "date": "2026-12-16",
-          "localizedDescription": "Alpha build e001dff · 2026-12-16\n\nChanges in this build:\n• Update the Plus prices in the README (#4041)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798046326,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "com.apple.security.application-groups"
-          },
-          {
-            "name": "com.apple.developer.icloud-services"
-          },
-          {
-            "name": "com.apple.developer.icloud-container-identifiers"
-          }
-        ],
-        "privacy": [
-          {
-            "name": "LocalNetwork",
-            "usageDescription": "Used to discover and connect to local network game servers for netplay."
-          },
-          {
-            "name": "Camera",
-            "usageDescription": "Used to scan QR codes for importing game data."
-          }
-        ]
-      }
-    },
-    {
       "name": "DSH Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
@@ -181,6 +181,32 @@
         166595323,
         "sha256:5939a808315089fc1c048f65c41f3d489d5f262571b52844a7bcadb4e24ab0cd",
         "2026-12-15T20:25:22Z"
+      ]
+    },
+    {
+      "name": "AIRI",
+      "bundleIdentifier": "ai.moeru.airi-pocket",
+      "developerName": "moeru-ai",
+      "localizedDescription": "## v0.16.2 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat and cards\r\n\r\n- Recipes can now bring interactive cards right into chat bubbles—timers, trackers, small games, and more—that keep their state even after you close or reopen the window. When a recipe update would drop stored data, AIRI asks for your approval first.\r\n- Tool cards are now tracked per result shape instead of one card per tool, so a tool that returns different kinds of results (such as a list vs. an error) no longer overwrites its own card. Image journal results and terminal or background task notices now render as cards too, and Settings > Tool Cards groups cards by tool in a cleaner multi-column layout.\r\n\r\n#### Mobile voice input\r\n\r\n- On mobile web and AIRI Pocket, tapping the microphone switches straight into a hold-to-talk bar. Holding opens a full-screen waveform overlay where you can release to send (with live speech-to-text transcription streaming inside the voice bubble), slide up-left to cancel, or slide up-right to turn your speech into editable text in the input box.\r\n\r\n#### Characters, memory, and imports\r\n\r\n- Long-term character memories now sync across devices under your account (including saved dates and imported memories) when sync is turned on. Resetting local data or restoring a backup will not accidentally delete synced memories.\r\n- Chat and memory migration now supports **DeepSeek**, **Grok**, and **SillyTavern** (`.jsonl`, including Character.AI chats exported in SillyTavern format), while preserving original single-file names on import.\r\n- When importing memories from another AI app, your chat model now checks the split before saving so headings, closing lines, and entries with nested lists stay intact instead of splitting into scattered memories.\r\n\r\n#### Desktop\r\n\r\n- Command and Computer Use approvals now happen directly inside chat bubbles as approval cards rather than popping up separate windows. The desktop tools menu explains each mode in place and remembers your chosen grant mode by default. When no chat window is focused, a system notification takes you straight to the pending approval card.\r\n\r\n#### Performance\r\n\r\n- Live2D rendering now shares WebGL buffers and shader setup across adjacent meshes with matching state, lowering per-frame rendering cost while preserving draw order and translucent edges.\r\n\r\n### Bug fixes\r\n\r\n- When a desktop Computer Use action or MCP tool call is interrupted and its outcome is unknown, AIRI no longer assumes it failed before running or blindly replays it. It keeps the outcome unknown and surfaces the available evidence so you can review before retrying.\r\n- Computer Use task memory now retains partial updates (such as an initial plan, assumption, or failure reason) instead of falling back to the previously completed task.\r\n- Voice message waveforms now redraw properly when switching between light and dark themes.\r\n\r\n### To contributors\r\n\r\n- Intel macOS desktop release builds now skip Homebrew (avoiding 6-hour source compilations of `canvas` dependencies) and cap stuck build jobs at 120 minutes.\r\n- Shared action checks and simplified screenshot handling in `computer-use-mcp`.\r\n- Updated the Nix `pnpmDeps` hash and README stable download links for `v0.16.1`.\r\n\r\n**Full Changelog**: https://github.com/moeru-ai/airi/compare/v0.16.1...v0.16.2\r\n",
+      "iconURL": "https://github.com/moeru-ai.png",
+      "versions": [
+        {
+          "version": "0.16.2",
+          "date": "2026-12-15T09:17:56Z",
+          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2_.40.-ios.ipa",
+          "size": 180299482,
+          "localizedDescription": "## v0.16.2 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat and cards\r\n\r\n- Recipes can now bring interactive cards right into chat bubbles—timers, trackers, small games, and more—that keep their state even after you close or reopen the window. When a recipe update would drop stored data, AIRI asks for your approval first.\r\n- Tool cards are now tracked per result shape instead of one card per tool, so a tool that returns different kinds of results (such as a list vs. an error) no longer overwrites its own card. Image journal results and terminal or background task notices now render as cards too, and Settings > Tool Cards groups cards by tool in a cleaner multi-column layout.\r\n\r\n#### Mobile voice input\r\n\r\n- On mobile web and AIRI Pocket, tapping the microphone switches straight into a hold-to-talk bar. Holding opens a full-screen waveform overlay where you can release to send (with live speech-to-text transcription streaming inside the voice bubble), slide up-left to cancel, or slide up-right to turn your speech into editable text in the input box.\r\n\r\n#### Characters, memory, and imports\r\n\r\n- Long-term character memories now sync across devices under your account (including saved dates and imported memories) when sync is turned on. Resetting local data or restoring a backup will not accidentally delete synced memories.\r\n- Chat and memory migration now supports **DeepSeek**, **Grok**, and **SillyTavern** (`.jsonl`, including Character.AI chats exported in SillyTavern format), while preserving original single-file names on import.\r\n- When importing memories from another AI app, your chat model now checks the split before saving so headings, closing lines, and entries with nested lists stay intact instead of splitting into scattered memories.\r\n\r\n#### Desktop\r\n\r\n- Command and Computer Use approvals now happen directly inside chat bubbles as approval cards rather than popping up separate windows. The desktop tools menu explains each mode in place and remembers your chosen grant mode by default. When no chat window is focused, a system notification takes you straight to the pending approval card.\r\n\r\n#### Performance\r\n\r\n- Live2D rendering now shares WebGL buffers and shader setup across adjacent meshes with matching state, lowering per-frame rendering cost while preserving draw order and translucent edges.\r\n\r\n### Bug fixes\r\n\r\n- When a desktop Computer Use action or MCP tool call is interrupted and its outcome is unknown, AIRI no longer assumes it failed before running or blindly replays it. It keeps the outcome unknown and surfaces the available evidence so you can review before retrying.\r\n- Computer Use task memory now retains partial updates (such as an initial plan, assumption, or failure reason) instead of falling back to the previously completed task.\r\n- Voice message waveforms now redraw properly when switching between light and dark themes.\r\n\r\n### To contributors\r\n\r\n- Intel macOS desktop release builds now skip Homebrew (avoiding 6-hour source compilations of `canvas` dependencies) and cap stuck build jobs at 120 minutes.\r\n- Shared action checks and simplified screenshot handling in `computer-use-mcp`.\r\n- Updated the Nix `pnpmDeps` hash and README stable download links for `v0.16.1`.\r\n\r\n**Full Changelog**: https://github.com/moeru-ai/airi/compare/v0.16.1...v0.16.2\r\n",
+          "isPrerelease": false,
+          "buildVersion": "40",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "moeru-ai/airi",
+      "githubAsset": [
+        "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2_.40.-ios.ipa",
+        180299482,
+        "sha256:28a0935c7e3686714c4b107c5ef537b5bdb44f7a92264ccb7e4f2045c233a6c8",
+        "2026-12-15T09:36:49Z"
       ]
     },
     {
@@ -339,32 +365,6 @@
         ],
         "privacy": {}
       }
-    },
-    {
-      "name": "AIRI",
-      "bundleIdentifier": "ai.moeru.airi-pocket",
-      "developerName": "moeru-ai",
-      "localizedDescription": "## v0.16.1 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat\r\n\r\n- When you send a message, your text now flies from the input box into its bubble. A streamed reply grows smoothly instead of several lines at a time, and a card at the end of a reply opens the same way.\r\n- Tabs, pages, and folds now keep long content in one reply card. Suggestion buttons and a fill-in sentence on a card let you answer with one tap. A character can also ask you several questions at once, with answers to pick. A new setting controls how often replies use cards.\r\n- A character now asks you on an approval card before it shares a memory with every character, changes a shared memory, or saves a recipe. The reply goes on as soon as you decide.\r\n- A chat error now says in plain words what went wrong, for example that the service is unreachable. A button takes you to the next step, and Details shows the original error text.\r\n- Synced images now show a soft preview while the original downloads.\r\n\r\n#### Characters and memory\r\n\r\n- Deleting a character now moves it to a recycle bin on your device for 7 days, together with its chats and memories. A restore brings all of it back, also on a device without an account.\r\n- You can now edit or delete your first character like any other character. AIRI also works when you have no characters at all.\r\n- Settings > Memory now holds the long-term memory switch, your memories, and your recipes in one place. Each memory shows when it was saved.\r\n- One sync switch, \"Characters and chats\", now covers a character, its chats, and its Live2D and VRM models. Providers keep their own switch.\r\n\r\n#### Desktop\r\n\r\n- You can now move the floating chat by its top bars and islands, as you move a native window by its title bar.\r\n- The classic chat window can collapse its conversation list.\r\n- While an update downloads, the About window shows the downloaded and total size. You can stop the download, or switch the update channel in the middle of it.\r\n- When chat has no desktop tools, the tools menu now says why. Most often, the bundled Terminal is off in the MCP settings. The MCP card on the modules page also lights up while MCP servers run.\r\n\r\n#### Web and mobile\r\n\r\n- On wide screens, the chat panel is wider, and you can drag its edge to resize it. The character rail sits right beside the panel, and your character stays centered in the space that is left.\r\n- The web app has a new update prompt. It shows the download progress and works well on phones.\r\n- Dialogs, the character rail, and the chat toolbar now share one lighter look.\r\n\r\n#### AIRI Cloud\r\n\r\n- Daily check-in: your first chat with the official provider each day (UTC) earns Flux. A notice above the input shows your streak. The check-in calendar opens from the account menu, the mobile menu, and the Controls Island menu.\r\n- You can now pick from the official speech recognition models that the service offers.\r\n- Speech prices now show in your language.\r\n- A request to AIRI services that gets no answer now ends with an error, so the app never waits forever.\r\n- AIRI now sends product analytics only to PostHog. The data collection switch in settings turns it off.\r\n\r\n#### Providers\r\n\r\n- OpenRouter speech models now work for text-to-speech, each with its own voices.\r\n\r\n### Bug fixes\r\n\r\n- On desktop, the main window sometimes stayed on \"Loading...\" forever when the active character used a model that this device cannot get. It now asks you to pick a model, and updates no longer roll back for these users.\r\n- After Computer Use took a screenshot, the next message to the official provider often failed with a \"request too large\" error. AIRI now shrinks large images in the request before it sends it. Your saved chat keeps the original images.\r\n- On Linux Wayland, Computer Use now waits while you pick a screen in the screen-sharing dialog.\r\n- Live2D models with an off-center canvas no longer draw partly outside the stage, and a switch of idle motions restores the pose.\r\n- The floating chat stuttered",
-      "iconURL": "https://github.com/moeru-ai.png",
-      "versions": [
-        {
-          "version": "0.16.1",
-          "date": "2026-12-12T00:06:49Z",
-          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.1/AIRI-0.16.1_.39.-ios.ipa",
-          "size": 178392102,
-          "localizedDescription": "## v0.16.1 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat\r\n\r\n- When you send a message, your text now flies from the input box into its bubble. A streamed reply grows smoothly instead of several lines at a time, and a card at the end of a reply opens the same way.\r\n- Tabs, pages, and folds now keep long content in one reply card. Suggestion buttons and a fill-in sentence on a card let you answer with one tap. A character can also ask you several questions at once, with answers to pick. A new setting controls how often replies use cards.\r\n- A character now asks you on an approval card before it shares a memory with every character, changes a shared memory, or saves a recipe. The reply goes on as soon as you decide.\r\n- A chat error now says in plain words what went wrong, for example that the service is unreachable. A button takes you to the next step, and Details shows the original error text.\r\n- Synced images now show a soft preview while the original downloads.\r\n\r\n#### Characters and memory\r\n\r\n- Deleting a character now moves it to a recycle bin on your device for 7 days, together with its chats and memories. A restore brings all of it back, also on a device without an account.\r\n- You can now edit or delete your first character like any other character. AIRI also works when you have no characters at all.\r\n- Settings > Memory now holds the long-term memory switch, your memories, and your recipes in one place. Each memory shows when it was saved.\r\n- One sync switch, \"Characters and chats\", now covers a character, its chats, and its Live2D and VRM models. Providers keep their own switch.\r\n\r\n#### Desktop\r\n\r\n- You can now move the floating chat by its top bars and islands, as you move a native window by its title bar.\r\n- The classic chat window can collapse its conversation list.\r\n- While an update downloads, the About window shows the downloaded and total size. You can stop the download, or switch the update channel in the middle of it.\r\n- When chat has no desktop tools, the tools menu now says why. Most often, the bundled Terminal is off in the MCP settings. The MCP card on the modules page also lights up while MCP servers run.\r\n\r\n#### Web and mobile\r\n\r\n- On wide screens, the chat panel is wider, and you can drag its edge to resize it. The character rail sits right beside the panel, and your character stays centered in the space that is left.\r\n- The web app has a new update prompt. It shows the download progress and works well on phones.\r\n- Dialogs, the character rail, and the chat toolbar now share one lighter look.\r\n\r\n#### AIRI Cloud\r\n\r\n- Daily check-in: your first chat with the official provider each day (UTC) earns Flux. A notice above the input shows your streak. The check-in calendar opens from the account menu, the mobile menu, and the Controls Island menu.\r\n- You can now pick from the official speech recognition models that the service offers.\r\n- Speech prices now show in your language.\r\n- A request to AIRI services that gets no answer now ends with an error, so the app never waits forever.\r\n- AIRI now sends product analytics only to PostHog. The data collection switch in settings turns it off.\r\n\r\n#### Providers\r\n\r\n- OpenRouter speech models now work for text-to-speech, each with its own voices.\r\n\r\n### Bug fixes\r\n\r\n- On desktop, the main window sometimes stayed on \"Loading...\" forever when the active character used a model that this device cannot get. It now asks you to pick a model, and updates no longer roll back for these users.\r\n- After Computer Use took a screenshot, the next message to the official provider often failed with a \"request too large\" error. AIRI now shrinks large images in the request before it sends it. Your saved chat keeps the original images.\r\n- On Linux Wayland, Computer Use now waits while you pick a screen in the screen-sharing dialog.\r\n- Live2D models with an off-center canvas no longer draw partly outside the stage, and a switch of idle motions restores the pose.\r\n- The floating chat stuttered",
-          "isPrerelease": false,
-          "buildVersion": "39",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "moeru-ai/airi",
-      "githubAsset": [
-        "https://github.com/moeru-ai/airi/releases/download/v0.16.1/AIRI-0.16.1_.39.-ios.ipa",
-        178392102,
-        "sha256:3e4638df7f21786840aa51c438f74348caa4ec3eee29a6e51dce011aeec26f28",
-        "2026-12-12T00:19:53Z"
-      ]
     },
     {
       "name": "iFly",
