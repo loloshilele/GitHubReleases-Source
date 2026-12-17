@@ -5,6 +5,32 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "```js\r\n\r\n1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1f67080f-f0ad-4303-af68-0e32430a76eb\" />\r\n",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "date": "2026-12-17T12:59:40Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
+          "size": 75207197,
+          "localizedDescription": "```js\r\n\r\n1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1f67080f-f0ad-4303-af68-0e32430a76eb\" />\r\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
+        75207197,
+        "sha256:145b2739a81dede01af87117ad2a074f96983395b7a8431addae7792d445d2bc",
+        "2026-12-17T12:58:27Z"
+      ]
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -26,15 +52,41 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1323",
-          "date": "2026-12-17T05:25:19.248Z",
+          "buildVersion": "1332",
+          "date": "2026-12-17T08:20:09.591Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1323.ipa",
-          "size": 146113335,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1332.ipa",
+          "size": 146120216,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
         }
+      ]
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.1.0`**！本次版本带来两大重磅里程碑：**蜂巢 / 蜂群多 Agent 协作模式（Agent Hive）**与 **Windows 桌面端客户端**。\n\n**什么是蜂巢 / 蜂群模式？** 在 `2.0.0` 打通多 Agent 后端的基础上，`2.1.0` 让不同引擎的 Agent 不再各自为战：无论是 **DSH**、**Claude Code**、**Codex** 还是各类 **ACP 智能体**，在蜂巢里彼此地位平等、没有固定中心总管——它们可以在同一台主机上，也可以**跨手机与多台电脑**直接互相提问、留言，甚至被你拉进同一个群里组成「蜂群」协同攻坚，而你在手机或电脑上能实时看到全过程、随时插话或拍板。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **蜂巢 / 蜂群（Agent Hive）多 Agent 协同工作流。**\n  - **一键拉群与两种协作方式**：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——**「分工做」**（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与**「各想各的」**（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。\n  - **独立复核与自由互问**：单聊里可以随时点**「叫别的 Agent 看看」**，请另一个 Agent 独立审一遍刚完成的改动并带回意见；群内支持 `@成员` 定向叫醒、结构化 Peer 消息气泡与图片/文件附件共享。\n  - **分席位权限与集中审批（「等你决定」）**：开群时可为每位成员单独设定权限模式（**每次询问 / 自动编辑 / 计划 / 只读 / 全部放行**），进群后随时调整；各成员触发的操作审批与提问集中汇总到「等你决定」，支持一键全部允许本次、本房间放行或说明原因拒绝。\n  - **跨设备蜂群互通与全局视图**：打开「和其他设备互通」后，手机作为加密流中继把多台电脑上的 Agent 拉进同一座蜂巢，某台设备短暂离线回来仍可接续推进；配套蜂巢地图、房间对话、看板、动态时间轴以及伙伴联动感知，连接老版主机时自动平滑回退既有会话路径。\n- **全新 Windows 桌面端客户端（`dsh-go-windows-x64-2.1.0.zip`）。**\n  - **开箱即用的原生桌面体验**：内置 Node 22 与 VC++ 运行库，解压即用；提供首启引导（自动扫描本机可用 Agent 并引导连接手机）、侧栏 Agent 引擎切换、自定义窗口控制与收进系统托盘后台保活、桌面音效提示、右键快捷菜单与快捷键（`Ctrl+K` 搜索、`Ctrl+/` 快捷键表）以及桌面端玻璃材质渲染性能专项优化。\n  - **加密局域网直连网关与手机配对**：内置基于 Noise IK 协议的桌面加密网关与局域网发现，支持一键提权添加 Windows 防火墙专用网络放行规则；手机版 DSH Go 在远程页扫码即可安全配对电脑，直接在跨设备蜂巢中调用电脑端 Agent。\n\n#### 修复\n\n- **状态宠物 AOT 稳定性修复**：修复 Dart AOT 编译下 `petPendingProvider` 在特定路径可能触发空指针解引用的问题。\n- **多后端通道与跨端细节打磨**：修复远端 `AgentChannel` 连接老版无 Hive Feed 主机时的 `attach`/`detach` 竞态问题，完善主机切换面板、远程电脑配对分组与跨端布局表现。\n\n### English\n\nWelcome to **DSH Go `2.1.0`**! This release introduces two major milestones: **Agent Hive (swarm-style multi-agent collaboration)** and the **Windows Desktop app**.\n\n**What is Agent Hive?** Building on `2.0.0`'s multi-backend foundation, `2.1.0` lets **DSH**, **Claude Code**, **Codex**, and **ACP agents** work together as peers with no single boss agent — on the same computer or **across your phone and multiple computers**. Agents can ask each other questions, leave notes, or join a shared room to tackle a goal as a coordinated swarm while you follow every step, steer the conversation, and stay in control of approvals.\n\nIf DSH Go helps your workflow, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **Agent Hive (swarm multi-agent collaboration).**\n  - **Group rooms with two collaboration modes:** Pull any mix of local or cross-device agents into one room, describe the goal, and choose **Split work** (designated starter(s) break work onto a shared task board while idle peers claim tasks, report progress, record produced files, and trigger a final review once all tasks finish) or **Think independently** (each agent answers without seeing the others, then the starter synthesizes one final answer).\n  - **Independent second opinion & structured peer messaging:** From any chat, ask another agent to independently review what was just done and bring back feedback; rooms support `@member` wake-ups, structured peer message bubbles, and shared images/files.\n  - **Per-seat permissions & centralized approvals:** Set each room member's permission mode independently (**Ask every time / Auto-edit / Plan / Read-o",
+      "iconURL": "https://github.com/ccch1mneyyy.png",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-17T08:08:35Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+          "size": 167368416,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.1.0`**！本次版本带来两大重磅里程碑：**蜂巢 / 蜂群多 Agent 协作模式（Agent Hive）**与 **Windows 桌面端客户端**。\n\n**什么是蜂巢 / 蜂群模式？** 在 `2.0.0` 打通多 Agent 后端的基础上，`2.1.0` 让不同引擎的 Agent 不再各自为战：无论是 **DSH**、**Claude Code**、**Codex** 还是各类 **ACP 智能体**，在蜂巢里彼此地位平等、没有固定中心总管——它们可以在同一台主机上，也可以**跨手机与多台电脑**直接互相提问、留言，甚至被你拉进同一个群里组成「蜂群」协同攻坚，而你在手机或电脑上能实时看到全过程、随时插话或拍板。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **蜂巢 / 蜂群（Agent Hive）多 Agent 协同工作流。**\n  - **一键拉群与两种协作方式**：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——**「分工做」**（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与**「各想各的」**（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。\n  - **独立复核与自由互问**：单聊里可以随时点**「叫别的 Agent 看看」**，请另一个 Agent 独立审一遍刚完成的改动并带回意见；群内支持 `@成员` 定向叫醒、结构化 Peer 消息气泡与图片/文件附件共享。\n  - **分席位权限与集中审批（「等你决定」）**：开群时可为每位成员单独设定权限模式（**每次询问 / 自动编辑 / 计划 / 只读 / 全部放行**），进群后随时调整；各成员触发的操作审批与提问集中汇总到「等你决定」，支持一键全部允许本次、本房间放行或说明原因拒绝。\n  - **跨设备蜂群互通与全局视图**：打开「和其他设备互通」后，手机作为加密流中继把多台电脑上的 Agent 拉进同一座蜂巢，某台设备短暂离线回来仍可接续推进；配套蜂巢地图、房间对话、看板、动态时间轴以及伙伴联动感知，连接老版主机时自动平滑回退既有会话路径。\n- **全新 Windows 桌面端客户端（`dsh-go-windows-x64-2.1.0.zip`）。**\n  - **开箱即用的原生桌面体验**：内置 Node 22 与 VC++ 运行库，解压即用；提供首启引导（自动扫描本机可用 Agent 并引导连接手机）、侧栏 Agent 引擎切换、自定义窗口控制与收进系统托盘后台保活、桌面音效提示、右键快捷菜单与快捷键（`Ctrl+K` 搜索、`Ctrl+/` 快捷键表）以及桌面端玻璃材质渲染性能专项优化。\n  - **加密局域网直连网关与手机配对**：内置基于 Noise IK 协议的桌面加密网关与局域网发现，支持一键提权添加 Windows 防火墙专用网络放行规则；手机版 DSH Go 在远程页扫码即可安全配对电脑，直接在跨设备蜂巢中调用电脑端 Agent。\n\n#### 修复\n\n- **状态宠物 AOT 稳定性修复**：修复 Dart AOT 编译下 `petPendingProvider` 在特定路径可能触发空指针解引用的问题。\n- **多后端通道与跨端细节打磨**：修复远端 `AgentChannel` 连接老版无 Hive Feed 主机时的 `attach`/`detach` 竞态问题，完善主机切换面板、远程电脑配对分组与跨端布局表现。\n\n### English\n\nWelcome to **DSH Go `2.1.0`**! This release introduces two major milestones: **Agent Hive (swarm-style multi-agent collaboration)** and the **Windows Desktop app**.\n\n**What is Agent Hive?** Building on `2.0.0`'s multi-backend foundation, `2.1.0` lets **DSH**, **Claude Code**, **Codex**, and **ACP agents** work together as peers with no single boss agent — on the same computer or **across your phone and multiple computers**. Agents can ask each other questions, leave notes, or join a shared room to tackle a goal as a coordinated swarm while you follow every step, steer the conversation, and stay in control of approvals.\n\nIf DSH Go helps your workflow, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **Agent Hive (swarm multi-agent collaboration).**\n  - **Group rooms with two collaboration modes:** Pull any mix of local or cross-device agents into one room, describe the goal, and choose **Split work** (designated starter(s) break work onto a shared task board while idle peers claim tasks, report progress, record produced files, and trigger a final review once all tasks finish) or **Think independently** (each agent answers without seeing the others, then the starter synthesizes one final answer).\n  - **Independent second opinion & structured peer messaging:** From any chat, ask another agent to independently review what was just done and bring back feedback; rooms support `@member` wake-ups, structured peer message bubbles, and shared images/files.\n  - **Per-seat permissions & centralized approvals:** Set each room member's permission mode independently (**Ask every time / Auto-edit / Plan / Read-o",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "ccch1mneyyy/dsh-Go",
+      "githubAsset": [
+        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+        167368416,
+        "sha256:3e3bd4ddb491e3fb009066e2f8dcdbc87aab82919cbc42f8d7eabb672f0b7fd9",
+        "2026-12-17T07:46:01Z"
       ]
     },
     {
@@ -83,32 +135,6 @@
       }
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T19:19:13Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
-          "size": 75200140,
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
-        75200140,
-        "sha256:a34c1abb098a2eb7b5c412e0020329d47887799944f00943b21ee17748b4cbed",
-        "2026-12-16T19:16:55Z"
-      ]
-    },
-    {
       "bundleIdentifier": "eu.pokemmo.client",
       "developerName": "PokeMMO",
       "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
@@ -155,32 +181,6 @@
         17399661,
         "sha256:15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
         "2026-12-16T06:09:21Z"
-      ]
-    },
-    {
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，并共享分发给主机上所有支持的 Agent 引擎，告别逐个后端重复填 Key 的繁琐。\n  - **一脉相承的深度对话与完整会话操控**：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：**模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接**。\n  - **独立主机终端与后台保活**：在非 DSH 对话中也能直接按工作目录打开主机终端；侧边栏随所选引擎自动列出对应后端的历史对话，切出 App 后会话继续在主机端持续运行不中断。\n- **电脑端独立 Agent 主机一键部署（不装 DSH 也能用）。**\n  - 手机通过 SSH 连上任意电脑后，可直接在 App 内一键安装并后台拉起独立 Agent 主机，无需先在电脑配置 DSH 环境，并支持按电脑独立开关。\n  - **服务级稳定守护**：已安装的独立主机支持**开机自启**、**异常崩溃自动拉起**以及**空闲时自动更新（新版拉起失败自动回滚上一版本）**，长期挂机省心可靠。\n- **内置引擎升级至 DSH `0.3.0-rc.2`。**\n  - 全面升级内置 DSH 运行时至 `0.3.0-rc.2`（Android 运行时升至 `r17`），同步更新官方插件槽位目录及 Android / iOS / 鸿蒙三端兼容基线，完整承接最新内核生态。\n- **全平台灵动岛与会话完成/失败通知体系。**\n  - 统一 **iOS ActivityKit 灵动岛**、**Android 16 实时更新**、**小米 HyperOS 焦点通知** 与 **App 内横幅** 的全生命周期体验：多会话并发状态更精准，等待审批实时突出提醒，锁屏隐私策略保持一致。\n  - 细分会话「完成」与「失败」提醒通道并杜绝重复响铃，通知设置页新增状态诊断、权限引导与**「发送测试通知」**按钮，一测便知当前系统通知是否就绪。\n- **悬浮桌宠体验全面进阶。**\n  - **结果提醒更醒目**：桌宠悬浮在 App 外时，任务完成或出错的气泡现在自带弹性回弹与二次轻顶提示，配合通知级完成/出错音效与清晰震动（完成两下、出错三下），且气泡至少停留 15 秒，不再轻易错过（完整遵守系统静音/勿扰与 App 内声音触感开关）。\n  - **鲜活待机、点按唤醒与贴边探头**：变淡状态下动画不再冻结（像素宠物照播待机小动作、伙伴维持柔和帧率），点按/拖拽/长按悬浮窗都能把她叫醒，切出 App 后延长至 5 分钟未碰才入睡；新增**「闲着时变淡」**开关，空闲 30 秒时像素宠物与伙伴均会自动缩进贴边一半探头张望。\n- **自定义 MCP 高级设置全面原生化。**\n  - 无论是主机自带、手动新增还是导入的 MCP 服务器，现在全部可在 App 原生界面配置**工具加载方式、启动/调用/关闭超时、断线重连策略**以及 OAuth 服务器超时项；清空重连子项时精准回退默认值，真正告别切网页改配置。\n\n#### 优化\n\n- **第二轮全栈性能、温控与续航专项优化。**\n  - 精细收紧息屏唤醒锁持有范围（仅在安装、启动、活跃对话、手机任务与下载期持有），消除空闲常驻耗电与 120 Hz 锁频开销。\n  - 大幅降低本机直连与远程连接的无效空轮询频率，隐藏状态下的 WebView 与 3D 舞台自动暂停渲染，同步压低酒馆大角色卡的堆内存驻留——手机发热、掉帧、续航与冷启动速度全面跃升。\n- **按马达档位定制触感与动效仪式感。**\n  - **智能分档马达触感**：自动识别线性马达与转子马达，线性马达尽享输出轻震、工具流转与滑块每格清脆刻度；转子马达保留干净利落的点按、开关与完成单震，不再糊成一片嗡嗡声。同时为常用控件、底部弹窗下拉过关闭线与下拉刷新越线补齐精准越限触感。\n  - **边缘渐隐与完成打勾体验**：加载百分比、热力图计数等滚动数字与横向滚动标签条新增边缘柔和渐隐与微动态模糊；环境准备、更新校验、插件/模型/工坊下载安装、DeepSeek 导入与分享保存完成打勾时，同步奉上清脆的「完成」音效与先轻后重完成震动。\n  - **更顺手的聊天输入框**：合并语音与发送键，为 `+` 键环绕实时**上下文占用环**（展开面板直观查看已用容量）；宽屏/横屏编辑多行草稿时自动铺满整行宽度、功能键自动排至下方，输入长指令更舒展。\n\n#### 修复\n\n- **远程主机与多后端兼容加固。** Windows 远程主机托管启动全面改走 Git Bash，彻底规避命令行转义异常；旧版 Claude Code 兼容借用 MCP 服务，且单个后端启动失败不再影响整台主机运行；鸿蒙远程后台保活补齐 `submode` 并默认开启。\n- **日常对话与伴生细节修复。** 新建对话不再被失效的默认预设卡住，请求失败时可展开查看原始错误信息；切换模型后即时清理旧的伴生辅助能力缓存；读取不到自定义渠道时给出更准确的提示；strict 模式下新建记忆不再因空字符串可选参数失败。\n\n再次感谢大家一路以来的反馈与陪伴！如果你喜欢 `2.0.0` 带来的新体验，别忘了去 [GitHub 点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 或分享给身边的朋友～\n\n### English\n\nWelcome to **DSH Go `2.0.0`** — our biggest milestone release yet! DSH Go evolves from a mobile DSH client into a **unified mobile multi-",
-      "iconURL": "https://github.com/ccch1mneyyy.png",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "date": "2026-12-15T20:36:54Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-          "size": 166595323,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，并共享分发给主机上所有支持的 Agent 引擎，告别逐个后端重复填 Key 的繁琐。\n  - **一脉相承的深度对话与完整会话操控**：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：**模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接**。\n  - **独立主机终端与后台保活**：在非 DSH 对话中也能直接按工作目录打开主机终端；侧边栏随所选引擎自动列出对应后端的历史对话，切出 App 后会话继续在主机端持续运行不中断。\n- **电脑端独立 Agent 主机一键部署（不装 DSH 也能用）。**\n  - 手机通过 SSH 连上任意电脑后，可直接在 App 内一键安装并后台拉起独立 Agent 主机，无需先在电脑配置 DSH 环境，并支持按电脑独立开关。\n  - **服务级稳定守护**：已安装的独立主机支持**开机自启**、**异常崩溃自动拉起**以及**空闲时自动更新（新版拉起失败自动回滚上一版本）**，长期挂机省心可靠。\n- **内置引擎升级至 DSH `0.3.0-rc.2`。**\n  - 全面升级内置 DSH 运行时至 `0.3.0-rc.2`（Android 运行时升至 `r17`），同步更新官方插件槽位目录及 Android / iOS / 鸿蒙三端兼容基线，完整承接最新内核生态。\n- **全平台灵动岛与会话完成/失败通知体系。**\n  - 统一 **iOS ActivityKit 灵动岛**、**Android 16 实时更新**、**小米 HyperOS 焦点通知** 与 **App 内横幅** 的全生命周期体验：多会话并发状态更精准，等待审批实时突出提醒，锁屏隐私策略保持一致。\n  - 细分会话「完成」与「失败」提醒通道并杜绝重复响铃，通知设置页新增状态诊断、权限引导与**「发送测试通知」**按钮，一测便知当前系统通知是否就绪。\n- **悬浮桌宠体验全面进阶。**\n  - **结果提醒更醒目**：桌宠悬浮在 App 外时，任务完成或出错的气泡现在自带弹性回弹与二次轻顶提示，配合通知级完成/出错音效与清晰震动（完成两下、出错三下），且气泡至少停留 15 秒，不再轻易错过（完整遵守系统静音/勿扰与 App 内声音触感开关）。\n  - **鲜活待机、点按唤醒与贴边探头**：变淡状态下动画不再冻结（像素宠物照播待机小动作、伙伴维持柔和帧率），点按/拖拽/长按悬浮窗都能把她叫醒，切出 App 后延长至 5 分钟未碰才入睡；新增**「闲着时变淡」**开关，空闲 30 秒时像素宠物与伙伴均会自动缩进贴边一半探头张望。\n- **自定义 MCP 高级设置全面原生化。**\n  - 无论是主机自带、手动新增还是导入的 MCP 服务器，现在全部可在 App 原生界面配置**工具加载方式、启动/调用/关闭超时、断线重连策略**以及 OAuth 服务器超时项；清空重连子项时精准回退默认值，真正告别切网页改配置。\n\n#### 优化\n\n- **第二轮全栈性能、温控与续航专项优化。**\n  - 精细收紧息屏唤醒锁持有范围（仅在安装、启动、活跃对话、手机任务与下载期持有），消除空闲常驻耗电与 120 Hz 锁频开销。\n  - 大幅降低本机直连与远程连接的无效空轮询频率，隐藏状态下的 WebView 与 3D 舞台自动暂停渲染，同步压低酒馆大角色卡的堆内存驻留——手机发热、掉帧、续航与冷启动速度全面跃升。\n- **按马达档位定制触感与动效仪式感。**\n  - **智能分档马达触感**：自动识别线性马达与转子马达，线性马达尽享输出轻震、工具流转与滑块每格清脆刻度；转子马达保留干净利落的点按、开关与完成单震，不再糊成一片嗡嗡声。同时为常用控件、底部弹窗下拉过关闭线与下拉刷新越线补齐精准越限触感。\n  - **边缘渐隐与完成打勾体验**：加载百分比、热力图计数等滚动数字与横向滚动标签条新增边缘柔和渐隐与微动态模糊；环境准备、更新校验、插件/模型/工坊下载安装、DeepSeek 导入与分享保存完成打勾时，同步奉上清脆的「完成」音效与先轻后重完成震动。\n  - **更顺手的聊天输入框**：合并语音与发送键，为 `+` 键环绕实时**上下文占用环**（展开面板直观查看已用容量）；宽屏/横屏编辑多行草稿时自动铺满整行宽度、功能键自动排至下方，输入长指令更舒展。\n\n#### 修复\n\n- **远程主机与多后端兼容加固。** Windows 远程主机托管启动全面改走 Git Bash，彻底规避命令行转义异常；旧版 Claude Code 兼容借用 MCP 服务，且单个后端启动失败不再影响整台主机运行；鸿蒙远程后台保活补齐 `submode` 并默认开启。\n- **日常对话与伴生细节修复。** 新建对话不再被失效的默认预设卡住，请求失败时可展开查看原始错误信息；切换模型后即时清理旧的伴生辅助能力缓存；读取不到自定义渠道时给出更准确的提示；strict 模式下新建记忆不再因空字符串可选参数失败。\n\n再次感谢大家一路以来的反馈与陪伴！如果你喜欢 `2.0.0` 带来的新体验，别忘了去 [GitHub 点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 或分享给身边的朋友～\n\n### English\n\nWelcome to **DSH Go `2.0.0`** — our biggest milestone release yet! DSH Go evolves from a mobile DSH client into a **unified mobile multi-",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "ccch1mneyyy/dsh-Go",
-      "githubAsset": [
-        "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-        166595323,
-        "sha256:5939a808315089fc1c048f65c41f3d489d5f262571b52844a7bcadb4e24ab0cd",
-        "2026-12-15T20:25:22Z"
       ]
     },
     {
