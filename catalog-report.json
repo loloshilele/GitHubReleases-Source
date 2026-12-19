@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:20:41.572315+00:00",
+  "generated_at": "2026-12-19T19:53:47.825463+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -137,7 +137,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 71,
-      "eligible_releases": 23,
+      "eligible_releases": 22,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 282,
-      "eligible_releases": 280,
+      "releases_scanned": 283,
+      "eligible_releases": 281,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-19T14:20:41.572315+00:00",
+    "last_complete_scan_at": "2026-12-19T19:53:47.825463+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/50498126460"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/50532341400"
 }
