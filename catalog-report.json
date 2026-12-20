@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:18:31.012031+00:00",
+  "generated_at": "2026-12-20T14:40:02.637912+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -178,15 +178,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 50,
-      "eligible_releases": 36,
+      "releases_scanned": 52,
+      "eligible_releases": 37,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "2.1.2"
+          "version": "2.2.0"
         }
       ],
       "retained_apps": 0
@@ -561,8 +561,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 41,
-      "eligible_releases": 9,
+      "releases_scanned": 42,
+      "eligible_releases": 10,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-20T05:18:31.012031+00:00",
+    "last_complete_scan_at": "2026-12-20T14:40:02.637912+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/50585153714"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/50638648129"
 }
