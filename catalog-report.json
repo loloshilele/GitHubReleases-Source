@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:41:57.280033+00:00",
+  "generated_at": "2026-12-21T05:54:04.939207+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "url": "https://provenance-emu.com/apps.json",
-      "accepted": 2
+      "accepted": 3
     },
     {
       "url": "https://neoarz.github.io/Countdown-App/Countdown.json",
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -300,15 +300,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 101,
-      "eligible_releases": 77,
+      "releases_scanned": 102,
+      "eligible_releases": 78,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.2.6"
+          "version": "3.2.7"
         },
         {
           "name": "APP",
@@ -1002,7 +1002,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 337,
-      "eligible_releases": 166,
+      "eligible_releases": 165,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-20T23:41:57.280033+00:00",
+    "last_complete_scan_at": "2026-12-21T05:54:04.939207+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/50696093265"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/50738643979"
 }
