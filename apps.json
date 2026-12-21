@@ -5,6 +5,32 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
+      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-21T12:39:03Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
+          "isPrerelease": false,
+          "buildVersion": "20501",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "Predidit/Kazumi",
+      "githubAsset": [
+        "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+        31561544,
+        "sha256:560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
+        "2026-12-21T12:38:57Z"
+      ]
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -119,12 +145,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11732",
-          "marketingVersion": "3.4.0-alpha.20261221.34231fb",
+          "buildVersion": "11745",
+          "marketingVersion": "3.4.0-alpha.20261221.d02ea3d",
           "date": "2026-12-21",
-          "localizedDescription": "Alpha build 34231fb · 2026-12-21\n\nChanges in this build:\n• fix: include Catalyst-only cores in generated license manifests (#4084)\n• fix: restore iCube nightlies in the combined sideload source (#4091)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build d02ea3d · 2026-12-21\n\nChanges in this build:\n• chore(changelog): absorb 1 fragment(s)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 826874361,
+          "size": 826952675,
           "minOSVersion": "17.0"
         }
       ],
@@ -380,32 +406,6 @@
         1274099672,
         "sha256:d0dfe93f82909da7b3f108f9f07d0291e7c38641b8fa7be595ee626ca5663b0e",
         "2026-12-15T00:10:01Z"
-      ]
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "localizedDescription": "- 现在追番页优先显示个人评分 (#2928) (@mority398)\r\n- 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\r\n- 新增 brotli 与 zstd 压缩流支持 (@Predidit)\r\n- 修复 Linux 平台的托盘功能 (@Predidit)\r\n- 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\r\n- 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\r\n- 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)",
-      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-13T11:51:25Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "localizedDescription": "- 现在追番页优先显示个人评分 (#2928) (@mority398)\r\n- 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\r\n- 新增 brotli 与 zstd 压缩流支持 (@Predidit)\r\n- 修复 Linux 平台的托盘功能 (@Predidit)\r\n- 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\r\n- 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\r\n- 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)",
-          "isPrerelease": false,
-          "buildVersion": "20500",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "Predidit/Kazumi",
-      "githubAsset": [
-        "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-        30666036,
-        "sha256:4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255",
-        "2026-12-13T11:51:23Z"
       ]
     },
     {

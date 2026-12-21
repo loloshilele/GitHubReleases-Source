@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:54:04.939207+00:00",
+  "generated_at": "2026-12-21T16:20:23.196339+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -102,15 +102,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 147,
-      "eligible_releases": 53,
+      "releases_scanned": 148,
+      "eligible_releases": 54,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Kazumi",
           "bundleIdentifier": "com.example.kazumi",
-          "version": "2.5.0"
+          "version": "2.5.1"
         }
       ],
       "retained_apps": 0
@@ -150,8 +150,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 18,
-      "eligible_releases": 18,
+      "releases_scanned": 19,
+      "eligible_releases": 19,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -178,7 +178,7 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 52,
+      "releases_scanned": 53,
       "eligible_releases": 37,
       "status": "included",
       "attempts": 1,
@@ -691,8 +691,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 208,
-      "eligible_releases": 182,
+      "releases_scanned": 211,
+      "eligible_releases": 183,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -922,7 +922,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 100,
-      "eligible_releases": 43,
+      "eligible_releases": 42,
       "status": "included",
       "attempts": 1,
       "published_apps": [
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 337,
-      "eligible_releases": 165,
+      "releases_scanned": 339,
+      "eligible_releases": 166,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-21T05:54:04.939207+00:00",
+    "last_complete_scan_at": "2026-12-21T16:20:23.196339+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/50738643979"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/50844545919"
 }
