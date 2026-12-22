@@ -5,6 +5,83 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1560",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-21T23:36:48Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1560.ipa",
+          "size": 146540117,
+          "localizedDescription": "iCube nightly #1560 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1551",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-21T04:13:22Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1551/Non-Jailbroken.ipa",
+          "size": 146460189,
+          "localizedDescription": "iCube nightly #1551 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1550",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-21T03:45:49Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1550/Non-Jailbroken.ipa",
+          "size": 146450952,
+          "localizedDescription": "iCube nightly #1550 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1549",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-21T03:18:31Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1549/Non-Jailbroken.ipa",
+          "size": 146450977,
+          "localizedDescription": "iCube nightly #1549 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1545",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-21T02:50:06Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1545/Non-Jailbroken.ipa",
+          "size": 146452015,
+          "localizedDescription": "iCube nightly #1545 · unsigned iOS build"
+        }
+      ]
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -54,83 +131,6 @@
         31561544,
         "sha256:560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
         "2026-12-21T12:38:57Z"
-      ]
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1551",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T04:13:22Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1551.ipa",
-          "size": 146460189,
-          "localizedDescription": "iCube nightly #1551 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1550",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T03:45:49Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1550/Non-Jailbroken.ipa",
-          "size": 146450952,
-          "localizedDescription": "iCube nightly #1550 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1549",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T03:18:31Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1549/Non-Jailbroken.ipa",
-          "size": 146450977,
-          "localizedDescription": "iCube nightly #1549 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1545",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T02:50:06Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1545/Non-Jailbroken.ipa",
-          "size": 146452015,
-          "localizedDescription": "iCube nightly #1545 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1541",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-20T20:26:01Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1541/Non-Jailbroken.ipa",
-          "size": 146452016,
-          "localizedDescription": "iCube nightly #1541 · unsigned iOS build"
-        }
       ]
     },
     {
