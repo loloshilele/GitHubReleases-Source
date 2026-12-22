@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:47:51.246249+00:00",
+  "generated_at": "2026-12-22T19:28:08.559349+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -178,15 +178,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 53,
-      "eligible_releases": 37,
+      "releases_scanned": 55,
+      "eligible_releases": 38,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "2.2.0"
+          "version": "2.3.0"
         }
       ],
       "retained_apps": 0
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 285,
-      "eligible_releases": 283,
+      "releases_scanned": 286,
+      "eligible_releases": 284,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -692,7 +692,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 211,
-      "eligible_releases": 183,
+      "eligible_releases": 185,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -922,7 +922,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 100,
-      "eligible_releases": 42,
+      "eligible_releases": 41,
       "status": "included",
       "attempts": 1,
       "published_apps": [
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 340,
-      "eligible_releases": 167,
+      "releases_scanned": 342,
+      "eligible_releases": 168,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-22T11:47:51.246249+00:00",
+    "last_complete_scan_at": "2026-12-22T19:28:08.559349+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51049447072"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51148983854"
 }
