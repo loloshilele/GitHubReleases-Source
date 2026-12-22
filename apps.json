@@ -5,6 +5,32 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-22T09:21:21Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "size": 70074513,
+          "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+        70074513,
+        "sha256:0f5143f8e3851acb8c3150dbfea957ace0531e30198ab297bc0a7571a36490e3",
+        "2026-12-22T09:19:29Z"
+      ]
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -26,12 +52,34 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1576",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-22T07:41:53Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1576.ipa",
+          "size": 146570543,
+          "localizedDescription": "iCube nightly #1576 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1570",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-22T03:13:22Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1570/Non-Jailbroken.ipa",
+          "size": 146540155,
+          "localizedDescription": "iCube nightly #1570 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1560",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-21T23:36:48Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1560.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1560/Non-Jailbroken.ipa",
           "size": 146540117,
           "localizedDescription": "iCube nightly #1560 · unsigned iOS build"
         },
@@ -56,81 +104,7 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1550/Non-Jailbroken.ipa",
           "size": 146450952,
           "localizedDescription": "iCube nightly #1550 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1549",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T03:18:31Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1549/Non-Jailbroken.ipa",
-          "size": 146450977,
-          "localizedDescription": "iCube nightly #1549 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1545",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T02:50:06Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1545/Non-Jailbroken.ipa",
-          "size": 146452015,
-          "localizedDescription": "iCube nightly #1545 · unsigned iOS build"
         }
-      ]
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.修改：修复已知问题\r\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\r\n1.2 一个导致崩溃问题的低级错误；\r\n1.3 清理几个“残留无用的语言字符串”；\r\n\r\n```",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.2.8",
-          "date": "2026-12-21T17:31:01Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-          "size": 70067686,
-          "localizedDescription": "```js\r\n\r\n1.修改：修复已知问题\r\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\r\n1.2 一个导致崩溃问题的低级错误；\r\n1.3 清理几个“残留无用的语言字符串”；\r\n\r\n```",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-        70067686,
-        "sha256:a7eb8f81541d040cc50712bf929a571a40329fdaff9a9d75f223cca7e9853811",
-        "2026-12-21T17:29:03Z"
-      ]
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
-      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
-      "versions": [
-        {
-          "version": "2.5.1",
-          "date": "2026-12-21T12:39:03Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-          "size": 31561544,
-          "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
-          "isPrerelease": false,
-          "buildVersion": "20501",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "Predidit/Kazumi",
-      "githubAsset": [
-        "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-        31561544,
-        "sha256:560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
-        "2026-12-21T12:38:57Z"
       ]
     },
     {
@@ -145,12 +119,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11745",
-          "marketingVersion": "3.4.0-alpha.20261221.d02ea3d",
-          "date": "2026-12-21",
-          "localizedDescription": "Alpha build d02ea3d · 2026-12-21\n\nChanges in this build:\n• chore(changelog): absorb 1 fragment(s)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11761",
+          "marketingVersion": "3.4.0-alpha.20261222.cbcdb13",
+          "date": "2026-12-22",
+          "localizedDescription": "Alpha build cbcdb13 · 2026-12-22\n\nChanges in this build:\n• [Agent] Fix controller-only skin alignment and DS stylus input (#4109)\n• feat: fix DSP resampling and add live AUv3 effects, mixer output and spatial audio (#4110)\n• [Agent] Fix Catalyst crash when displaying wheel pickers (#4107)\n• Share agent task rules and make the SwiftLint hook portable (#4108)\n• [Agent] Bundle patched Mupen64Plus-Next for iOS and tvOS (#4105)\n• fix: use the MacDesktopKit menu bar width cap (#4106)\n• fix: keep thin core serialization out of game startup (#4103)\n• fix: defer Realm sync when a background grant times out (#4102)\n• feat(input): Wii Remote tilt from the phone, automatic for tilt games\n• build(deps): align mtgto/unrar.swift to 0.6.0 (#4101)\n• test(PVUI): distinguish iCube CPU warnings from fatal crashes (#4100)\n• test: add regression test dropping paired-single Dolphin CPU reports (ICUBE-12K) (#4099)\n• test(pvui): add regression test for Dolphin CachedInterpreterIR CPU exception (ICUBE-16Z) (#4098)\n• test(PVUI): assert dropping Core Animation MetricKit CPU exception (ICUBE-171) (#4097)\n• test: cover artwork retry budget reservation and rollback (#4095)\n• feat: use original artwork and selectable icon styles in the Mac menu bar (#4092)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 826952675,
+          "size": 827131559,
           "minOSVersion": "17.0"
         }
       ],
@@ -177,6 +151,32 @@
           }
         ]
       }
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
+      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-21T12:39:03Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
+          "isPrerelease": false,
+          "buildVersion": "20501",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "Predidit/Kazumi",
+      "githubAsset": [
+        "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+        31561544,
+        "sha256:560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
+        "2026-12-21T12:38:57Z"
+      ]
     },
     {
       "name": "DSH Go",
