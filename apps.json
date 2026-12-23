@@ -5,6 +5,210 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1611",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-23T08:51:58Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1611.ipa",
+          "size": 146677708,
+          "localizedDescription": "iCube nightly #1611 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1609",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-23T07:39:46Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1609/Non-Jailbroken.ipa",
+          "size": 146677618,
+          "localizedDescription": "iCube nightly #1609 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1607",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-23T07:09:47Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1607/Non-Jailbroken.ipa",
+          "size": 146677510,
+          "localizedDescription": "iCube nightly #1607 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1601",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-23T06:29:44Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1601/Non-Jailbroken.ipa",
+          "size": 146665357,
+          "localizedDescription": "iCube nightly #1601 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1593",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-23T05:50:05Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1593/Non-Jailbroken.ipa",
+          "size": 146665217,
+          "localizedDescription": "iCube nightly #1593 · unsigned iOS build"
+        }
+      ]
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "FF6B35",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11774",
+          "marketingVersion": "3.4.0-alpha.20261223.5c8074e",
+          "date": "2026-12-23",
+          "localizedDescription": "Alpha build 5c8074e · 2026-12-23\n\nChanges in this build:\n• fix: keep iFly in the shared sideload feeds (#4125)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 827364817,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "com.apple.developer.icloud-services"
+          },
+          {
+            "name": "com.apple.developer.icloud-container-identifiers"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Used to discover and connect to local network game servers for netplay."
+          },
+          {
+            "name": "Camera",
+            "usageDescription": "Used to scan QR codes for importing game data."
+          }
+        ]
+      }
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#ff6900",
+      "category": "games",
+      "screenshots": [
+        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
+        "https://ifly-emu.com/screenshots/iphone/search.jpg",
+        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798018269",
+          "buildVersion": "1798018269",
+          "date": "2026-12-23",
+          "localizedDescription": "iFly 1.0.0 (build 1798018269) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798018269/iFly-1.0.0-1798018269.ipa",
+          "size": 111861017,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798014402",
+          "buildVersion": "1798014402",
+          "date": "2026-12-23",
+          "localizedDescription": "iFly 1.0.0 (build 1798014402) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798014402/iFly-1.0.0-1798014402.ipa",
+          "size": 111850438,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798010787",
+          "buildVersion": "1798010787",
+          "date": "2026-12-23",
+          "localizedDescription": "iFly 1.0.0 (build 1798010787) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798010787/iFly-1.0.0-1798010787.ipa",
+          "size": 111829312,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1797999928",
+          "buildVersion": "1797999928",
+          "date": "2026-12-23",
+          "localizedDescription": "iFly 1.0.0 (build 1797999928) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797999928/iFly-1.0.0-1797999928.ipa",
+          "size": 111827347,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1797942104",
+          "buildVersion": "1797942104",
+          "date": "2026-12-22",
+          "localizedDescription": "iFly 1.0.0 (build 1797942104) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797942104/iFly-1.0.0-1797942104.ipa",
+          "size": 111819901,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        }
+      ]
+    },
+    {
       "name": "DSH Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
@@ -55,128 +259,6 @@
         "sha256:0f5143f8e3851acb8c3150dbfea957ace0531e30198ab297bc0a7571a36490e3",
         "2026-12-22T09:19:29Z"
       ]
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1576",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-22T07:41:53Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1576.ipa",
-          "size": 146570543,
-          "localizedDescription": "iCube nightly #1576 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1570",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-22T03:13:22Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1570/Non-Jailbroken.ipa",
-          "size": 146540155,
-          "localizedDescription": "iCube nightly #1570 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1560",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T23:36:48Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1560/Non-Jailbroken.ipa",
-          "size": 146540117,
-          "localizedDescription": "iCube nightly #1560 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1551",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T04:13:22Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1551/Non-Jailbroken.ipa",
-          "size": 146460189,
-          "localizedDescription": "iCube nightly #1551 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1550",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-21T03:45:49Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1550/Non-Jailbroken.ipa",
-          "size": 146450952,
-          "localizedDescription": "iCube nightly #1550 · unsigned iOS build"
-        }
-      ]
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "FF6B35",
-      "screenshotURLs": [],
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11762",
-          "marketingVersion": "3.4.0-alpha.20261222.9db3cea",
-          "date": "2026-12-22",
-          "localizedDescription": "Alpha build 9db3cea · 2026-12-22\n\nChanges in this build:\n• [Agent] Offer 14 SkinKit pause themes and in-menu switching (#4115)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827126540,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "com.apple.security.application-groups"
-          },
-          {
-            "name": "com.apple.developer.icloud-services"
-          },
-          {
-            "name": "com.apple.developer.icloud-container-identifiers"
-          }
-        ],
-        "privacy": [
-          {
-            "name": "LocalNetwork",
-            "usageDescription": "Used to discover and connect to local network game servers for netplay."
-          },
-          {
-            "name": "Camera",
-            "usageDescription": "Used to scan QR codes for importing game data."
-          }
-        ]
-      }
     },
     {
       "name": "Kazumi",
@@ -668,40 +750,40 @@
       "versions": [
         {
           "minOSVersion": "14.0",
-          "version": "1.6.1",
           "localizedDescription": "A quick bug fix\r\n- Fixed bug where updating Geode wouldn't update to v6.0.0\r\n\r\nView the [INSTALL.md](https://github.com/geode-sdk/ios-launcher/blob/main/INSTALL.md) guide on installing.\r\n\r\n**Full Changelog**: https://github.com/geode-sdk/ios-launcher/compare/v1.6.0...v1.6.1",
+          "version": "1.6.1",
           "date": "2026-11-24T20:14:42Z",
           "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.6.1/com.geode.launcher_1.6.1.ipa",
           "size": 13257515
         },
         {
           "minOSVersion": "14.0",
-          "version": "1.6.0",
           "localizedDescription": "2.209 support and other fixes!\r\n- 2.209 support!\r\n- Fixed subtitle height for importing cert from SideStore\r\n- Renamed warn JIT setting to be the other way around\r\n\r\n**Full Changelog**: https://github.com/geode-sdk/ios-launcher/compare/v1.5.5...v1.6.0",
+          "version": "1.6.0",
           "date": "2026-11-24T19:44:58Z",
           "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.6.0/com.geode.launcher_1.6.0.ipa",
           "size": 13257499
         },
         {
           "minOSVersion": "14.0",
-          "version": "1.5.5",
           "localizedDescription": "Massive bug fix update! Including the fix for iOS 27 devices not being able to run Geode!\r\n\r\n- Fixed **iOS 27** compatibility\r\n- Fixed importing mods in JIT-Less not being signed (https://github.com/geode-sdk/ios-launcher/issues/180)\r\n- Fixed iPhone SE devices from not being able to tap the Import Certificate button on the setup\r\n- Fixed restarting not working in LiveContainer JIT-Less\r\n- Changed the \"You need to update the Helper\" message to explain whether the Helper was actually updated or not\r\n- Attempt to fix the \"first time setup\" on Enterprise Mode from reappearing (due to IPA being removed from temporary directory)\r\n- Use new release API endpoint  for downloading Geode (for those who can't access github.com)\r\n- Added safe mode restarting\r\n- Added metadata information in the About section in settings\r\n- Added in settings: Open crashlogs (Opens the crashlogs folder), Download and redownload (Deletes Geode and redownloads it, usually fixing issues if geode is missing in GD)\r\n- Added custom JIT enabler\r\n- Added skipping the intro setup\r\n\r\nView the [INSTALL.md](https://github.com/geode-sdk/ios-launcher/blob/main/INSTALL.md) guide on installing.\r\n\r\n**Full Changelog**: https://github.com/geode-sdk/ios-launcher/compare/v1.5.4...v1.5.5",
+          "version": "1.5.5",
           "date": "2026-09-15T07:26:49Z",
           "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.5.5/com.geode.launcher_1.5.5.ipa",
           "size": 13256824
         },
         {
           "minOSVersion": "14.0",
-          "version": "1.5.4",
           "localizedDescription": "Sapphire SDK!\r\n\r\n- Replaced default logo with Sapphire SDK\r\n- Fixed PDF rendering for iOS 18+ (hopefully)\r\n\r\nView the [INSTALL.md](https://github.com/geode-sdk/ios-launcher/blob/main/INSTALL.md) guide on installing.\r\n\r\n**Full Changelog**: https://github.com/geode-sdk/ios-launcher/compare/v1.5.3...v1.5.4",
+          "version": "1.5.4",
           "date": "2026-04-01T07:09:04Z",
           "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.5.4/com.geode.launcher_1.5.4.ipa",
           "size": 13242128
         },
         {
           "minOSVersion": "14.0",
-          "version": "1.5.3",
           "localizedDescription": "An important bug fix that fixes mods that require static hook patching, and more!\r\n\r\n- Made iOS 26 use JIT-Less by default on the setup\r\n- Disabled Automatic Launch for Enterprise Mode\r\n- Disabled Launch without Patching for non-developers, requiring Developer Mode to use\r\n- Fixed static hook patching causing Geometry Dash to not launch anymore\r\n- Fixed the wrong link for the PC guide on the setup\r\n\r\nView the [INSTALL.md](https://github.com/geode-sdk/ios-launcher/blob/main/INSTALL.md) guide on installing.\r\n\r\n**Full Changelog**: https://github.com/geode-sdk/ios-launcher/compare/v1.5.2...v1.5.3",
+          "version": "1.5.3",
           "date": "2026-03-15T20:06:48Z",
           "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.5.3/com.geode.launcher_1.5.3.ipa",
           "size": 10354018
