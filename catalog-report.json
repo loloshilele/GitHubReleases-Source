@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:38:57.115152+00:00",
+  "generated_at": "2026-12-23T19:09:01.778875+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -93,7 +93,7 @@
     {
       "url": "https://github.com/loloshilele?tab=stars",
       "status": "complete",
-      "repositories": 60
+      "repositories": 61
     },
     {
       "url": "https://github.com/Predidit/Kazumi/releases",
@@ -137,7 +137,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 71,
-      "eligible_releases": 21,
+      "eligible_releases": 20,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -169,6 +169,26 @@
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
+      "retained_apps": 0
+    },
+    {
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases",
+      "repository": "ccch1mneyyy/dsh-Go",
+      "accepted": 0,
+      "ipa_assets": 0,
+      "failures": [],
+      "duplicates": [],
+      "releases_scanned": 0,
+      "eligible_releases": 0,
+      "status": "no_recent_release",
+      "attempts": 1,
+      "published_apps": [
+        {
+          "name": "DSH Go",
+          "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+          "version": "2.3.0"
+        }
+      ],
       "retained_apps": 0
     },
     {
@@ -403,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 286,
-      "eligible_releases": 284,
+      "releases_scanned": 287,
+      "eligible_releases": 285,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -901,7 +921,7 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 100,
+      "releases_scanned": 101,
       "eligible_releases": 41,
       "status": "included",
       "attempts": 1,
@@ -981,7 +1001,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 342,
+      "releases_scanned": 343,
       "eligible_releases": 168,
       "status": "no_ipa",
       "attempts": 1,
@@ -1032,14 +1052,14 @@
     }
   ],
   "app_count": 33,
-  "github_repositories": 60,
+  "github_repositories": 61,
   "health": {
-    "github_repositories": 60,
+    "github_repositories": 61,
     "github_failed": 0,
     "github_included": 13,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-23T11:38:57.115152+00:00",
+    "last_complete_scan_at": "2026-12-23T19:09:01.778875+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51322817786"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51414958263"
 }
