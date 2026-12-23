@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:28:08.559349+00:00",
+  "generated_at": "2026-12-23T00:34:37.673577+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -1058,8 +1058,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-22T19:28:08.559349+00:00",
+    "last_complete_scan_at": "2026-12-23T00:34:37.673577+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51148983854"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51209444056"
 }
