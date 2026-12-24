@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:09:01.778875+00:00",
+  "generated_at": "2026-12-24T00:30:16.217358+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -174,13 +174,13 @@
     {
       "url": "https://github.com/ccch1mneyyy/dsh-Go/releases",
       "repository": "ccch1mneyyy/dsh-Go",
-      "accepted": 0,
-      "ipa_assets": 0,
+      "accepted": 1,
+      "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 0,
-      "eligible_releases": 0,
-      "status": "no_recent_release",
+      "releases_scanned": 57,
+      "eligible_releases": 40,
+      "status": "included",
       "attempts": 1,
       "published_apps": [
         {
@@ -719,8 +719,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 95,
-      "eligible_releases": 95,
+      "releases_scanned": 96,
+      "eligible_releases": 96,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1001,8 +1001,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 343,
-      "eligible_releases": 168,
+      "releases_scanned": 344,
+      "eligible_releases": 169,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1056,10 +1056,10 @@
   "health": {
     "github_repositories": 61,
     "github_failed": 0,
-    "github_included": 13,
+    "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-23T19:09:01.778875+00:00",
+    "last_complete_scan_at": "2026-12-24T00:30:16.217358+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51414958263"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51473450894"
 }
