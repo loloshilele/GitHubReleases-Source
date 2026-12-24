@@ -26,59 +26,85 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1623",
+          "buildVersion": "1652",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-24T00:09:28Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1623.ipa",
-          "size": 146728957,
-          "localizedDescription": "iCube nightly #1623 · unsigned iOS build"
+          "date": "2026-12-24T11:06:22Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1652.ipa",
+          "size": 146766437,
+          "localizedDescription": "iCube nightly #1652 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1620",
+          "buildVersion": "1650",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-23T21:53:07Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1620/Non-Jailbroken.ipa",
-          "size": 146730642,
-          "localizedDescription": "iCube nightly #1620 · unsigned iOS build"
+          "date": "2026-12-24T10:19:18Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1650/Non-Jailbroken.ipa",
+          "size": 146764006,
+          "localizedDescription": "iCube nightly #1650 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1613",
+          "buildVersion": "1643",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-23T13:35:15Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1613/Non-Jailbroken.ipa",
-          "size": 146678007,
-          "localizedDescription": "iCube nightly #1613 · unsigned iOS build"
+          "date": "2026-12-24T09:13:16Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1643/Non-Jailbroken.ipa",
+          "size": 146761643,
+          "localizedDescription": "iCube nightly #1643 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1611",
+          "buildVersion": "1639",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-23T08:51:58Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1611/Non-Jailbroken.ipa",
-          "size": 146677708,
-          "localizedDescription": "iCube nightly #1611 · unsigned iOS build"
+          "date": "2026-12-24T08:10:36Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1639/Non-Jailbroken.ipa",
+          "size": 146735402,
+          "localizedDescription": "iCube nightly #1639 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1609",
+          "buildVersion": "1634",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-23T07:39:46Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1609/Non-Jailbroken.ipa",
-          "size": 146677618,
-          "localizedDescription": "iCube nightly #1609 · unsigned iOS build"
+          "date": "2026-12-24T07:19:44Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1634/Non-Jailbroken.ipa",
+          "size": 146735144,
+          "localizedDescription": "iCube nightly #1634 · unsigned iOS build"
         }
+      ]
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />\r\n",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-24T08:52:22Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "size": 70117452,
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />\r\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+        70117452,
+        "sha256:947369803f6e054091e3dcfc159c72c2d038757406b3197599190bb71aac2d54",
+        "2026-12-24T08:51:23Z"
       ]
     },
     {
@@ -93,12 +119,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11784",
-          "marketingVersion": "3.4.0-alpha.20261223.66c37db",
-          "date": "2026-12-23",
-          "localizedDescription": "Alpha build 66c37db · 2026-12-23\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#4131)\n• Frame the paused game and adapt SkinKit controls to light and dark appearance (#4130)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11787",
+          "marketingVersion": "3.4.0-alpha.20261224.b92a07f",
+          "date": "2026-12-24",
+          "localizedDescription": "Alpha build b92a07f · 2026-12-24\n\nChanges in this build:\n• [Agent] fix(input): isolate iOS library header focus updates (#4134)\n• [Agent] feat(input): navigate the iOS library header and customize controller shortcuts (#4133)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827328512,
+          "size": 826626764,
           "minOSVersion": "17.0"
         }
       ],
@@ -148,60 +174,60 @@
       "versions": [
         {
           "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798068119",
-          "buildVersion": "1798068119",
-          "date": "2026-12-23",
-          "localizedDescription": "iFly 1.0.0 (build 1798068119) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798068119/iFly-1.0.0-1798068119.ipa",
-          "size": 111914768,
+          "marketingVersion": "1.0.0+1798108727",
+          "buildVersion": "1798108727",
+          "date": "2026-12-24",
+          "localizedDescription": "iFly 1.0.0 (build 1798108727) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798108727/iFly-1.0.0-1798108727.ipa",
+          "size": 112078867,
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
         },
         {
           "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798064346",
-          "buildVersion": "1798064346",
-          "date": "2026-12-23",
-          "localizedDescription": "iFly 1.0.0 (build 1798064346) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798064346/iFly-1.0.0-1798064346.ipa",
-          "size": 111916360,
+          "marketingVersion": "1.0.0+1798103888",
+          "buildVersion": "1798103888",
+          "date": "2026-12-24",
+          "localizedDescription": "iFly 1.0.0 (build 1798103888) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798103888/iFly-1.0.0-1798103888.ipa",
+          "size": 112076490,
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
         },
         {
           "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798063426",
-          "buildVersion": "1798063426",
-          "date": "2026-12-23",
-          "localizedDescription": "iFly 1.0.0 (build 1798063426) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798063426/iFly-1.0.0-1798063426.ipa",
-          "size": 111916540,
+          "marketingVersion": "1.0.0+1798097988",
+          "buildVersion": "1798097988",
+          "date": "2026-12-24",
+          "localizedDescription": "iFly 1.0.0 (build 1798097988) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798097988/iFly-1.0.0-1798097988.ipa",
+          "size": 112047325,
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
         },
         {
           "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798050221",
-          "buildVersion": "1798050221",
-          "date": "2026-12-23",
-          "localizedDescription": "iFly 1.0.0 (build 1798050221) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798050221/iFly-1.0.0-1798050221.ipa",
-          "size": 111861944,
+          "marketingVersion": "1.0.0+1798095990",
+          "buildVersion": "1798095990",
+          "date": "2026-12-24",
+          "localizedDescription": "iFly 1.0.0 (build 1798095990) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798095990/iFly-1.0.0-1798095990.ipa",
+          "size": 112083298,
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
         },
         {
           "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798032288",
-          "buildVersion": "1798032288",
-          "date": "2026-12-23",
-          "localizedDescription": "iFly 1.0.0 (build 1798032288) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798032288/iFly-1.0.0-1798032288.ipa",
-          "size": 111861049,
+          "marketingVersion": "1.0.0+1798089987",
+          "buildVersion": "1798089987",
+          "date": "2026-12-24",
+          "localizedDescription": "iFly 1.0.0 (build 1798089987) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798089987/iFly-1.0.0-1798089987.ipa",
+          "size": 112052955,
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
@@ -232,32 +258,6 @@
         171934776,
         "sha256:1c3834717ac9299a562147c14f83f97da1bf1a49625a00b03d01e5626eb6ad39",
         "2026-12-22T17:28:16Z"
-      ]
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.3.0",
-          "date": "2026-12-22T09:21:21Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-          "size": 70074513,
-          "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-        70074513,
-        "sha256:0f5143f8e3851acb8c3150dbfea957ace0531e30198ab297bc0a7571a36490e3",
-        "2026-12-22T09:19:29Z"
       ]
     },
     {
