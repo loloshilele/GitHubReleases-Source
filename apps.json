@@ -5,6 +5,58 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"382\" height=\"728\" alt=\"image\" src=\"https://github.com/user-attachments/assets/eaf27ff3-bed3-4ba6-a253-744bfa00250c\" />\r\n",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.3.2",
+          "date": "2026-12-25T17:39:02Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+          "size": 70257601,
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"382\" height=\"728\" alt=\"image\" src=\"https://github.com/user-attachments/assets/eaf27ff3-bed3-4ba6-a253-744bfa00250c\" />\r\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+        70257601,
+        "sha256:b6b836bddc39eaa5e49d7bbf17809cc2d360bd35eb41e31341634b144a8f3bc9",
+        "2026-12-25T17:37:06Z"
+      ]
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "localizedDescription": "### What's new\r\n- **Face ID and Touch ID**: unlock Android and sign in to apps. Turn it on under Security on Home. After the next start, set a PIN and add a fingerprint in Android's settings.\r\n- **Clipboard**: Android and this device can share copied text in both directions. Turn it on under Capabilities on Home, where you can also see how to allow pasting without iOS asking each time.\r\n- **Device discovery**: Android apps can find printers, speakers and other devices on your local network. Turn it on under Capabilities on Home.\r\n- **Performance**: apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\r\n- **Screen readers**: with VoiceOver on, the side keys move to the bottom of the screen (except on a folding iPhone), and you can turn on Android's screen reader from VoiceOver's Actions.\r\n- **New languages**: Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese.\r\n- Fixes and improvements:\r\n  - Android's security patch level is now December 1, 2026\r\n  - New Android profiles use this device's language and text-to-speech voices by default\r\n  - On iPhone, notices, Stats and the icons on the side keys rotate with Android\r\n  - Settings is available from the side keys in Recovery\r\n  - ADB over network can start with Android\r\n  - Fixed crashes in some 32-bit apps that show web pages\r\n  - Fixed Android sometimes having no sound\r\n  - Fewer freezes while another app prepares its graphics\r\n\r\nThanks to @H644b for the first work on the Recovery controls, to @johanntan for the first work on reaching the side keys with VoiceOver, to @reece4277 for making ADB over network start with Android and for fixing a freeze with StikDebug, and to @Tux1996 for work on Android's network.\r\n\r\n### Sideloading\r\nSee [Andarium's official site](https://kernarium.com/andarium/#install) for the AltStore or SideStore source, install steps and requirements. If you install by hand, the IPA is attached below.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-arm64-4k-20261223-kcrc3-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-mainline6.18-4k-20261224-los24-r44.tar.gz**: the accepted Android system release.\r\n- **lineage24-mainline6.18-4k-20261224-los24-r44-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261224-los24-r44 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261224-los24-r44-aot`.\r\n",
+      "iconURL": "https://github.com/imxieyi.png",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-25T17:17:42Z",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "size": 1288224509,
+          "localizedDescription": "### What's new\r\n- **Face ID and Touch ID**: unlock Android and sign in to apps. Turn it on under Security on Home. After the next start, set a PIN and add a fingerprint in Android's settings.\r\n- **Clipboard**: Android and this device can share copied text in both directions. Turn it on under Capabilities on Home, where you can also see how to allow pasting without iOS asking each time.\r\n- **Device discovery**: Android apps can find printers, speakers and other devices on your local network. Turn it on under Capabilities on Home.\r\n- **Performance**: apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\r\n- **Screen readers**: with VoiceOver on, the side keys move to the bottom of the screen (except on a folding iPhone), and you can turn on Android's screen reader from VoiceOver's Actions.\r\n- **New languages**: Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese.\r\n- Fixes and improvements:\r\n  - Android's security patch level is now December 1, 2026\r\n  - New Android profiles use this device's language and text-to-speech voices by default\r\n  - On iPhone, notices, Stats and the icons on the side keys rotate with Android\r\n  - Settings is available from the side keys in Recovery\r\n  - ADB over network can start with Android\r\n  - Fixed crashes in some 32-bit apps that show web pages\r\n  - Fixed Android sometimes having no sound\r\n  - Fewer freezes while another app prepares its graphics\r\n\r\nThanks to @H644b for the first work on the Recovery controls, to @johanntan for the first work on reaching the side keys with VoiceOver, to @reece4277 for making ADB over network start with Android and for fixing a freeze with StikDebug, and to @Tux1996 for work on Android's network.\r\n\r\n### Sideloading\r\nSee [Andarium's official site](https://kernarium.com/andarium/#install) for the AltStore or SideStore source, install steps and requirements. If you install by hand, the IPA is attached below.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-arm64-4k-20261223-kcrc3-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-mainline6.18-4k-20261224-los24-r44.tar.gz**: the accepted Android system release.\r\n- **lineage24-mainline6.18-4k-20261224-los24-r44-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261224-los24-r44 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261224-los24-r44-aot`.\r\n",
+          "isPrerelease": false,
+          "buildVersion": "27",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "githubRepository": "imxieyi/Kernarium",
+      "githubAsset": [
+        "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+        1288224509,
+        "sha256:ae05d8d8f17a6c5afa3148ec611a6e625a6dd6acea8bfbb55a814d9e16a8dbd5",
+        "2026-12-25T17:07:04Z"
+      ]
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -126,6 +178,18 @@
       "versions": [
         {
           "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798213257",
+          "buildVersion": "1798213257",
+          "date": "2026-12-25",
+          "localizedDescription": "iFly 1.0.0 (build 1798213257) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798213257/iFly-1.0.0-1798213257.ipa",
+          "size": 111593803,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "marketingVersion": "1.0.0+1798191072",
           "buildVersion": "1798191072",
           "date": "2026-12-25",
@@ -171,45 +235,7 @@
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798166166",
-          "buildVersion": "1798166166",
-          "date": "2026-12-25",
-          "localizedDescription": "iFly 1.0.0 (build 1798166166) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798166166/iFly-1.0.0-1798166166.ipa",
-          "size": 112099385,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
         }
-      ]
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />\r\n",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.3.1",
-          "date": "2026-12-24T08:52:22Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-          "size": 70117452,
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />\r\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-        70117452,
-        "sha256:947369803f6e054091e3dcfc159c72c2d038757406b3197599190bb71aac2d54",
-        "2026-12-24T08:51:23Z"
       ]
     },
     {
@@ -462,32 +488,6 @@
         180299482,
         "sha256:28a0935c7e3686714c4b107c5ef537b5bdb44f7a92264ccb7e4f2045c233a6c8",
         "2026-12-15T09:36:49Z"
-      ]
-    },
-    {
-      "name": "Andarium",
-      "bundleIdentifier": "com.imxieyi.andarium",
-      "developerName": "imxieyi",
-      "localizedDescription": "### What's new\r\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\r\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\r\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\r\n- **Security patch**: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\r\n- **Clipboard**: send text you copy on this device to Android's clipboard with one tap.\r\n- **Port forwarding**: reach a server running in Android from this device, or from other devices if you allow it, under Settings > Developer > Port forwarding. Up to 16 TCP or UDP forwards per profile; no Local Network permission is needed.\r\n- **Text to speech**: Android can now speak with this device's voices. Choose \"iOS voices\" in Android's text-to-speech settings (it is not chosen automatically); languages this device has no voice for fall back to Android's built-in engine (eSpeak NG).\r\n- **Apple Pencil**: on iPad, Apple Pencil works in Android as a stylus, with touch, hover, pressure, tilt, squeeze as the barrel button and double tap as the eraser. Not yet tested with a physical Apple Pencil.\r\n- **Spanish (Spain)**: Andarium is now also in Spanish.\r\n- **Screen readers**: Andarium follows the screen reader Android used last, not only TalkBack, and Settings switches it on and off.\r\n- **Text messages**: \"Send text message…\" accepts sender names that use the GSM 7-bit alphabet, up to 11 characters (some symbols, such as €, count as two).\r\n- **JIT** (builds with JIT only): Stats shows whether Android runs on JIT. If you turned JIT on and it is not ready, Andarium asks before it starts without JIT.\r\n- Fixes and improvements:\r\n  - Fixed apps and files added just before iOS closed Andarium sometimes being lost; Android now saves changes within about two seconds, and installs and imports wait for the save to finish\r\n  - Sound no longer restarts after a short stall\r\n  - With JIT: if StikDebug disconnects while JIT is being prepared, Andarium no longer gets stuck, and you can turn JIT on again from Home without relaunching\r\n  - A start that fails for lack of the Increased Memory Limit capability now says so, and \"How to fix\" is its main button\r\n  - Setting up a virtual machine no longer overwrites a folder that already holds virtual machine data; Andarium offers Repair or Erase Virtual Machine instead\r\n\r\nThanks to @jodansi90 for the Spanish translation and to @sahib453 for the first work on switching between Android profiles.\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io). Add this source there to get updates:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nSee the [Sideloading](https://github.com/imxieyi/Kernarium/wiki/Sideloading) page for the steps, the requirements and the memory capabilities.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-arm64-4k-20261213-k61867r2-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-mainline6.18-4k-20261214-los24-r39.tar.gz**: the accepted Android system release.\r\n- **lineage24-mainline6.18-4k-20261214-los24-r39-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261214-los24-r39 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261214-los24-r39-aot`.\r\n\r\n",
-      "iconURL": "https://github.com/imxieyi.png",
-      "versions": [
-        {
-          "version": "1.3",
-          "date": "2026-12-15T00:13:32Z",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
-          "size": 1274099672,
-          "localizedDescription": "### What's new\r\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\r\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\r\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\r\n- **Security patch**: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\r\n- **Clipboard**: send text you copy on this device to Android's clipboard with one tap.\r\n- **Port forwarding**: reach a server running in Android from this device, or from other devices if you allow it, under Settings > Developer > Port forwarding. Up to 16 TCP or UDP forwards per profile; no Local Network permission is needed.\r\n- **Text to speech**: Android can now speak with this device's voices. Choose \"iOS voices\" in Android's text-to-speech settings (it is not chosen automatically); languages this device has no voice for fall back to Android's built-in engine (eSpeak NG).\r\n- **Apple Pencil**: on iPad, Apple Pencil works in Android as a stylus, with touch, hover, pressure, tilt, squeeze as the barrel button and double tap as the eraser. Not yet tested with a physical Apple Pencil.\r\n- **Spanish (Spain)**: Andarium is now also in Spanish.\r\n- **Screen readers**: Andarium follows the screen reader Android used last, not only TalkBack, and Settings switches it on and off.\r\n- **Text messages**: \"Send text message…\" accepts sender names that use the GSM 7-bit alphabet, up to 11 characters (some symbols, such as €, count as two).\r\n- **JIT** (builds with JIT only): Stats shows whether Android runs on JIT. If you turned JIT on and it is not ready, Andarium asks before it starts without JIT.\r\n- Fixes and improvements:\r\n  - Fixed apps and files added just before iOS closed Andarium sometimes being lost; Android now saves changes within about two seconds, and installs and imports wait for the save to finish\r\n  - Sound no longer restarts after a short stall\r\n  - With JIT: if StikDebug disconnects while JIT is being prepared, Andarium no longer gets stuck, and you can turn JIT on again from Home without relaunching\r\n  - A start that fails for lack of the Increased Memory Limit capability now says so, and \"How to fix\" is its main button\r\n  - Setting up a virtual machine no longer overwrites a folder that already holds virtual machine data; Andarium offers Repair or Erase Virtual Machine instead\r\n\r\nThanks to @jodansi90 for the Spanish translation and to @sahib453 for the first work on switching between Android profiles.\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io). Add this source there to get updates:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nSee the [Sideloading](https://github.com/imxieyi/Kernarium/wiki/Sideloading) page for the steps, the requirements and the memory capabilities.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-arm64-4k-20261213-k61867r2-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-mainline6.18-4k-20261214-los24-r39.tar.gz**: the accepted Android system release.\r\n- **lineage24-mainline6.18-4k-20261214-los24-r39-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261214-los24-r39 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261214-los24-r39-aot`.\r\n\r\n",
-          "isPrerelease": false,
-          "buildVersion": "20",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "githubRepository": "imxieyi/Kernarium",
-      "githubAsset": [
-        "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
-        1274099672,
-        "sha256:d0dfe93f82909da7b3f108f9f07d0291e7c38641b8fa7be595ee626ca5663b0e",
-        "2026-12-15T00:10:01Z"
       ]
     },
     {
