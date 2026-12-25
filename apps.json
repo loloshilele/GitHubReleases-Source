@@ -26,12 +26,34 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1667",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-25T06:16:28Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1667.ipa",
+          "size": 146253072,
+          "localizedDescription": "iCube nightly #1667 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1663",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-25T05:11:46Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1663/Non-Jailbroken.ipa",
+          "size": 146265123,
+          "localizedDescription": "iCube nightly #1663 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1656",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-24T20:17:50Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1656.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1656/Non-Jailbroken.ipa",
           "size": 146765568,
           "localizedDescription": "iCube nightly #1656 · unsigned iOS build"
         },
@@ -56,28 +78,111 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1652/Non-Jailbroken.ipa",
           "size": 146766437,
           "localizedDescription": "iCube nightly #1652 · unsigned iOS build"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "eu.pokemmo.client",
+      "developerName": "PokeMMO",
+      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
+      "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
+      "name": "PokeMMO",
+      "screenshotURLs": [
+        "https://pokemmo.com/build/images/screenshot/c.b5d935d8.png",
+        "https://pokemmo.com/build/images/screenshot/b.3a233486.png",
+        "https://pokemmo.com/build/images/screenshot/d.4080dd9c.png",
+        "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png",
+        "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
+      ],
+      "tintColor": "73ACE2",
+      "versions": [
+        {
+          "version": "36321",
+          "date": "2026-12-25T06:09:13+00:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
+          "size": 138245026
+        }
+      ]
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#ff6900",
+      "category": "games",
+      "screenshots": [
+        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library.jpg",
+        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
+        "https://ifly-emu.com/screenshots/iphone/search.jpg",
+        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
+        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798175460",
+          "buildVersion": "1798175460",
+          "date": "2026-12-25",
+          "localizedDescription": "iFly 1.0.0 (build 1798175460) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798175460/iFly-1.0.0-1798175460.ipa",
+          "size": 111559657,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1650",
-          "minOSVersion": "17.0",
+          "marketingVersion": "1.0.0+1798166166",
+          "buildVersion": "1798166166",
+          "date": "2026-12-25",
+          "localizedDescription": "iFly 1.0.0 (build 1798166166) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798166166/iFly-1.0.0-1798166166.ipa",
+          "size": 112099385,
+          "minOSVersion": "17.4",
           "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-24T10:19:18Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1650/Non-Jailbroken.ipa",
-          "size": 146764006,
-          "localizedDescription": "iCube nightly #1650 · unsigned iOS build"
+          "isBeta": true
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1643",
-          "minOSVersion": "17.0",
+          "marketingVersion": "1.0.0+1798164080",
+          "buildVersion": "1798164080",
+          "date": "2026-12-25",
+          "localizedDescription": "iFly 1.0.0 (build 1798164080) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798164080/iFly-1.0.0-1798164080.ipa",
+          "size": 112097129,
+          "minOSVersion": "17.4",
           "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-24T09:13:16Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1643/Non-Jailbroken.ipa",
-          "size": 146761643,
-          "localizedDescription": "iCube nightly #1643 · unsigned iOS build"
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798113958",
+          "buildVersion": "1798113958",
+          "date": "2026-12-24",
+          "localizedDescription": "iFly 1.0.0 (build 1798113958) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798113958/iFly-1.0.0-1798113958.ipa",
+          "size": 112094613,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798108727",
+          "buildVersion": "1798108727",
+          "date": "2026-12-24",
+          "localizedDescription": "iFly 1.0.0 (build 1798108727) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798108727/iFly-1.0.0-1798108727.ipa",
+          "size": 112078867,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
         }
       ]
     },
@@ -151,88 +256,6 @@
           }
         ]
       }
-    },
-    {
-      "name": "iFly",
-      "bundleIdentifier": "com.joemattiello.iFly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#ff6900",
-      "category": "games",
-      "screenshots": [
-        "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg",
-        "https://ifly-emu.com/screenshots/iphone/library.jpg",
-        "https://ifly-emu.com/screenshots/iphone/library-theme.jpg",
-        "https://ifly-emu.com/screenshots/iphone/search.jpg",
-        "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg",
-        "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798113958",
-          "buildVersion": "1798113958",
-          "date": "2026-12-24",
-          "localizedDescription": "iFly 1.0.0 (build 1798113958) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798113958/iFly-1.0.0-1798113958.ipa",
-          "size": 112094613,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798108727",
-          "buildVersion": "1798108727",
-          "date": "2026-12-24",
-          "localizedDescription": "iFly 1.0.0 (build 1798108727) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798108727/iFly-1.0.0-1798108727.ipa",
-          "size": 112078867,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798103888",
-          "buildVersion": "1798103888",
-          "date": "2026-12-24",
-          "localizedDescription": "iFly 1.0.0 (build 1798103888) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798103888/iFly-1.0.0-1798103888.ipa",
-          "size": 112076490,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798097988",
-          "buildVersion": "1798097988",
-          "date": "2026-12-24",
-          "localizedDescription": "iFly 1.0.0 (build 1798097988) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798097988/iFly-1.0.0-1798097988.ipa",
-          "size": 112047325,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798095990",
-          "buildVersion": "1798095990",
-          "date": "2026-12-24",
-          "localizedDescription": "iFly 1.0.0 (build 1798095990) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798095990/iFly-1.0.0-1798095990.ipa",
-          "size": 112083298,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        }
-      ]
     },
     {
       "name": "DSH Go",
@@ -386,29 +409,6 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
-        }
-      ]
-    },
-    {
-      "bundleIdentifier": "eu.pokemmo.client",
-      "developerName": "PokeMMO",
-      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
-      "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
-      "name": "PokeMMO",
-      "screenshotURLs": [
-        "https://pokemmo.com/build/images/screenshot/c.b5d935d8.png",
-        "https://pokemmo.com/build/images/screenshot/b.3a233486.png",
-        "https://pokemmo.com/build/images/screenshot/d.4080dd9c.png",
-        "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png",
-        "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
-      ],
-      "tintColor": "73ACE2",
-      "versions": [
-        {
-          "version": "35835",
-          "date": "2026-12-16T06:48:15+00:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
-          "size": 134704421
         }
       ]
     },
