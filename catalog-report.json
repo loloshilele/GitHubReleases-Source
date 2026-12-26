@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:58:50.242866+00:00",
+  "generated_at": "2026-12-26T20:12:23.990463+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -437,8 +437,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 289,
-      "eligible_releases": 287,
+      "releases_scanned": 290,
+      "eligible_releases": 288,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -705,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 215,
-      "eligible_releases": 189,
+      "releases_scanned": 216,
+      "eligible_releases": 190,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -831,9 +831,9 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 0,
-      "eligible_releases": 0,
-      "status": "no_recent_release",
+      "releases_scanned": 1,
+      "eligible_releases": 1,
+      "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
       "retained_apps": 0
@@ -1072,8 +1072,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-26T14:58:50.242866+00:00",
+    "last_complete_scan_at": "2026-12-26T20:12:23.990463+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51964626146"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52002251606"
 }
