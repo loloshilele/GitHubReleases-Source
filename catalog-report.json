@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:23:05.611433+00:00",
+  "generated_at": "2026-12-26T06:13:15.627265+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -93,7 +93,7 @@
     {
       "url": "https://github.com/loloshilele?tab=stars",
       "status": "complete",
-      "repositories": 61
+      "repositories": 62
     },
     {
       "url": "https://github.com/Predidit/Kazumi/releases",
@@ -113,6 +113,20 @@
           "version": "2.5.1"
         }
       ],
+      "retained_apps": 0
+    },
+    {
+      "url": "https://github.com/yetone/alma/releases",
+      "repository": "yetone/alma",
+      "accepted": 0,
+      "ipa_assets": 0,
+      "failures": [],
+      "duplicates": [],
+      "releases_scanned": 0,
+      "eligible_releases": 0,
+      "status": "no_recent_release",
+      "attempts": 1,
+      "published_apps": [],
       "retained_apps": 0
     },
     {
@@ -691,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 214,
-      "eligible_releases": 188,
+      "releases_scanned": 215,
+      "eligible_releases": 189,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -761,8 +775,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 55,
-      "eligible_releases": 41,
+      "releases_scanned": 56,
+      "eligible_releases": 42,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1001,8 +1015,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 347,
-      "eligible_releases": 170,
+      "releases_scanned": 348,
+      "eligible_releases": 171,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1052,14 +1066,14 @@
     }
   ],
   "app_count": 33,
-  "github_repositories": 61,
+  "github_repositories": 62,
   "health": {
-    "github_repositories": 61,
+    "github_repositories": 62,
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-25T21:23:05.611433+00:00",
+    "last_complete_scan_at": "2026-12-26T06:13:15.627265+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51849904183"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/51907611032"
 }

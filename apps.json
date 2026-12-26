@@ -5,6 +5,128 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": [
+        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
+        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
+        "https://icube-emu.com/screenshots/iphone/search.jpg",
+        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
+        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
+        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1673",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-26T03:14:30Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1673.ipa",
+          "size": 145849589,
+          "localizedDescription": "iCube nightly #1673 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1671",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-25T09:46:33Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1671/Non-Jailbroken.ipa",
+          "size": 145848648,
+          "localizedDescription": "iCube nightly #1671 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1669",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-25T08:30:58Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1669/Non-Jailbroken.ipa",
+          "size": 146262029,
+          "localizedDescription": "iCube nightly #1669 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1667",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-25T06:16:28Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1667/Non-Jailbroken.ipa",
+          "size": 146253072,
+          "localizedDescription": "iCube nightly #1667 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1663",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-25T05:11:46Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1663/Non-Jailbroken.ipa",
+          "size": 146265123,
+          "localizedDescription": "iCube nightly #1663 · unsigned iOS build"
+        }
+      ]
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "FF6B35",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11817",
+          "marketingVersion": "3.4.0-alpha.20261226.4846ac6",
+          "date": "2026-12-26",
+          "localizedDescription": "Alpha build 4846ac6 · 2026-12-26\n\nChanges in this build:\n• cheats scripts updates\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 827671747,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "com.apple.developer.icloud-services"
+          },
+          {
+            "name": "com.apple.developer.icloud-container-identifiers"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Used to discover and connect to local network game servers for netplay."
+          },
+          {
+            "name": "Camera",
+            "usageDescription": "Used to scan QR codes for importing game data."
+          }
+        ]
+      }
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -54,83 +176,6 @@
         1288224509,
         "sha256:ae05d8d8f17a6c5afa3148ec611a6e625a6dd6acea8bfbb55a814d9e16a8dbd5",
         "2026-12-25T17:07:04Z"
-      ]
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": [
-        "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg",
-        "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-light.jpg",
-        "https://icube-emu.com/screenshots/iphone/search.jpg",
-        "https://icube-emu.com/screenshots/iphone/emulation.jpg",
-        "https://icube-emu.com/screenshots/iphone/library-dark.jpg",
-        "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1671",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-25T09:46:33Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1671.ipa",
-          "size": 145848648,
-          "localizedDescription": "iCube nightly #1671 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1669",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-25T08:30:58Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1669/Non-Jailbroken.ipa",
-          "size": 146262029,
-          "localizedDescription": "iCube nightly #1669 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1667",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-25T06:16:28Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1667/Non-Jailbroken.ipa",
-          "size": 146253072,
-          "localizedDescription": "iCube nightly #1667 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1663",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-25T05:11:46Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1663/Non-Jailbroken.ipa",
-          "size": 146265123,
-          "localizedDescription": "iCube nightly #1663 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1656",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-24T20:17:50Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1656/Non-Jailbroken.ipa",
-          "size": 146765568,
-          "localizedDescription": "iCube nightly #1656 · unsigned iOS build"
-        }
       ]
     },
     {
@@ -237,51 +282,6 @@
           "isBeta": true
         }
       ]
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "FF6B35",
-      "screenshotURLs": [],
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11798",
-          "marketingVersion": "3.4.0-alpha.20261224.fb93145",
-          "date": "2026-12-24",
-          "localizedDescription": "Alpha build fb93145 · 2026-12-24\n\nChanges in this build:\n• fix: bind migrated Xcode products and align mGBA with the patching deployment floor\n• fix: resolve shared packages in the three standalone cores and preserve PVUI timeout evidence\n• fix: prevent cached source modules shadowing binary packages in bridge tests\n• refactor: share archive formats and achievement utilities and fix manual package validation\n• refactor: consume five shared utility XCFrameworks across Provenance and core packages\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827447590,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "com.apple.security.application-groups"
-          },
-          {
-            "name": "com.apple.developer.icloud-services"
-          },
-          {
-            "name": "com.apple.developer.icloud-container-identifiers"
-          }
-        ],
-        "privacy": [
-          {
-            "name": "LocalNetwork",
-            "usageDescription": "Used to discover and connect to local network game servers for netplay."
-          },
-          {
-            "name": "Camera",
-            "usageDescription": "Used to scan QR codes for importing game data."
-          }
-        ]
-      }
     },
     {
       "name": "DSH Go",
