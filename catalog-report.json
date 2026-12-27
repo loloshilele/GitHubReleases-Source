@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:27:51.055029+00:00",
+  "generated_at": "2026-12-27T20:46:35.666769+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -437,8 +437,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 290,
-      "eligible_releases": 288,
+      "releases_scanned": 291,
+      "eligible_releases": 289,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1016,7 +1016,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 348,
-      "eligible_releases": 171,
+      "eligible_releases": 169,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1072,8 +1072,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-27T15:27:51.055029+00:00",
+    "last_complete_scan_at": "2026-12-27T20:46:35.666769+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52130108046"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52169062872"
 }
