@@ -5,6 +5,32 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />\r\n",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-28T04:15:36Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+          "size": 69128217,
+          "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />\r\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+        69128217,
+        "sha256:fd7aa1e4244a0917be7c2ef42507037312c2812cde88783dc8847cbefa6b2844",
+        "2026-12-28T04:15:15Z"
+      ]
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -26,12 +52,23 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1694",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-28T02:19:38Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1694.ipa",
+          "size": 145913824,
+          "localizedDescription": "iCube nightly #1694 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1693",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-26T11:16:43Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1693.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1693/Non-Jailbroken.ipa",
           "size": 145911994,
           "localizedDescription": "iCube nightly #1693 · unsigned iOS build"
         },
@@ -67,44 +104,7 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1684/Non-Jailbroken.ipa",
           "size": 145851559,
           "localizedDescription": "iCube nightly #1684 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1682",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-26T06:31:07Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1682/Non-Jailbroken.ipa",
-          "size": 145849199,
-          "localizedDescription": "iCube nightly #1682 · unsigned iOS build"
         }
-      ]
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.3.4",
-          "date": "2026-12-26T09:57:05Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-          "size": 70370411,
-          "localizedDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-        70370411,
-        "sha256:968ca5f93147fcc0047269d183a14772ee160ed0404401cf0b198c3fd2f901f8",
-        "2026-12-26T09:52:38Z"
       ]
     },
     {
@@ -119,12 +119,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11836",
-          "marketingVersion": "3.4.0-alpha.20261226.08df5f1",
-          "date": "2026-12-26",
-          "localizedDescription": "Alpha build 08df5f1 · 2026-12-26\n\nChanges in this build:\n• fix: distinguish the PVPlists product in Catalyst archives before signing (#4175)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11840",
+          "marketingVersion": "3.4.0-alpha.20261228.c7fd52c",
+          "date": "2026-12-28",
+          "localizedDescription": "Alpha build c7fd52c · 2026-12-28\n\nChanges in this build:\n• update changelog.md\n• udpate mds\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827751653,
+          "size": 827948080,
           "minOSVersion": "17.0"
         }
       ],
