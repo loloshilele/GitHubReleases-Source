@@ -8,15 +8,15 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />\r\n",
+      "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />\r\n",
       "iconURL": "https://github.com/pxx917144686.png",
       "versions": [
         {
-          "version": "3.3.5",
-          "date": "2026-12-28T04:15:36Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
-          "size": 69128217,
-          "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />\r\n",
+          "version": "3.3.6",
+          "date": "2026-12-28T14:57:59Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+          "size": 69202119,
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />\r\n",
           "isPrerelease": false,
           "buildVersion": "1",
           "minOSVersion": "17.0"
@@ -24,10 +24,36 @@
       ],
       "githubRepository": "pxx917144686/APP",
       "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
-        69128217,
-        "sha256:fd7aa1e4244a0917be7c2ef42507037312c2812cde88783dc8847cbefa6b2844",
-        "2026-12-28T04:15:15Z"
+        "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+        69202119,
+        "sha256:997d120795cfc85cb9e4424647af225c057788b23370312e80bd14f183f8f299",
+        "2026-12-28T14:56:58Z"
+      ]
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\r\n- 我的页面新增近 7 天观看统计\r\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\r\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\r\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\r\n- 修复时间表切换季度后未回到顶部的问题",
+      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-28T12:51:57Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308,
+          "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\r\n- 我的页面新增近 7 天观看统计\r\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\r\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\r\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\r\n- 修复时间表切换季度后未回到顶部的问题",
+          "isPrerelease": false,
+          "buildVersion": "20502",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "Predidit/Kazumi",
+      "githubAsset": [
+        "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+        31508308,
+        "sha256:9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6",
+        "2026-12-28T12:51:38Z"
       ]
     },
     {
@@ -52,58 +78,58 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1694",
+          "buildVersion": "1737",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-28T02:19:38Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1694.ipa",
-          "size": 145913824,
-          "localizedDescription": "iCube nightly #1694 · unsigned iOS build"
+          "date": "2026-12-28T12:42:28Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1737.ipa",
+          "size": 145929562,
+          "localizedDescription": "iCube nightly #1737 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1693",
+          "buildVersion": "1736",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-26T11:16:43Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1693/Non-Jailbroken.ipa",
-          "size": 145911994,
-          "localizedDescription": "iCube nightly #1693 · unsigned iOS build"
+          "date": "2026-12-28T12:10:28Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1736/Non-Jailbroken.ipa",
+          "size": 145922715,
+          "localizedDescription": "iCube nightly #1736 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1691",
+          "buildVersion": "1729",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-26T10:12:21Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1691/Non-Jailbroken.ipa",
-          "size": 145911993,
-          "localizedDescription": "iCube nightly #1691 · unsigned iOS build"
+          "date": "2026-12-28T10:58:36Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1729/Non-Jailbroken.ipa",
+          "size": 145922702,
+          "localizedDescription": "iCube nightly #1729 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1687",
+          "buildVersion": "1714",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-26T07:39:03Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1687/Non-Jailbroken.ipa",
-          "size": 145881298,
-          "localizedDescription": "iCube nightly #1687 · unsigned iOS build"
+          "date": "2026-12-28T08:20:58Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1714/Non-Jailbroken.ipa",
+          "size": 145901269,
+          "localizedDescription": "iCube nightly #1714 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1684",
+          "buildVersion": "1708",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-26T06:56:31Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1684/Non-Jailbroken.ipa",
-          "size": 145851559,
-          "localizedDescription": "iCube nightly #1684 · unsigned iOS build"
+          "date": "2026-12-28T07:39:07Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1708/Non-Jailbroken.ipa",
+          "size": 145899266,
+          "localizedDescription": "iCube nightly #1708 · unsigned iOS build"
         }
       ]
     },
@@ -119,12 +145,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11840",
-          "marketingVersion": "3.4.0-alpha.20261228.c7fd52c",
+          "buildVersion": "11843",
+          "marketingVersion": "3.4.0-alpha.20261228.d8e0c92",
           "date": "2026-12-28",
-          "localizedDescription": "Alpha build c7fd52c · 2026-12-28\n\nChanges in this build:\n• update changelog.md\n• udpate mds\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build d8e0c92 · 2026-12-28\n\nChanges in this build:\n• [Agent] build(cores): update core engines (#4178)\n• [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD (#4176)\n• [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots (#4177)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827948080,
+          "size": 827945921,
           "minOSVersion": "17.0"
         }
       ],
@@ -174,6 +200,18 @@
       "versions": [
         {
           "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798449789",
+          "buildVersion": "1798449789",
+          "date": "2026-12-28",
+          "localizedDescription": "iFly 1.0.0 (build 1798449789) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798449789/iFly-1.0.0-1798449789.ipa",
+          "size": 111657873,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "marketingVersion": "1.0.0+1798275649",
           "buildVersion": "1798275649",
           "date": "2026-12-26",
@@ -216,18 +254,6 @@
           "localizedDescription": "iFly 1.0.0 (build 1798213257) for iOS",
           "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798213257/iFly-1.0.0-1798213257.ipa",
           "size": 111593803,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798191072",
-          "buildVersion": "1798191072",
-          "date": "2026-12-25",
-          "localizedDescription": "iFly 1.0.0 (build 1798191072) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798191072/iFly-1.0.0-1798191072.ipa",
-          "size": 111593091,
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
@@ -307,32 +333,6 @@
         171934776,
         "sha256:1c3834717ac9299a562147c14f83f97da1bf1a49625a00b03d01e5626eb6ad39",
         "2026-12-22T17:28:16Z"
-      ]
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
-      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
-      "versions": [
-        {
-          "version": "2.5.1",
-          "date": "2026-12-21T12:39:03Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-          "size": 31561544,
-          "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
-          "isPrerelease": false,
-          "buildVersion": "20501",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "Predidit/Kazumi",
-      "githubAsset": [
-        "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-        31561544,
-        "sha256:560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
-        "2026-12-21T12:38:57Z"
       ]
     },
     {
