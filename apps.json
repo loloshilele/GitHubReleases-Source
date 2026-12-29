@@ -26,12 +26,34 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1770",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T20:33:54Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1770.ipa",
+          "size": 146054768,
+          "localizedDescription": "iCube nightly #1770 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1768",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T13:18:10Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1768/Non-Jailbroken.ipa",
+          "size": 146055168,
+          "localizedDescription": "iCube nightly #1768 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1761",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-29T09:02:50Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1761.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1761/Non-Jailbroken.ipa",
           "size": 145951420,
           "localizedDescription": "iCube nightly #1761 · unsigned iOS build"
         },
@@ -56,29 +78,59 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1744/Non-Jailbroken.ipa",
           "size": 145958395,
           "localizedDescription": "iCube nightly #1744 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1743",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-29T02:29:11Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1743/Non-Jailbroken.ipa",
-          "size": 145956949,
-          "localizedDescription": "iCube nightly #1743 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1741",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-29T01:19:05Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1741/Non-Jailbroken.ipa",
-          "size": 145958398,
-          "localizedDescription": "iCube nightly #1741 · unsigned iOS build"
         }
+      ]
+    },
+    {
+      "name": "AIRI",
+      "bundleIdentifier": "ai.moeru.airi-pocket",
+      "developerName": "moeru-ai",
+      "localizedDescription": "## v0.17.2 Highlights\n\n> This is the first stable release of AIRI 0.17. If you are updating from v0.16.2, also read the [v0.17.0](https://github.com/moeru-ai/airi/releases/tag/v0.17.0) and [v0.17.1](https://github.com/moeru-ai/airi/releases/tag/v0.17.1) notes. They cover local profiles, recipes and slash commands, thinking levels, and more.\n\n### OpenAI speech keeps working after January 6\n\nOpenAI will shut down the `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` speech models on 2027-01-06. AIRI now generates OpenAI speech through the OpenAI Realtime API, so your character keeps talking after that date.\n\n- You do not need to change anything. If you picked one of the old models, AIRI switches it to its new replacement for you.\n- OpenAI notes that Realtime speech can differ slightly from the exact text in some words.\n\n### Product updates\n\n#### Chat and cards\n\n- You can now move a card from a reply to a small window of its own on the desktop, so a board game or a timer list stays in view while you chat. **Move to chat** puts it back.\n- Long conversations are now always compacted in the background. Previously, a long chat with screenshots could hit the size limit and fail with an error. The experimental switch for this is gone because there was no good reason to turn it off.\n- Characters now decide for themselves when a sticker fits the chat. **Sticker frequency** is now Occasionally, Sometimes, or Often.\n- Claude Opus 5.6 and Claude Sonnet 5.6 are now available, and images you send in chat now go to Claude directly.\n\n#### Desktop\n\n- The sign-in button in the chat window did nothing. It now opens sign-in.\n- Dock buttons now sit closer together, with one hover highlight that slides between them.\n- Opening or resizing a card window no longer fails on odd sizes.\n- The Godot stage now exports and launches on both Apple silicon and Intel Macs.\n- Desktop windows now run in the Electron sandbox for a safer default setup.\n\n#### Speech and voice\n\n- OpenAI-compatible speech servers that stream PCM audio or answer with WAV now play correctly. You can set the stream mode and the PCM sample rate in the provider settings.\n- The AIRI Cloud voice list no longer disappears after your sign-in refreshes.\n- After a wake phrase, voice input could stay stuck listening. It now ends when you stop talking.\n- Local audio providers that do not have a working settings page yet are hidden for now.\n\n#### Tools and MCP\n\n- Chats with an external MCP server connected can use its tools again.\n- MCP settings now refresh when a server changes its tools.\n- AIRI no longer looks up the same MCP tools again and again within one reply.\n- After an interrupted reply left a tool call without a result, some providers rejected every later message in that chat. That chat works again.\n- Stopping a Claude reply now also stops a retry that was still on its way.\n\n#### Avatar\n\n- Live2D models now have **Tracking smoothing**, **Head movement**, and **Eye movement** settings under Animation, so you can make cursor tracking calmer.\n- MMD models now use three-mmd 0.2.0-beta.5.\n\n### To developers\n\n- The Discord bot now logs messages that it drops while the AIRI client is disconnected.\n\n### To contributors\n\n- Desktop release builds now reuse the built bundle and package platforms in parallel. Flatpak builds run outside the workspace, and the Hugging Face Spaces deploy builds only the web app.\n- UnoCSS attributify syntax is replaced with class attributes, and `presetAttributify` is removed.\n- The Chrome Prompt API package now uses xsai v1.\n- The macOS Godot export check passes the binary to `lipo` in the right order again, which fixes nightly Mac builds.\n",
+      "iconURL": "https://github.com/moeru-ai.png",
+      "versions": [
+        {
+          "version": "0.17.2",
+          "date": "2026-12-29T13:34:09Z",
+          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2_.43.-ios.ipa",
+          "size": 189367214,
+          "localizedDescription": "## v0.17.2 Highlights\n\n> This is the first stable release of AIRI 0.17. If you are updating from v0.16.2, also read the [v0.17.0](https://github.com/moeru-ai/airi/releases/tag/v0.17.0) and [v0.17.1](https://github.com/moeru-ai/airi/releases/tag/v0.17.1) notes. They cover local profiles, recipes and slash commands, thinking levels, and more.\n\n### OpenAI speech keeps working after January 6\n\nOpenAI will shut down the `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` speech models on 2027-01-06. AIRI now generates OpenAI speech through the OpenAI Realtime API, so your character keeps talking after that date.\n\n- You do not need to change anything. If you picked one of the old models, AIRI switches it to its new replacement for you.\n- OpenAI notes that Realtime speech can differ slightly from the exact text in some words.\n\n### Product updates\n\n#### Chat and cards\n\n- You can now move a card from a reply to a small window of its own on the desktop, so a board game or a timer list stays in view while you chat. **Move to chat** puts it back.\n- Long conversations are now always compacted in the background. Previously, a long chat with screenshots could hit the size limit and fail with an error. The experimental switch for this is gone because there was no good reason to turn it off.\n- Characters now decide for themselves when a sticker fits the chat. **Sticker frequency** is now Occasionally, Sometimes, or Often.\n- Claude Opus 5.6 and Claude Sonnet 5.6 are now available, and images you send in chat now go to Claude directly.\n\n#### Desktop\n\n- The sign-in button in the chat window did nothing. It now opens sign-in.\n- Dock buttons now sit closer together, with one hover highlight that slides between them.\n- Opening or resizing a card window no longer fails on odd sizes.\n- The Godot stage now exports and launches on both Apple silicon and Intel Macs.\n- Desktop windows now run in the Electron sandbox for a safer default setup.\n\n#### Speech and voice\n\n- OpenAI-compatible speech servers that stream PCM audio or answer with WAV now play correctly. You can set the stream mode and the PCM sample rate in the provider settings.\n- The AIRI Cloud voice list no longer disappears after your sign-in refreshes.\n- After a wake phrase, voice input could stay stuck listening. It now ends when you stop talking.\n- Local audio providers that do not have a working settings page yet are hidden for now.\n\n#### Tools and MCP\n\n- Chats with an external MCP server connected can use its tools again.\n- MCP settings now refresh when a server changes its tools.\n- AIRI no longer looks up the same MCP tools again and again within one reply.\n- After an interrupted reply left a tool call without a result, some providers rejected every later message in that chat. That chat works again.\n- Stopping a Claude reply now also stops a retry that was still on its way.\n\n#### Avatar\n\n- Live2D models now have **Tracking smoothing**, **Head movement**, and **Eye movement** settings under Animation, so you can make cursor tracking calmer.\n- MMD models now use three-mmd 0.2.0-beta.5.\n\n### To developers\n\n- The Discord bot now logs messages that it drops while the AIRI client is disconnected.\n\n### To contributors\n\n- Desktop release builds now reuse the built bundle and package platforms in parallel. Flatpak builds run outside the workspace, and the Hugging Face Spaces deploy builds only the web app.\n- UnoCSS attributify syntax is replaced with class attributes, and `presetAttributify` is removed.\n- The Chrome Prompt API package now uses xsai v1.\n- The macOS Godot export check passes the binary to `lipo` in the right order again, which fixes nightly Mac builds.\n",
+          "isPrerelease": false,
+          "buildVersion": "43",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "moeru-ai/airi",
+      "githubAsset": [
+        "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2_.43.-ios.ipa",
+        189367214,
+        "sha256:c6f44e8c4f4f2059adfae9ded1627d4c3aa45e2d4490fa257eb19d53f69e9dfb",
+        "2026-12-29T13:45:54Z"
+      ]
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "localizedDescription": "- 支持 DLNA 投屏到局域网电视，覆盖 Android 手机和平板、iOS 与桌面端，可遥控播放、自动切集，并在兼容设备上开启电视弹幕\n- 搜索支持关键词、番剧编号及番剧或剧集链接，并优化搜索建议 (#3503 by @rinnein)\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\n- 新增评论详情页和回复通知，可查看完整回复、从通知定位回复，并删除自己发布的评论\n- 新增弹幕质量筛选，可按评分切换弹幕档位，电视端支持使用遥控器调整 (#3774 by @GeneralK1ng)\n- 改进资源自动搜索与匹配，支持识别数据源使用的不同译名，以及收录在正篇页面中的 OVA\n\n----\n\n- 评论编辑器支持选中文字设置格式、批量上传图片和粘贴识别链接，图片以独立图片块显示，上传失败时可重试\n- 弹幕优先加载经过过滤的内容，各来源的弹幕加载完成后即可显示，减少等待 (#3754 by @GeneralK1ng)\n- 直接下载的视频文件在完成前增加可播放性检查，并明确提示无法播放的文件\n- 人物和角色详情支持复制姓名与基本信息，简介可选中文字，通过「显示更多」展开\n- 人物详情的参与作品支持显示配音作品与配音身份\n- 完善繁体中文台湾地区翻译 (#3670 by @monarchsofchaos004-gif)\n- 优化图片查看器的操作与关闭体验 (#3679 by @GeneralK1ng)\n- 手动查找资源时自动填入所选数据源的搜索关键词，并改善特殊符号、短词及剧场版等名称的关键词提取\n- 下载选源默认使用自动匹配，并在本次会话中保留选源模式和列表位置\n- 下载进度与速度实时更新，恢复历史缓存时增加完整性校验，避免损坏的缓存被标记为可播放 (#3821 by @leng-yue)\n- 缩短桌面端点击「重启更新」后的等待时间\n- 优化详情页封面加载，原图加载期间保留缩略图\n- 改善非中文系统下的中日韩文字显示 (#3749 by @NihilDigit)\n- 优化窄屏下的收藏统计显示，空间不足时自动缩写数字 (#3649 by @FatPanda8885)\n- 调整页面和个人信息区域的背景颜色，保持主题显示一致 (#3733 by @NihilDigit)\n- 降低弹幕播放时的内存开销 (#3708 by @myot233)\n- 优化半透明弹幕的绘制性能 (#3709 by @myot233)\n- 优化电视端侧边导航栏的动画性能 (#3712 by @myot233)\n- 减少电视端首页不必要的背景处理，降低资源占用 (#3721 by @myot233)\n- 优化电视端首页背景渲染，提升界面流畅度 (#3722 by @myot233)\n- 减少播放信息采集的性能开销，改善桌面端播放界面的流畅度\n- 修复网页视频和种子合集下载可能提前显示完成，导致文件不完整或无法播放的问题\n- 修复网络较慢或下载大文件时因耗时过长而反复重试、无法完成下载的问题\n- 修复部分投屏设备连接失败，以及开启代理时电视无法访问转发视频的问题\n- 修复后台下载导致投屏播放和控制卡住的问题\n- 修复合集种子中带有季数和集数的文件名识别错误，避免播放时选错剧集\n- 修复弹幕加载回退延迟和错集缓存问题，发送失败时保留编辑内容 (#3766 by @GeneralK1ng)\n- 修复顶部、底部和滚动弹幕的显示开关未生效的问题 (#3666 by @bighamx)\n- 修复掉帧或恢复播放后弹幕忽快忽慢的问题\n- 修复 iOS 打开视频增强菜单时的崩溃\n- 修复 iOS 界面图形兼容性问题\n- 修复鼠标停在播放器底栏或进度条上时控制栏仍自动隐藏的问题\n- 修复设置偶尔显示为默认值或未及时更新的问题\n- 修复 Bangumi 同步列表分页重复及由此导致的异常 (#3752 by @Verlintas)\n- 修复同一制作人员兼任多个职位时，导演等职位显示缺失的问题\n- 修复 macOS 应用异常退出后仍阻止显示器休眠的问题\n- macOS 安装包仅提供 Apple 芯片版本\n- fix(datasource-test-mcp): 用专属 dispatcher 运行无窗口 probe_video, 修复远程 HLS 的主线程校验误报 (#3628 by @wdw89)\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.1...v6.5.0\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.5.0/ani-6.5.0-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.5.0/ani-6.5.0-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.5.0/ani-6.5.0-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.5.0/ani-6.5.0-macos-aarch64.dmg\n\n[cf-ios]: https://d.myani.org/v6.5.0/ani-6.5.0.ipa\n\n[cf-android]: https://d.myani.org/v6.5.0/ani-6.5.0-universal.apk\n\n[cf-android-arm64-v8a]: https://d.myani.org/v6.5.0/ani-6.5.0-arm64-v8a.apk\n\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.5.0/ani-6.5.0-armeabi-v7a.apk\n\n[cf-android-x86_64]: https://d.myani.org/v6.5.0/ani-6.5.0-x86_64.apk\n\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-windows-x86_64.zip\n\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-windows-aarch64.zip\n\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-linux-x86_64.appimage\n\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2",
+      "iconURL": "https://github.com/open-ani.png",
+      "versions": [
+        {
+          "version": "6.5.0",
+          "date": "2026-12-29T13:30:57Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
+          "size": 49912940,
+          "localizedDescription": "- 支持 DLNA 投屏到局域网电视，覆盖 Android 手机和平板、iOS 与桌面端，可遥控播放、自动切集，并在兼容设备上开启电视弹幕\n- 搜索支持关键词、番剧编号及番剧或剧集链接，并优化搜索建议 (#3503 by @rinnein)\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\n- 新增评论详情页和回复通知，可查看完整回复、从通知定位回复，并删除自己发布的评论\n- 新增弹幕质量筛选，可按评分切换弹幕档位，电视端支持使用遥控器调整 (#3774 by @GeneralK1ng)\n- 改进资源自动搜索与匹配，支持识别数据源使用的不同译名，以及收录在正篇页面中的 OVA\n\n----\n\n- 评论编辑器支持选中文字设置格式、批量上传图片和粘贴识别链接，图片以独立图片块显示，上传失败时可重试\n- 弹幕优先加载经过过滤的内容，各来源的弹幕加载完成后即可显示，减少等待 (#3754 by @GeneralK1ng)\n- 直接下载的视频文件在完成前增加可播放性检查，并明确提示无法播放的文件\n- 人物和角色详情支持复制姓名与基本信息，简介可选中文字，通过「显示更多」展开\n- 人物详情的参与作品支持显示配音作品与配音身份\n- 完善繁体中文台湾地区翻译 (#3670 by @monarchsofchaos004-gif)\n- 优化图片查看器的操作与关闭体验 (#3679 by @GeneralK1ng)\n- 手动查找资源时自动填入所选数据源的搜索关键词，并改善特殊符号、短词及剧场版等名称的关键词提取\n- 下载选源默认使用自动匹配，并在本次会话中保留选源模式和列表位置\n- 下载进度与速度实时更新，恢复历史缓存时增加完整性校验，避免损坏的缓存被标记为可播放 (#3821 by @leng-yue)\n- 缩短桌面端点击「重启更新」后的等待时间\n- 优化详情页封面加载，原图加载期间保留缩略图\n- 改善非中文系统下的中日韩文字显示 (#3749 by @NihilDigit)\n- 优化窄屏下的收藏统计显示，空间不足时自动缩写数字 (#3649 by @FatPanda8885)\n- 调整页面和个人信息区域的背景颜色，保持主题显示一致 (#3733 by @NihilDigit)\n- 降低弹幕播放时的内存开销 (#3708 by @myot233)\n- 优化半透明弹幕的绘制性能 (#3709 by @myot233)\n- 优化电视端侧边导航栏的动画性能 (#3712 by @myot233)\n- 减少电视端首页不必要的背景处理，降低资源占用 (#3721 by @myot233)\n- 优化电视端首页背景渲染，提升界面流畅度 (#3722 by @myot233)\n- 减少播放信息采集的性能开销，改善桌面端播放界面的流畅度\n- 修复网页视频和种子合集下载可能提前显示完成，导致文件不完整或无法播放的问题\n- 修复网络较慢或下载大文件时因耗时过长而反复重试、无法完成下载的问题\n- 修复部分投屏设备连接失败，以及开启代理时电视无法访问转发视频的问题\n- 修复后台下载导致投屏播放和控制卡住的问题\n- 修复合集种子中带有季数和集数的文件名识别错误，避免播放时选错剧集\n- 修复弹幕加载回退延迟和错集缓存问题，发送失败时保留编辑内容 (#3766 by @GeneralK1ng)\n- 修复顶部、底部和滚动弹幕的显示开关未生效的问题 (#3666 by @bighamx)\n- 修复掉帧或恢复播放后弹幕忽快忽慢的问题\n- 修复 iOS 打开视频增强菜单时的崩溃\n- 修复 iOS 界面图形兼容性问题\n- 修复鼠标停在播放器底栏或进度条上时控制栏仍自动隐藏的问题\n- 修复设置偶尔显示为默认值或未及时更新的问题\n- 修复 Bangumi 同步列表分页重复及由此导致的异常 (#3752 by @Verlintas)\n- 修复同一制作人员兼任多个职位时，导演等职位显示缺失的问题\n- 修复 macOS 应用异常退出后仍阻止显示器休眠的问题\n- macOS 安装包仅提供 Apple 芯片版本\n- fix(datasource-test-mcp): 用专属 dispatcher 运行无窗口 probe_video, 修复远程 HLS 的主线程校验误报 (#3628 by @wdw89)\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.1...v6.5.0\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.5.0/ani-6.5.0-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.5.0/ani-6.5.0-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.5.0/ani-6.5.0-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.5.0/ani-6.5.0-macos-aarch64.dmg\n\n[cf-ios]: https://d.myani.org/v6.5.0/ani-6.5.0.ipa\n\n[cf-android]: https://d.myani.org/v6.5.0/ani-6.5.0-universal.apk\n\n[cf-android-arm64-v8a]: https://d.myani.org/v6.5.0/ani-6.5.0-arm64-v8a.apk\n\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.5.0/ani-6.5.0-armeabi-v7a.apk\n\n[cf-android-x86_64]: https://d.myani.org/v6.5.0/ani-6.5.0-x86_64.apk\n\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-windows-x86_64.zip\n\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-windows-aarch64.zip\n\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-linux-x86_64.appimage\n\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2",
+          "isPrerelease": false,
+          "buildVersion": "6.5.99",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "githubRepository": "open-ani/animeko",
+      "githubAsset": [
+        "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
+        49912940,
+        "sha256:dbe25f7b37f16b726ccb114646fb2ffd77d13de95d3dc7fb3bf7199d4ad700ce",
+        "2026-12-29T11:44:27Z"
       ]
     },
     {
@@ -119,12 +171,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11864",
-          "marketingVersion": "3.4.0-alpha.20261229.04de91b",
+          "buildVersion": "11878",
+          "marketingVersion": "3.4.0-alpha.20261229.19db01d",
           "date": "2026-12-29",
-          "localizedDescription": "Alpha build 04de91b · 2026-12-29\n\nChanges in this build:\n• [Agent] Drop HexColors and remove the EmuSkins macro approval (#4199)\n• feat: open Game Boy cartridges from Finder in the native Mac host (#4200)\n• fix: respect gamepad priority in the native Mac host (#4197)\n• [Agent] fix: register the pinned HexColors macro for EmuSkins archives (#4198)\n• ci: restore pinned PPSSPP dependencies after interrupted checkouts (#4193)\n• [Agent] build(cores): update core engines (#4190)\n• feat: run Game Boy cartridges in a native AppKit and Metal host (#4188)\n• fix: validate each SwiftGen template path in SDK wrappers (#4187)\n• [Agent] fix: align the EmuSkins lockfile with PVUI (#4196)\n• build: add spm-refresh to repair missing SwiftPM pins without resetting caches\n• [Agent] fix: keep local package overrides out of shipping archives (#4191)\n• [Agent] fix: accept the existing MoltenVK framework link on Catalyst (#4192)\n• build: adopt eight switchable Dolphin interpreter paths (#4189)\n• build: sync native Mac library and merged core revisions (#4185)\n• build: adopt the verified Dolphin JITless core for TestFlight (#4186)\n• build: adopt native macOS media, theme and core API fixes (#4184)\n• build: sync shipping macOS 14 core pins after remote migration (#4183)\n• build: pin PVThemes with native AppKit support (#4182)\n• build: align the macOS minimum across all core packages (#4181)\n• refactor: resolve 17 shipping core wrappers, PVUI, PVLibraryKit and the retro bridge remotely (#4180)\n• [Agent] build(deps): update shared packages (#4179)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build 19db01d · 2026-12-29\n\nChanges in this build:\n• build(cores): PVUI: e2ca3009 -> 8109b24a\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827880737,
+          "size": 828001059,
           "minOSVersion": "17.0"
         }
       ],
@@ -174,6 +226,18 @@
       "versions": [
         {
           "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798549284",
+          "buildVersion": "1798549284",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798549284) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798549284/iFly-1.0.0-1798549284.ipa",
+          "size": 111803744,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "marketingVersion": "1.0.0+1798543892",
           "buildVersion": "1798543892",
           "date": "2026-12-29",
@@ -216,18 +280,6 @@
           "localizedDescription": "iFly 1.0.0 (build 1798449789) for iOS",
           "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798449789/iFly-1.0.0-1798449789.ipa",
           "size": 111657873,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798275649",
-          "buildVersion": "1798275649",
-          "date": "2026-12-26",
-          "localizedDescription": "iFly 1.0.0 (build 1798275649) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798275649/iFly-1.0.0-1798275649.ipa",
-          "size": 111652734,
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
@@ -462,32 +514,6 @@
         17399661,
         "sha256:15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
         "2026-12-16T06:09:21Z"
-      ]
-    },
-    {
-      "name": "AIRI",
-      "bundleIdentifier": "ai.moeru.airi-pocket",
-      "developerName": "moeru-ai",
-      "localizedDescription": "## v0.16.2 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat and cards\r\n\r\n- Recipes can now bring interactive cards right into chat bubbles—timers, trackers, small games, and more—that keep their state even after you close or reopen the window. When a recipe update would drop stored data, AIRI asks for your approval first.\r\n- Tool cards are now tracked per result shape instead of one card per tool, so a tool that returns different kinds of results (such as a list vs. an error) no longer overwrites its own card. Image journal results and terminal or background task notices now render as cards too, and Settings > Tool Cards groups cards by tool in a cleaner multi-column layout.\r\n\r\n#### Mobile voice input\r\n\r\n- On mobile web and AIRI Pocket, tapping the microphone switches straight into a hold-to-talk bar. Holding opens a full-screen waveform overlay where you can release to send (with live speech-to-text transcription streaming inside the voice bubble), slide up-left to cancel, or slide up-right to turn your speech into editable text in the input box.\r\n\r\n#### Characters, memory, and imports\r\n\r\n- Long-term character memories now sync across devices under your account (including saved dates and imported memories) when sync is turned on. Resetting local data or restoring a backup will not accidentally delete synced memories.\r\n- Chat and memory migration now supports **DeepSeek**, **Grok**, and **SillyTavern** (`.jsonl`, including Character.AI chats exported in SillyTavern format), while preserving original single-file names on import.\r\n- When importing memories from another AI app, your chat model now checks the split before saving so headings, closing lines, and entries with nested lists stay intact instead of splitting into scattered memories.\r\n\r\n#### Desktop\r\n\r\n- Command and Computer Use approvals now happen directly inside chat bubbles as approval cards rather than popping up separate windows. The desktop tools menu explains each mode in place and remembers your chosen grant mode by default. When no chat window is focused, a system notification takes you straight to the pending approval card.\r\n\r\n#### Performance\r\n\r\n- Live2D rendering now shares WebGL buffers and shader setup across adjacent meshes with matching state, lowering per-frame rendering cost while preserving draw order and translucent edges.\r\n\r\n### Bug fixes\r\n\r\n- When a desktop Computer Use action or MCP tool call is interrupted and its outcome is unknown, AIRI no longer assumes it failed before running or blindly replays it. It keeps the outcome unknown and surfaces the available evidence so you can review before retrying.\r\n- Computer Use task memory now retains partial updates (such as an initial plan, assumption, or failure reason) instead of falling back to the previously completed task.\r\n- Voice message waveforms now redraw properly when switching between light and dark themes.\r\n\r\n### To contributors\r\n\r\n- Intel macOS desktop release builds now skip Homebrew (avoiding 6-hour source compilations of `canvas` dependencies) and cap stuck build jobs at 120 minutes.\r\n- Shared action checks and simplified screenshot handling in `computer-use-mcp`.\r\n- Updated the Nix `pnpmDeps` hash and README stable download links for `v0.16.1`.\r\n\r\n**Full Changelog**: https://github.com/moeru-ai/airi/compare/v0.16.1...v0.16.2\r\n",
-      "iconURL": "https://github.com/moeru-ai.png",
-      "versions": [
-        {
-          "version": "0.16.2",
-          "date": "2026-12-15T09:17:56Z",
-          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2_.40.-ios.ipa",
-          "size": 180299482,
-          "localizedDescription": "## v0.16.2 Highlights\r\n\r\n### Product updates\r\n\r\n#### Chat and cards\r\n\r\n- Recipes can now bring interactive cards right into chat bubbles—timers, trackers, small games, and more—that keep their state even after you close or reopen the window. When a recipe update would drop stored data, AIRI asks for your approval first.\r\n- Tool cards are now tracked per result shape instead of one card per tool, so a tool that returns different kinds of results (such as a list vs. an error) no longer overwrites its own card. Image journal results and terminal or background task notices now render as cards too, and Settings > Tool Cards groups cards by tool in a cleaner multi-column layout.\r\n\r\n#### Mobile voice input\r\n\r\n- On mobile web and AIRI Pocket, tapping the microphone switches straight into a hold-to-talk bar. Holding opens a full-screen waveform overlay where you can release to send (with live speech-to-text transcription streaming inside the voice bubble), slide up-left to cancel, or slide up-right to turn your speech into editable text in the input box.\r\n\r\n#### Characters, memory, and imports\r\n\r\n- Long-term character memories now sync across devices under your account (including saved dates and imported memories) when sync is turned on. Resetting local data or restoring a backup will not accidentally delete synced memories.\r\n- Chat and memory migration now supports **DeepSeek**, **Grok**, and **SillyTavern** (`.jsonl`, including Character.AI chats exported in SillyTavern format), while preserving original single-file names on import.\r\n- When importing memories from another AI app, your chat model now checks the split before saving so headings, closing lines, and entries with nested lists stay intact instead of splitting into scattered memories.\r\n\r\n#### Desktop\r\n\r\n- Command and Computer Use approvals now happen directly inside chat bubbles as approval cards rather than popping up separate windows. The desktop tools menu explains each mode in place and remembers your chosen grant mode by default. When no chat window is focused, a system notification takes you straight to the pending approval card.\r\n\r\n#### Performance\r\n\r\n- Live2D rendering now shares WebGL buffers and shader setup across adjacent meshes with matching state, lowering per-frame rendering cost while preserving draw order and translucent edges.\r\n\r\n### Bug fixes\r\n\r\n- When a desktop Computer Use action or MCP tool call is interrupted and its outcome is unknown, AIRI no longer assumes it failed before running or blindly replays it. It keeps the outcome unknown and surfaces the available evidence so you can review before retrying.\r\n- Computer Use task memory now retains partial updates (such as an initial plan, assumption, or failure reason) instead of falling back to the previously completed task.\r\n- Voice message waveforms now redraw properly when switching between light and dark themes.\r\n\r\n### To contributors\r\n\r\n- Intel macOS desktop release builds now skip Homebrew (avoiding 6-hour source compilations of `canvas` dependencies) and cap stuck build jobs at 120 minutes.\r\n- Shared action checks and simplified screenshot handling in `computer-use-mcp`.\r\n- Updated the Nix `pnpmDeps` hash and README stable download links for `v0.16.1`.\r\n\r\n**Full Changelog**: https://github.com/moeru-ai/airi/compare/v0.16.1...v0.16.2\r\n",
-          "isPrerelease": false,
-          "buildVersion": "40",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "moeru-ai/airi",
-      "githubAsset": [
-        "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2_.40.-ios.ipa",
-        180299482,
-        "sha256:28a0935c7e3686714c4b107c5ef537b5bdb44f7a92264ccb7e4f2045c233a6c8",
-        "2026-12-15T09:36:49Z"
       ]
     },
     {
@@ -882,32 +908,6 @@
         16783711,
         "sha256:b7289977aed2e5038074dc76f117ed89d2c70f82591a94ca8ff4feb916d4ceab",
         "2026-11-18T23:56:55Z"
-      ]
-    },
-    {
-      "name": "Animeko",
-      "bundleIdentifier": "org.animeko.animeko",
-      "developerName": "open-ani",
-      "localizedDescription": "- 安全性修复，请桌面端用户立刻更新\r\n\r\n----\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.4.1\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-aarch64.dmg\r\n\r\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-universal.apk\r\n\r\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-arm64-v8a.apk\r\n\r\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-armeabi-v7a.apk\r\n\r\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-x86_64.apk\r\n\r\n[cf-win-x64]: https://d.myani.org/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[cf-win-aarch64]: https://d.myani.org/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[cf-linux-x64]: https://d.myani.org/v6.4.1/ani-6.4.1-linux-x86_64.appimage\r\n\r\n[cf-mac-x64]: https://d.myani.org/v6.4.1/ani-6.4.1-macos-x86_64.zip\r\n\r\n[cf-mac-aarch64]: https://d.myani.org/v6.4.1/ani-6.4.1-macos-aarch64.dmg\r\n\r\n[cf-ios]: https://d.myani.org/v6.4.1/ani-6.4.1.ipa\r\n\r\n[cf-android]: https://d.myani.org/v6.4.1/ani-6.4.1-universal.apk\r\n\r\n[cf-android-arm64-v8a]: https://d.myani.org/v6.4.1/ani-6.4.1-arm64-v8a.apk\r\n\r\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.4.1/ani-6.4.1-armeabi-v7a.apk\r\n\r\n[cf-android-x86_64]: https://d.myani.org/v6.4.1/ani-6.4.1-x86_64.apk\r\n\r\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-windows-x86_64.zip\r\n\r\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-windows-aarch64.zip\r\n\r\n[ghproxy-mac-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-macos-x86_64.zip\r\n\r\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-linux-x86_64.appimage\r\n\r\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-macos-aarch64.dmg\r\n\r\n[ghproxy-ios]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1.ios\r\n\r\n[ghproxy-android]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-universal.apk\r\n\r\n[ghproxy-android-arm64-v8a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-arm64-v8a.apk\r\n\r\n[ghproxy-android-armeabi-v7a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-armeabi-v7a.apk\r\n\r\n[ghproxy-android-x86_64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-x86_64.apk\r\n\r\n[github-android-tv]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-tv-6.4.1-universal.apk\r\n\r\n[github-android-tv-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-tv-6.4.1-arm64-v8a.apk\r\n\r\n[github-android-tv-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-tv-6.4.1-armeabi-v7a.apk\r\n\r\n[github-android-tv-x86_64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-tv-6.4.1-x86_64.apk\r\n\r\n[cf-android-tv]: https://d.myani.org/v6.4.1/ani-tv-6.4.1-universal.apk\r\n\r\n[cf-android-tv-arm64-v8a]: https://d.myani.org/v6.4.1/ani-tv-6.4.1-arm64-v8a.apk\r\n\r\n[cf-android-tv-armeabi-v7a]: https://d.myani.o",
-      "iconURL": "https://github.com/open-ani.png",
-      "versions": [
-        {
-          "version": "6.4.1",
-          "date": "2026-11-18T14:44:06Z",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
-          "size": 48615556,
-          "localizedDescription": "- 安全性修复，请桌面端用户立刻更新\r\n\r\n----\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.4.1\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-aarch64.dmg\r\n\r\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-universal.apk\r\n\r\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-arm64-v8a.apk\r\n\r\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-armeabi-v7a.apk\r\n\r\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-x86_64.apk\r\n\r\n[cf-win-x64]: https://d.myani.org/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[cf-win-aarch64]: https://d.myani.org/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[cf-linux-x64]: https://d.myani.org/v6.4.1/ani-6.4.1-linux-x86_64.appimage\r\n\r\n[cf-mac-x64]: https://d.myani.org/v6.4.1/ani-6.4.1-macos-x86_64.zip\r\n\r\n[cf-mac-aarch64]: https://d.myani.org/v6.4.1/ani-6.4.1-macos-aarch64.dmg\r\n\r\n[cf-ios]: https://d.myani.org/v6.4.1/ani-6.4.1.ipa\r\n\r\n[cf-android]: https://d.myani.org/v6.4.1/ani-6.4.1-universal.apk\r\n\r\n[cf-android-arm64-v8a]: https://d.myani.org/v6.4.1/ani-6.4.1-arm64-v8a.apk\r\n\r\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.4.1/ani-6.4.1-armeabi-v7a.apk\r\n\r\n[cf-android-x86_64]: https://d.myani.org/v6.4.1/ani-6.4.1-x86_64.apk\r\n\r\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-windows-x86_64.zip\r\n\r\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-windows-aarch64.zip\r\n\r\n[ghproxy-mac-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-macos-x86_64.zip\r\n\r\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-linux-x86_64.appimage\r\n\r\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-macos-aarch64.dmg\r\n\r\n[ghproxy-ios]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1.ios\r\n\r\n[ghproxy-android]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-universal.apk\r\n\r\n[ghproxy-android-arm64-v8a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-arm64-v8a.apk\r\n\r\n[ghproxy-android-armeabi-v7a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-armeabi-v7a.apk\r\n\r\n[ghproxy-android-x86_64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.4.1%2Fani-6.4.1-x86_64.apk\r\n\r\n[github-android-tv]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-tv-6.4.1-universal.apk\r\n\r\n[github-android-tv-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-tv-6.4.1-arm64-v8a.apk\r\n\r\n[github-android-tv-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-tv-6.4.1-armeabi-v7a.apk\r\n\r\n[github-android-tv-x86_64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-tv-6.4.1-x86_64.apk\r\n\r\n[cf-android-tv]: https://d.myani.org/v6.4.1/ani-tv-6.4.1-universal.apk\r\n\r\n[cf-android-tv-arm64-v8a]: https://d.myani.org/v6.4.1/ani-tv-6.4.1-arm64-v8a.apk\r\n\r\n[cf-android-tv-armeabi-v7a]: https://d.myani.o",
-          "isPrerelease": false,
-          "buildVersion": "6.4.199",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "githubRepository": "open-ani/animeko",
-      "githubAsset": [
-        "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
-        48615556,
-        "sha256:ec279f53792f827d203f33daf59a2969b60eec6b7a3d919005a76e9ca65fd069",
-        "2026-11-18T09:08:34Z"
       ]
     },
     {

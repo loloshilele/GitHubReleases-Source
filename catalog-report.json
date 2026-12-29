@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:48:04.388948+00:00",
+  "generated_at": "2026-12-29T21:38:03.149850+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -437,8 +437,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 292,
-      "eligible_releases": 290,
+      "releases_scanned": 293,
+      "eligible_releases": 291,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -705,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 220,
-      "eligible_releases": 194,
+      "releases_scanned": 221,
+      "eligible_releases": 195,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -733,8 +733,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 97,
-      "eligible_releases": 97,
+      "releases_scanned": 98,
+      "eligible_releases": 98,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -776,7 +776,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 58,
-      "eligible_releases": 44,
+      "eligible_releases": 43,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -935,7 +935,7 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 102,
+      "releases_scanned": 103,
       "eligible_releases": 39,
       "status": "included",
       "attempts": 1,
@@ -943,7 +943,7 @@
         {
           "name": "AIRI",
           "bundleIdentifier": "ai.moeru.airi-pocket",
-          "version": "0.16.2"
+          "version": "0.17.2"
         }
       ],
       "retained_apps": 0
@@ -981,15 +981,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 249,
-      "eligible_releases": 18,
+      "releases_scanned": 250,
+      "eligible_releases": 19,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Animeko",
           "bundleIdentifier": "org.animeko.animeko",
-          "version": "6.4.1"
+          "version": "6.5.0"
         }
       ],
       "retained_apps": 0
@@ -1072,8 +1072,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-29T12:48:04.388948+00:00",
+    "last_complete_scan_at": "2026-12-29T21:38:03.149850+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52523768337"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52619156847"
 }
