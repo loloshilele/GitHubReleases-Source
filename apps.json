@@ -26,12 +26,45 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1761",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T09:02:50Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1761.ipa",
+          "size": 145951420,
+          "localizedDescription": "iCube nightly #1761 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1752",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T08:35:48Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1752/Non-Jailbroken.ipa",
+          "size": 145950349,
+          "localizedDescription": "iCube nightly #1752 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1744",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T04:03:13Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1744/Non-Jailbroken.ipa",
+          "size": 145958395,
+          "localizedDescription": "iCube nightly #1744 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1743",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-29T02:29:11Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1743.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1743/Non-Jailbroken.ipa",
           "size": 145956949,
           "localizedDescription": "iCube nightly #1743 · unsigned iOS build"
         },
@@ -45,39 +78,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1741/Non-Jailbroken.ipa",
           "size": 145958398,
           "localizedDescription": "iCube nightly #1741 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1739",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-29T00:45:03Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1739/Non-Jailbroken.ipa",
-          "size": 145952909,
-          "localizedDescription": "iCube nightly #1739 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1737",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-28T12:42:28Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1737/Non-Jailbroken.ipa",
-          "size": 145929562,
-          "localizedDescription": "iCube nightly #1737 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1736",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-28T12:10:28Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1736/Non-Jailbroken.ipa",
-          "size": 145922715,
-          "localizedDescription": "iCube nightly #1736 · unsigned iOS build"
         }
       ]
     },
@@ -85,15 +85,15 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />\r\n",
+      "localizedDescription": "```js\r\n\r\n1.改进：“玻璃”的效果\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ea73982-0074-4477-a789-fd6a841dbd79\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4e20142e-e2f9-401e-976f-f6be4484fbd3\" />\r\n",
       "iconURL": "https://github.com/pxx917144686.png",
       "versions": [
         {
-          "version": "3.3.6",
-          "date": "2026-12-28T14:57:59Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
-          "size": 69202119,
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />\r\n",
+          "version": "3.3.7",
+          "date": "2026-12-29T06:59:28Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+          "size": 69202904,
+          "localizedDescription": "```js\r\n\r\n1.改进：“玻璃”的效果\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ea73982-0074-4477-a789-fd6a841dbd79\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4e20142e-e2f9-401e-976f-f6be4484fbd3\" />\r\n",
           "isPrerelease": false,
           "buildVersion": "1",
           "minOSVersion": "17.0"
@@ -101,36 +101,10 @@
       ],
       "githubRepository": "pxx917144686/APP",
       "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
-        69202119,
-        "sha256:997d120795cfc85cb9e4424647af225c057788b23370312e80bd14f183f8f299",
-        "2026-12-28T14:56:58Z"
-      ]
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\r\n- 我的页面新增近 7 天观看统计\r\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\r\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\r\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\r\n- 修复时间表切换季度后未回到顶部的问题",
-      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
-      "versions": [
-        {
-          "version": "2.5.2",
-          "date": "2026-12-28T12:51:57Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
-          "size": 31508308,
-          "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\r\n- 我的页面新增近 7 天观看统计\r\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\r\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\r\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\r\n- 修复时间表切换季度后未回到顶部的问题",
-          "isPrerelease": false,
-          "buildVersion": "20502",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "Predidit/Kazumi",
-      "githubAsset": [
-        "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
-        31508308,
-        "sha256:9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6",
-        "2026-12-28T12:51:38Z"
+        "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+        69202904,
+        "sha256:51a9bcb826637942eaafc49967910b5bd571ec9dec8629a85edb37241b2bae2f",
+        "2026-12-29T06:59:25Z"
       ]
     },
     {
@@ -145,12 +119,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11843",
-          "marketingVersion": "3.4.0-alpha.20261228.d8e0c92",
-          "date": "2026-12-28",
-          "localizedDescription": "Alpha build d8e0c92 · 2026-12-28\n\nChanges in this build:\n• [Agent] build(cores): update core engines (#4178)\n• [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD (#4176)\n• [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots (#4177)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11864",
+          "marketingVersion": "3.4.0-alpha.20261229.04de91b",
+          "date": "2026-12-29",
+          "localizedDescription": "Alpha build 04de91b · 2026-12-29\n\nChanges in this build:\n• [Agent] Drop HexColors and remove the EmuSkins macro approval (#4199)\n• feat: open Game Boy cartridges from Finder in the native Mac host (#4200)\n• fix: respect gamepad priority in the native Mac host (#4197)\n• [Agent] fix: register the pinned HexColors macro for EmuSkins archives (#4198)\n• ci: restore pinned PPSSPP dependencies after interrupted checkouts (#4193)\n• [Agent] build(cores): update core engines (#4190)\n• feat: run Game Boy cartridges in a native AppKit and Metal host (#4188)\n• fix: validate each SwiftGen template path in SDK wrappers (#4187)\n• [Agent] fix: align the EmuSkins lockfile with PVUI (#4196)\n• build: add spm-refresh to repair missing SwiftPM pins without resetting caches\n• [Agent] fix: keep local package overrides out of shipping archives (#4191)\n• [Agent] fix: accept the existing MoltenVK framework link on Catalyst (#4192)\n• build: adopt eight switchable Dolphin interpreter paths (#4189)\n• build: sync native Mac library and merged core revisions (#4185)\n• build: adopt the verified Dolphin JITless core for TestFlight (#4186)\n• build: adopt native macOS media, theme and core API fixes (#4184)\n• build: sync shipping macOS 14 core pins after remote migration (#4183)\n• build: pin PVThemes with native AppKit support (#4182)\n• build: align the macOS minimum across all core packages (#4181)\n• refactor: resolve 17 shipping core wrappers, PVUI, PVLibraryKit and the retro bridge remotely (#4180)\n• [Agent] build(deps): update shared packages (#4179)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827945921,
+          "size": 827880737,
           "minOSVersion": "17.0"
         }
       ],
@@ -200,6 +174,42 @@
       "versions": [
         {
           "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798543892",
+          "buildVersion": "1798543892",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798543892) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798543892/iFly-1.0.0-1798543892.ipa",
+          "size": 111694797,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798539053",
+          "buildVersion": "1798539053",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798539053) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798539053/iFly-1.0.0-1798539053.ipa",
+          "size": 111672608,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798537837",
+          "buildVersion": "1798537837",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798537837) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798537837/iFly-1.0.0-1798537837.ipa",
+          "size": 111657490,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "marketingVersion": "1.0.0+1798449789",
           "buildVersion": "1798449789",
           "date": "2026-12-28",
@@ -221,43 +231,33 @@
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798269532",
-          "buildVersion": "1798269532",
-          "date": "2026-12-26",
-          "localizedDescription": "iFly 1.0.0 (build 1798269532) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798269532/iFly-1.0.0-1798269532.ipa",
-          "size": 111622574,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798265532",
-          "buildVersion": "1798265532",
-          "date": "2026-12-26",
-          "localizedDescription": "iFly 1.0.0 (build 1798265532) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798265532/iFly-1.0.0-1798265532.ipa",
-          "size": 111593032,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798213257",
-          "buildVersion": "1798213257",
-          "date": "2026-12-25",
-          "localizedDescription": "iFly 1.0.0 (build 1798213257) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798213257/iFly-1.0.0-1798213257.ipa",
-          "size": 111593803,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
         }
+      ]
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\r\n- 我的页面新增近 7 天观看统计\r\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\r\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\r\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\r\n- 修复时间表切换季度后未回到顶部的问题",
+      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-28T12:51:57Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308,
+          "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\r\n- 我的页面新增近 7 天观看统计\r\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\r\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\r\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\r\n- 修复时间表切换季度后未回到顶部的问题",
+          "isPrerelease": false,
+          "buildVersion": "20502",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "Predidit/Kazumi",
+      "githubAsset": [
+        "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+        31508308,
+        "sha256:9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6",
+        "2026-12-28T12:51:38Z"
       ]
     },
     {
