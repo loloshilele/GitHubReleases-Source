@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:16:41.622968+00:00",
+  "generated_at": "2026-12-30T06:50:01.397512+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -300,8 +300,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 3,
-      "eligible_releases": 3,
+      "releases_scanned": 4,
+      "eligible_releases": 4,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 148,
-      "eligible_releases": 148,
+      "releases_scanned": 149,
+      "eligible_releases": 149,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -733,8 +733,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 98,
-      "eligible_releases": 98,
+      "releases_scanned": 99,
+      "eligible_releases": 99,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -981,15 +981,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 250,
-      "eligible_releases": 19,
+      "releases_scanned": 251,
+      "eligible_releases": 20,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Animeko",
           "bundleIdentifier": "org.animeko.animeko",
-          "version": "6.5.0"
+          "version": "6.5.1"
         }
       ],
       "retained_apps": 0
@@ -1072,8 +1072,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-29T22:16:41.622968+00:00",
+    "last_complete_scan_at": "2026-12-30T06:50:01.397512+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52625521940"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52697733937"
 }
