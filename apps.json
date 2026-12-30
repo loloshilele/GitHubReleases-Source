@@ -5,6 +5,32 @@
   "iconURL": "https://loloshilele.github.io/GitHubReleases-Source/source-icon.jpg",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10e32f51-ac2c-48ea-b3b4-86636f6fcdaf\" />\r\n\r\n",
+      "iconURL": "https://github.com/pxx917144686.png",
+      "versions": [
+        {
+          "version": "3.3.8",
+          "date": "2026-12-30T12:09:07Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "size": 69218408,
+          "localizedDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10e32f51-ac2c-48ea-b3b4-86636f6fcdaf\" />\r\n\r\n",
+          "isPrerelease": false,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "githubRepository": "pxx917144686/APP",
+      "githubAsset": [
+        "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+        69218408,
+        "sha256:c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c",
+        "2026-12-30T12:08:14Z"
+      ]
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -26,58 +52,58 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1806",
+          "buildVersion": "1858",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-30T05:47:01Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1806.ipa",
-          "size": 146075518,
-          "localizedDescription": "iCube nightly #1806 · unsigned iOS build"
+          "date": "2026-12-30T10:19:34Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1858.ipa",
+          "size": 146099530,
+          "localizedDescription": "iCube nightly #1858 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1783",
+          "buildVersion": "1855",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-30T04:32:36Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1783/Non-Jailbroken.ipa",
-          "size": 146062981,
-          "localizedDescription": "iCube nightly #1783 · unsigned iOS build"
+          "date": "2026-12-30T09:51:32Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1855/Non-Jailbroken.ipa",
+          "size": 146095846,
+          "localizedDescription": "iCube nightly #1855 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1781",
+          "buildVersion": "1851",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-30T03:20:24Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1781/Non-Jailbroken.ipa",
-          "size": 146061716,
-          "localizedDescription": "iCube nightly #1781 · unsigned iOS build"
+          "date": "2026-12-30T09:22:34Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1851/Non-Jailbroken.ipa",
+          "size": 146093034,
+          "localizedDescription": "iCube nightly #1851 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1780",
+          "buildVersion": "1844",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-30T02:06:53Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1780/Non-Jailbroken.ipa",
-          "size": 146061997,
-          "localizedDescription": "iCube nightly #1780 · unsigned iOS build"
+          "date": "2026-12-30T08:26:01Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1844/Non-Jailbroken.ipa",
+          "size": 146080628,
+          "localizedDescription": "iCube nightly #1844 · unsigned iOS build"
         },
         {
           "version": "1.0.0",
-          "buildVersion": "1770",
+          "buildVersion": "1834",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-29T20:33:54Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1770/Non-Jailbroken.ipa",
-          "size": 146054768,
-          "localizedDescription": "iCube nightly #1770 · unsigned iOS build"
+          "date": "2026-12-30T07:39:15Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1834/Non-Jailbroken.ipa",
+          "size": 146092996,
+          "localizedDescription": "iCube nightly #1834 · unsigned iOS build"
         }
       ]
     },
@@ -119,12 +145,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11879",
-          "marketingVersion": "3.4.0-alpha.20261230.ad50498",
+          "buildVersion": "11884",
+          "marketingVersion": "3.4.0-alpha.20261230.bc3c4e8",
           "date": "2026-12-30",
-          "localizedDescription": "Alpha build ad50498 · 2026-12-30\n\nChanges in this build:\n• fix: adopt PVUI Plus restore and console palette fixes (#4215)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build bc3c4e8 · 2026-12-30\n\nChanges in this build:\n• fix: pin the merged PVUI revision with ECS compatibility and screen effects fixes\n• fix: align services across Tuist, shipping and PVUI for ECS 0.3.7\n• fix: synchronize shipping package revisions with tvOS imports and shared ECS 0.3.7\n• fix: adopt tvOS settings navigation and first-launch server import fixes\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828091710,
+          "size": 828138587,
           "minOSVersion": "17.0"
         }
       ],
@@ -153,58 +179,6 @@
       }
     },
     {
-      "name": "AIRI",
-      "bundleIdentifier": "ai.moeru.airi-pocket",
-      "developerName": "moeru-ai",
-      "localizedDescription": "## v0.17.2 Highlights\n\n> This is the first stable release of AIRI 0.17. If you are updating from v0.16.2, also read the [v0.17.0](https://github.com/moeru-ai/airi/releases/tag/v0.17.0) and [v0.17.1](https://github.com/moeru-ai/airi/releases/tag/v0.17.1) notes. They cover local profiles, recipes and slash commands, thinking levels, and more.\n\n### OpenAI speech keeps working after January 6\n\nOpenAI will shut down the `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` speech models on 2027-01-06. AIRI now generates OpenAI speech through the OpenAI Realtime API, so your character keeps talking after that date.\n\n- You do not need to change anything. If you picked one of the old models, AIRI switches it to its new replacement for you.\n- OpenAI notes that Realtime speech can differ slightly from the exact text in some words.\n\n### Product updates\n\n#### Chat and cards\n\n- You can now move a card from a reply to a small window of its own on the desktop, so a board game or a timer list stays in view while you chat. **Move to chat** puts it back.\n- Long conversations are now always compacted in the background. Previously, a long chat with screenshots could hit the size limit and fail with an error. The experimental switch for this is gone because there was no good reason to turn it off.\n- Characters now decide for themselves when a sticker fits the chat. **Sticker frequency** is now Occasionally, Sometimes, or Often.\n- Claude Opus 5.6 and Claude Sonnet 5.6 are now available, and images you send in chat now go to Claude directly.\n\n#### Desktop\n\n- The sign-in button in the chat window did nothing. It now opens sign-in.\n- Dock buttons now sit closer together, with one hover highlight that slides between them.\n- Opening or resizing a card window no longer fails on odd sizes.\n- The Godot stage now exports and launches on both Apple silicon and Intel Macs.\n- Desktop windows now run in the Electron sandbox for a safer default setup.\n\n#### Speech and voice\n\n- OpenAI-compatible speech servers that stream PCM audio or answer with WAV now play correctly. You can set the stream mode and the PCM sample rate in the provider settings.\n- The AIRI Cloud voice list no longer disappears after your sign-in refreshes.\n- After a wake phrase, voice input could stay stuck listening. It now ends when you stop talking.\n- Local audio providers that do not have a working settings page yet are hidden for now.\n\n#### Tools and MCP\n\n- Chats with an external MCP server connected can use its tools again.\n- MCP settings now refresh when a server changes its tools.\n- AIRI no longer looks up the same MCP tools again and again within one reply.\n- After an interrupted reply left a tool call without a result, some providers rejected every later message in that chat. That chat works again.\n- Stopping a Claude reply now also stops a retry that was still on its way.\n\n#### Avatar\n\n- Live2D models now have **Tracking smoothing**, **Head movement**, and **Eye movement** settings under Animation, so you can make cursor tracking calmer.\n- MMD models now use three-mmd 0.2.0-beta.5.\n\n### To developers\n\n- The Discord bot now logs messages that it drops while the AIRI client is disconnected.\n\n### To contributors\n\n- Desktop release builds now reuse the built bundle and package platforms in parallel. Flatpak builds run outside the workspace, and the Hugging Face Spaces deploy builds only the web app.\n- UnoCSS attributify syntax is replaced with class attributes, and `presetAttributify` is removed.\n- The Chrome Prompt API package now uses xsai v1.\n- The macOS Godot export check passes the binary to `lipo` in the right order again, which fixes nightly Mac builds.\n",
-      "iconURL": "https://github.com/moeru-ai.png",
-      "versions": [
-        {
-          "version": "0.17.2",
-          "date": "2026-12-29T13:34:09Z",
-          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2_.43.-ios.ipa",
-          "size": 189367214,
-          "localizedDescription": "## v0.17.2 Highlights\n\n> This is the first stable release of AIRI 0.17. If you are updating from v0.16.2, also read the [v0.17.0](https://github.com/moeru-ai/airi/releases/tag/v0.17.0) and [v0.17.1](https://github.com/moeru-ai/airi/releases/tag/v0.17.1) notes. They cover local profiles, recipes and slash commands, thinking levels, and more.\n\n### OpenAI speech keeps working after January 6\n\nOpenAI will shut down the `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` speech models on 2027-01-06. AIRI now generates OpenAI speech through the OpenAI Realtime API, so your character keeps talking after that date.\n\n- You do not need to change anything. If you picked one of the old models, AIRI switches it to its new replacement for you.\n- OpenAI notes that Realtime speech can differ slightly from the exact text in some words.\n\n### Product updates\n\n#### Chat and cards\n\n- You can now move a card from a reply to a small window of its own on the desktop, so a board game or a timer list stays in view while you chat. **Move to chat** puts it back.\n- Long conversations are now always compacted in the background. Previously, a long chat with screenshots could hit the size limit and fail with an error. The experimental switch for this is gone because there was no good reason to turn it off.\n- Characters now decide for themselves when a sticker fits the chat. **Sticker frequency** is now Occasionally, Sometimes, or Often.\n- Claude Opus 5.6 and Claude Sonnet 5.6 are now available, and images you send in chat now go to Claude directly.\n\n#### Desktop\n\n- The sign-in button in the chat window did nothing. It now opens sign-in.\n- Dock buttons now sit closer together, with one hover highlight that slides between them.\n- Opening or resizing a card window no longer fails on odd sizes.\n- The Godot stage now exports and launches on both Apple silicon and Intel Macs.\n- Desktop windows now run in the Electron sandbox for a safer default setup.\n\n#### Speech and voice\n\n- OpenAI-compatible speech servers that stream PCM audio or answer with WAV now play correctly. You can set the stream mode and the PCM sample rate in the provider settings.\n- The AIRI Cloud voice list no longer disappears after your sign-in refreshes.\n- After a wake phrase, voice input could stay stuck listening. It now ends when you stop talking.\n- Local audio providers that do not have a working settings page yet are hidden for now.\n\n#### Tools and MCP\n\n- Chats with an external MCP server connected can use its tools again.\n- MCP settings now refresh when a server changes its tools.\n- AIRI no longer looks up the same MCP tools again and again within one reply.\n- After an interrupted reply left a tool call without a result, some providers rejected every later message in that chat. That chat works again.\n- Stopping a Claude reply now also stops a retry that was still on its way.\n\n#### Avatar\n\n- Live2D models now have **Tracking smoothing**, **Head movement**, and **Eye movement** settings under Animation, so you can make cursor tracking calmer.\n- MMD models now use three-mmd 0.2.0-beta.5.\n\n### To developers\n\n- The Discord bot now logs messages that it drops while the AIRI client is disconnected.\n\n### To contributors\n\n- Desktop release builds now reuse the built bundle and package platforms in parallel. Flatpak builds run outside the workspace, and the Hugging Face Spaces deploy builds only the web app.\n- UnoCSS attributify syntax is replaced with class attributes, and `presetAttributify` is removed.\n- The Chrome Prompt API package now uses xsai v1.\n- The macOS Godot export check passes the binary to `lipo` in the right order again, which fixes nightly Mac builds.\n",
-          "isPrerelease": false,
-          "buildVersion": "43",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "githubRepository": "moeru-ai/airi",
-      "githubAsset": [
-        "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2_.43.-ios.ipa",
-        189367214,
-        "sha256:c6f44e8c4f4f2059adfae9ded1627d4c3aa45e2d4490fa257eb19d53f69e9dfb",
-        "2026-12-29T13:45:54Z"
-      ]
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "```js\r\n\r\n1.改进：“玻璃”的效果\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ea73982-0074-4477-a789-fd6a841dbd79\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4e20142e-e2f9-401e-976f-f6be4484fbd3\" />\r\n",
-      "iconURL": "https://github.com/pxx917144686.png",
-      "versions": [
-        {
-          "version": "3.3.7",
-          "date": "2026-12-29T06:59:28Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-          "size": 69202904,
-          "localizedDescription": "```js\r\n\r\n1.改进：“玻璃”的效果\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ea73982-0074-4477-a789-fd6a841dbd79\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4e20142e-e2f9-401e-976f-f6be4484fbd3\" />\r\n",
-          "isPrerelease": false,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "githubRepository": "pxx917144686/APP",
-      "githubAsset": [
-        "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-        69202904,
-        "sha256:51a9bcb826637942eaafc49967910b5bd571ec9dec8629a85edb37241b2bae2f",
-        "2026-12-29T06:59:25Z"
-      ]
-    },
-    {
       "name": "iFly",
       "bundleIdentifier": "com.joemattiello.iFly",
       "developerName": "Provenance Emu",
@@ -224,6 +198,42 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798608396",
+          "buildVersion": "1798608396",
+          "date": "2026-12-30",
+          "localizedDescription": "iFly 1.0.0 (build 1798608396) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798608396/iFly-1.0.0-1798608396.ipa",
+          "size": 111769622,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798594605",
+          "buildVersion": "1798594605",
+          "date": "2026-12-30",
+          "localizedDescription": "iFly 1.0.0 (build 1798594605) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798594605/iFly-1.0.0-1798594605.ipa",
+          "size": 111765817,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798586458",
+          "buildVersion": "1798586458",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798586458) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798586458/iFly-1.0.0-1798586458.ipa",
+          "size": 111769615,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0",
           "marketingVersion": "1.0.0+1798570127",
@@ -247,43 +257,33 @@
           "minOSVersion": "17.4",
           "platform": "iOS",
           "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798549284",
-          "buildVersion": "1798549284",
-          "date": "2026-12-29",
-          "localizedDescription": "iFly 1.0.0 (build 1798549284) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798549284/iFly-1.0.0-1798549284.ipa",
-          "size": 111803744,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798543892",
-          "buildVersion": "1798543892",
-          "date": "2026-12-29",
-          "localizedDescription": "iFly 1.0.0 (build 1798543892) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798543892/iFly-1.0.0-1798543892.ipa",
-          "size": 111694797,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
-        },
-        {
-          "version": "1.0.0",
-          "marketingVersion": "1.0.0+1798539053",
-          "buildVersion": "1798539053",
-          "date": "2026-12-29",
-          "localizedDescription": "iFly 1.0.0 (build 1798539053) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798539053/iFly-1.0.0-1798539053.ipa",
-          "size": 111672608,
-          "minOSVersion": "17.4",
-          "platform": "iOS",
-          "isBeta": true
         }
+      ]
+    },
+    {
+      "name": "AIRI",
+      "bundleIdentifier": "ai.moeru.airi-pocket",
+      "developerName": "moeru-ai",
+      "localizedDescription": "## v0.17.2 Highlights\n\n> This is the first stable release of AIRI 0.17. If you are updating from v0.16.2, also read the [v0.17.0](https://github.com/moeru-ai/airi/releases/tag/v0.17.0) and [v0.17.1](https://github.com/moeru-ai/airi/releases/tag/v0.17.1) notes. They cover local profiles, recipes and slash commands, thinking levels, and more.\n\n### OpenAI speech keeps working after January 6\n\nOpenAI will shut down the `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` speech models on 2027-01-06. AIRI now generates OpenAI speech through the OpenAI Realtime API, so your character keeps talking after that date.\n\n- You do not need to change anything. If you picked one of the old models, AIRI switches it to its new replacement for you.\n- OpenAI notes that Realtime speech can differ slightly from the exact text in some words.\n\n### Product updates\n\n#### Chat and cards\n\n- You can now move a card from a reply to a small window of its own on the desktop, so a board game or a timer list stays in view while you chat. **Move to chat** puts it back.\n- Long conversations are now always compacted in the background. Previously, a long chat with screenshots could hit the size limit and fail with an error. The experimental switch for this is gone because there was no good reason to turn it off.\n- Characters now decide for themselves when a sticker fits the chat. **Sticker frequency** is now Occasionally, Sometimes, or Often.\n- Claude Opus 5.6 and Claude Sonnet 5.6 are now available, and images you send in chat now go to Claude directly.\n\n#### Desktop\n\n- The sign-in button in the chat window did nothing. It now opens sign-in.\n- Dock buttons now sit closer together, with one hover highlight that slides between them.\n- Opening or resizing a card window no longer fails on odd sizes.\n- The Godot stage now exports and launches on both Apple silicon and Intel Macs.\n- Desktop windows now run in the Electron sandbox for a safer default setup.\n\n#### Speech and voice\n\n- OpenAI-compatible speech servers that stream PCM audio or answer with WAV now play correctly. You can set the stream mode and the PCM sample rate in the provider settings.\n- The AIRI Cloud voice list no longer disappears after your sign-in refreshes.\n- After a wake phrase, voice input could stay stuck listening. It now ends when you stop talking.\n- Local audio providers that do not have a working settings page yet are hidden for now.\n\n#### Tools and MCP\n\n- Chats with an external MCP server connected can use its tools again.\n- MCP settings now refresh when a server changes its tools.\n- AIRI no longer looks up the same MCP tools again and again within one reply.\n- After an interrupted reply left a tool call without a result, some providers rejected every later message in that chat. That chat works again.\n- Stopping a Claude reply now also stops a retry that was still on its way.\n\n#### Avatar\n\n- Live2D models now have **Tracking smoothing**, **Head movement**, and **Eye movement** settings under Animation, so you can make cursor tracking calmer.\n- MMD models now use three-mmd 0.2.0-beta.5.\n\n### To developers\n\n- The Discord bot now logs messages that it drops while the AIRI client is disconnected.\n\n### To contributors\n\n- Desktop release builds now reuse the built bundle and package platforms in parallel. Flatpak builds run outside the workspace, and the Hugging Face Spaces deploy builds only the web app.\n- UnoCSS attributify syntax is replaced with class attributes, and `presetAttributify` is removed.\n- The Chrome Prompt API package now uses xsai v1.\n- The macOS Godot export check passes the binary to `lipo` in the right order again, which fixes nightly Mac builds.\n",
+      "iconURL": "https://github.com/moeru-ai.png",
+      "versions": [
+        {
+          "version": "0.17.2",
+          "date": "2026-12-29T13:34:09Z",
+          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2_.43.-ios.ipa",
+          "size": 189367214,
+          "localizedDescription": "## v0.17.2 Highlights\n\n> This is the first stable release of AIRI 0.17. If you are updating from v0.16.2, also read the [v0.17.0](https://github.com/moeru-ai/airi/releases/tag/v0.17.0) and [v0.17.1](https://github.com/moeru-ai/airi/releases/tag/v0.17.1) notes. They cover local profiles, recipes and slash commands, thinking levels, and more.\n\n### OpenAI speech keeps working after January 6\n\nOpenAI will shut down the `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` speech models on 2027-01-06. AIRI now generates OpenAI speech through the OpenAI Realtime API, so your character keeps talking after that date.\n\n- You do not need to change anything. If you picked one of the old models, AIRI switches it to its new replacement for you.\n- OpenAI notes that Realtime speech can differ slightly from the exact text in some words.\n\n### Product updates\n\n#### Chat and cards\n\n- You can now move a card from a reply to a small window of its own on the desktop, so a board game or a timer list stays in view while you chat. **Move to chat** puts it back.\n- Long conversations are now always compacted in the background. Previously, a long chat with screenshots could hit the size limit and fail with an error. The experimental switch for this is gone because there was no good reason to turn it off.\n- Characters now decide for themselves when a sticker fits the chat. **Sticker frequency** is now Occasionally, Sometimes, or Often.\n- Claude Opus 5.6 and Claude Sonnet 5.6 are now available, and images you send in chat now go to Claude directly.\n\n#### Desktop\n\n- The sign-in button in the chat window did nothing. It now opens sign-in.\n- Dock buttons now sit closer together, with one hover highlight that slides between them.\n- Opening or resizing a card window no longer fails on odd sizes.\n- The Godot stage now exports and launches on both Apple silicon and Intel Macs.\n- Desktop windows now run in the Electron sandbox for a safer default setup.\n\n#### Speech and voice\n\n- OpenAI-compatible speech servers that stream PCM audio or answer with WAV now play correctly. You can set the stream mode and the PCM sample rate in the provider settings.\n- The AIRI Cloud voice list no longer disappears after your sign-in refreshes.\n- After a wake phrase, voice input could stay stuck listening. It now ends when you stop talking.\n- Local audio providers that do not have a working settings page yet are hidden for now.\n\n#### Tools and MCP\n\n- Chats with an external MCP server connected can use its tools again.\n- MCP settings now refresh when a server changes its tools.\n- AIRI no longer looks up the same MCP tools again and again within one reply.\n- After an interrupted reply left a tool call without a result, some providers rejected every later message in that chat. That chat works again.\n- Stopping a Claude reply now also stops a retry that was still on its way.\n\n#### Avatar\n\n- Live2D models now have **Tracking smoothing**, **Head movement**, and **Eye movement** settings under Animation, so you can make cursor tracking calmer.\n- MMD models now use three-mmd 0.2.0-beta.5.\n\n### To developers\n\n- The Discord bot now logs messages that it drops while the AIRI client is disconnected.\n\n### To contributors\n\n- Desktop release builds now reuse the built bundle and package platforms in parallel. Flatpak builds run outside the workspace, and the Hugging Face Spaces deploy builds only the web app.\n- UnoCSS attributify syntax is replaced with class attributes, and `presetAttributify` is removed.\n- The Chrome Prompt API package now uses xsai v1.\n- The macOS Godot export check passes the binary to `lipo` in the right order again, which fixes nightly Mac builds.\n",
+          "isPrerelease": false,
+          "buildVersion": "43",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "githubRepository": "moeru-ai/airi",
+      "githubAsset": [
+        "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2_.43.-ios.ipa",
+        189367214,
+        "sha256:c6f44e8c4f4f2059adfae9ded1627d4c3aa45e2d4490fa257eb19d53f69e9dfb",
+        "2026-12-29T13:45:54Z"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:50:01.397512+00:00",
+  "generated_at": "2026-12-30T16:17:52.882953+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -314,15 +314,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 112,
-      "eligible_releases": 88,
+      "releases_scanned": 113,
+      "eligible_releases": 89,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.3.7"
+          "version": "3.3.8"
         },
         {
           "name": "APP",
@@ -1072,8 +1072,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-30T06:50:01.397512+00:00",
+    "last_complete_scan_at": "2026-12-30T16:17:52.882953+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52697733937"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/52789711378"
 }
