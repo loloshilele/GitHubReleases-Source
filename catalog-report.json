@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:31:55.942876+00:00",
+  "generated_at": "2027-01-01T01:27:40.064167+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Illegal trailing comma before end of array: line 28 column 112 (char 3544)"
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -266,15 +266,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 41,
-      "eligible_releases": 11,
+      "releases_scanned": 42,
+      "eligible_releases": 12,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Wax",
           "bundleIdentifier": "opensource.wax",
-          "version": "1.3.21"
+          "version": "1.3.22"
         }
       ],
       "retained_apps": 0
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 150,
-      "eligible_releases": 150,
+      "releases_scanned": 151,
+      "eligible_releases": 151,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -561,8 +561,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 10,
-      "eligible_releases": 10,
+      "releases_scanned": 11,
+      "eligible_releases": 11,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -775,7 +775,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 58,
+      "releases_scanned": 59,
       "eligible_releases": 43,
       "status": "no_ipa",
       "attempts": 1,
@@ -1015,8 +1015,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 355,
-      "eligible_releases": 174,
+      "releases_scanned": 356,
+      "eligible_releases": 175,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1072,8 +1072,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2026-12-31T16:31:55.942876+00:00",
+    "last_complete_scan_at": "2027-01-01T01:27:40.064167+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53000040870"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53069119902"
 }
