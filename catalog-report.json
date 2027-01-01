@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:57:15.343861+00:00",
+  "generated_at": "2027-01-01T22:20:16.974628+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "url": "https://alt.crystall1ne.dev",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "accepted": 0
     },
     {
       "url": "https://pokemmo.eu/altstore/",
@@ -192,15 +192,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 58,
-      "eligible_releases": 40,
+      "releases_scanned": 59,
+      "eligible_releases": 41,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-          "version": "2.3.0"
+          "version": "2.4.0"
         }
       ],
       "retained_apps": 0
@@ -246,15 +246,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 88,
-      "eligible_releases": 16,
+      "releases_scanned": 89,
+      "eligible_releases": 17,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "pikapika",
           "bundleIdentifier": "opensource.pikapika",
-          "version": "1.8.32"
+          "version": "1.8.33"
         }
       ],
       "retained_apps": 0
@@ -705,7 +705,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 225,
+      "releases_scanned": 227,
       "eligible_releases": 197,
       "status": "no_ipa",
       "attempts": 1,
@@ -775,7 +775,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 60,
+      "releases_scanned": 61,
       "eligible_releases": 44,
       "status": "no_ipa",
       "attempts": 1,
@@ -831,8 +831,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 1,
-      "eligible_releases": 1,
+      "releases_scanned": 2,
+      "eligible_releases": 2,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -935,15 +935,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 103,
-      "eligible_releases": 38,
+      "releases_scanned": 104,
+      "eligible_releases": 39,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "AIRI",
           "bundleIdentifier": "ai.moeru.airi-pocket",
-          "version": "0.17.2"
+          "version": "0.17.3"
         }
       ],
       "retained_apps": 0
@@ -1015,8 +1015,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 358,
-      "eligible_releases": 176,
+      "releases_scanned": 359,
+      "eligible_releases": 177,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1071,9 +1071,9 @@
     "github_repositories": 62,
     "github_failed": 0,
     "github_included": 14,
-    "official_source_failures": 7,
-    "last_complete_scan_at": "2027-01-01T12:57:15.343861+00:00",
+    "official_source_failures": 6,
+    "last_complete_scan_at": "2027-01-01T22:20:16.974628+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53141568545"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53208402076"
 }
