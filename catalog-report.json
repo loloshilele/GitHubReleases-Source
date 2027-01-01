@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:20:15.234851+00:00",
+  "generated_at": "2027-01-01T12:57:15.343861+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "url": "https://alt.crystall1ne.dev",
-      "accepted": 0
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "url": "https://pokemmo.eu/altstore/",
@@ -705,8 +705,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 224,
-      "eligible_releases": 196,
+      "releases_scanned": 225,
+      "eligible_releases": 197,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -1015,7 +1015,7 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 357,
+      "releases_scanned": 358,
       "eligible_releases": 176,
       "status": "no_ipa",
       "attempts": 1,
@@ -1071,9 +1071,9 @@
     "github_repositories": 62,
     "github_failed": 0,
     "github_included": 14,
-    "official_source_failures": 6,
-    "last_complete_scan_at": "2027-01-01T10:20:15.234851+00:00",
+    "official_source_failures": 7,
+    "last_complete_scan_at": "2027-01-01T12:57:15.343861+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53124760588"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53141568545"
 }
