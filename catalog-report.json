@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:20:16.974628+00:00",
+  "generated_at": "2027-01-02T06:46:05.873215+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -151,7 +151,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 71,
-      "eligible_releases": 19,
+      "eligible_releases": 18,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -246,15 +246,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 89,
-      "eligible_releases": 17,
+      "releases_scanned": 90,
+      "eligible_releases": 18,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "pikapika",
           "bundleIdentifier": "opensource.pikapika",
-          "version": "1.8.33"
+          "version": "1.8.34"
         }
       ],
       "retained_apps": 0
@@ -267,7 +267,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 42,
-      "eligible_releases": 12,
+      "eligible_releases": 11,
       "status": "included",
       "attempts": 1,
       "published_apps": [
@@ -423,8 +423,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 151,
-      "eligible_releases": 151,
+      "releases_scanned": 152,
+      "eligible_releases": 152,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -437,8 +437,8 @@
       "ipa_assets": 0,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 294,
-      "eligible_releases": 292,
+      "releases_scanned": 295,
+      "eligible_releases": 293,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -706,7 +706,7 @@
       "failures": [],
       "duplicates": [],
       "releases_scanned": 227,
-      "eligible_releases": 197,
+      "eligible_releases": 199,
       "status": "no_ipa",
       "attempts": 1,
       "published_apps": [],
@@ -981,15 +981,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 252,
-      "eligible_releases": 20,
+      "releases_scanned": 253,
+      "eligible_releases": 21,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "Animeko",
           "bundleIdentifier": "org.animeko.animeko",
-          "version": "6.5.1"
+          "version": "6.5.2"
         }
       ],
       "retained_apps": 0
@@ -1072,8 +1072,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2027-01-01T22:20:16.974628+00:00",
+    "last_complete_scan_at": "2027-01-02T06:46:05.873215+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53208402076"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53261971516"
 }
