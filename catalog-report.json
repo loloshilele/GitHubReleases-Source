@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:46:05.873215+00:00",
+  "generated_at": "2027-01-02T14:52:22.600586+00:00",
   "max_age_days": 365,
   "sources": [
     {
@@ -246,15 +246,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 90,
-      "eligible_releases": 18,
+      "releases_scanned": 91,
+      "eligible_releases": 19,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "pikapika",
           "bundleIdentifier": "opensource.pikapika",
-          "version": "1.8.34"
+          "version": "1.8.35"
         }
       ],
       "retained_apps": 0
@@ -314,15 +314,15 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 115,
-      "eligible_releases": 91,
+      "releases_scanned": 116,
+      "eligible_releases": 92,
       "status": "included",
       "attempts": 1,
       "published_apps": [
         {
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.4.0"
+          "version": "3.4.1"
         },
         {
           "name": "APP",
@@ -981,7 +981,7 @@
       "ipa_assets": 1,
       "failures": [],
       "duplicates": [],
-      "releases_scanned": 253,
+      "releases_scanned": 254,
       "eligible_releases": 21,
       "status": "included",
       "attempts": 1,
@@ -1072,8 +1072,8 @@
     "github_failed": 0,
     "github_included": 14,
     "official_source_failures": 6,
-    "last_complete_scan_at": "2027-01-02T06:46:05.873215+00:00",
+    "last_complete_scan_at": "2027-01-02T14:52:22.600586+00:00",
     "mode": "complete"
   },
-  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53261971516"
+  "run_url": "https://github.com/loloshilele/GitHubReleases-Source/actions/runs/53313318552"
 }
